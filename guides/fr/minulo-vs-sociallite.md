@@ -14,7 +14,7 @@ SocialLite vous conviendra si vous ne voulez pas rater les notifications d’Ins
 
 ### minulo est-il gratuit ?
 
-Masquer les Reels, les Shorts et les publications recommandées est gratuit, tout comme verrouiller les apps officielles. Le Mode sommeil, le Mode strict et la Limite quotidienne font partie de Pro. SocialLite se télécharge aussi gratuitement, avec des achats intégrés ; sa description ne précise pas quelles fonctions sont gratuites.
+Vous pouvez masquer les Reels, les Shorts et les publications recommandées, et verrouiller les apps officielles, sans payer. Le Mode sommeil, le Mode strict et la Limite quotidienne font partie de Pro. SocialLite se télécharge aussi gratuitement, avec des achats intégrés ; sa description ne précise pas quelles fonctions sont gratuites.
 
 ### La connexion est-elle sûre ?
 
@@ -22,7 +22,7 @@ Avec minulo, vous vous connectez sur la page officielle de chaque réseau : minu
 
 ### SocialLite : quel prix ?
 
-SocialLite se télécharge gratuitement. Sur l’App Store américain (vérifié le 26/10/2026), l’abonnement Pro coûte de 6,99 à 17,99 $ par mois ou de 19,99 à 47,90 $ par an selon l’offre affichée, et l’offre Famille 12,99 $ par mois. À titre de comparaison, minulo Pro coûte 9,99 $ par mois ou 39,99 $ par an aux États-Unis, et masquer les Reels, les Shorts et les publications recommandées est gratuit dans minulo.
+SocialLite se télécharge gratuitement. Sur l’App Store américain (vérifié le 26/10/2026), l’abonnement Pro coûte de 6,99 à 17,99 $ par mois ou de 19,99 à 47,90 $ par an selon l’offre affichée, et l’offre Famille 12,99 $ par mois. À titre de comparaison, minulo Pro coûte 9,99 $ par mois ou 39,99 $ par an aux États-Unis, et dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts et les publications recommandées.
 
 ### SocialLite : quels avis ?
 

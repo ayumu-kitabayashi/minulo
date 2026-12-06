@@ -22,7 +22,7 @@ Facebook says reels are recommended based on what may be relevant to you, using 
 
 ### Can I use Facebook without Reels and keep my messages?
 
-Not in the official app. In minulo, Facebook opens with Reels and Watch hidden, and Notifications, Messages, Friends and Feed open from the minulo home screen. Hiding is free.
+Not in the official app. In minulo, Facebook opens with Reels and Watch hidden, and Notifications, Messages, Friends and Feed open from the minulo home screen. You can hide Reels and Watch for free.
 
 ---
 

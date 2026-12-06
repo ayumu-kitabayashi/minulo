@@ -22,7 +22,7 @@ Non. La réinitialisation efface ce qu'Instagram a appris sur vous dans Explorer
 
 ### Comment masquer les publications suggérées tout en gardant mes messages ?
 
-Temps d'écran sur iPhone bloque toute l'app, messages compris, donc il ne règle pas le problème. Utilisez une app qui ouvre Instagram sans les publications suggérées. Dans minulo, masquer les publications suggérées, les Reels et Explorer est gratuit, et les messages continuent de fonctionner.
+Temps d'écran sur iPhone bloque toute l'app, messages compris, donc il ne règle pas le problème. Utilisez une app qui ouvre Instagram sans les publications suggérées. Dans minulo, vous pouvez masquer gratuitement les publications suggérées, les Reels et Explorer, et les messages continuent de fonctionner.
 
 ---
 

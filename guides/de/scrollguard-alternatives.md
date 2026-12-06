@@ -6,7 +6,7 @@ ScrollGuard-Alternativen: minulo, SocialLite und UNDOOMED blenden Reels und Shor
 
 ### Welche ScrollGuard-Alternative gibt es fürs iPhone?
 
-Wenn du ScrollGuard magst, weil es Reels ausblendet und die DMs lässt, sind die nächsten Alternativen Apps, die das in einer eigenen Ansicht tun: minulo, SocialLite und UNDOOMED. Wenn du in Safari bleiben willst, ist Nope eine kostenlose Erweiterung für Instagram und YouTube. minulo deckt 10 Netzwerke ab, darunter Threads, Pinterest und Snapchat, und das Ausblenden ist kostenlos.
+Wenn du ScrollGuard magst, weil es Reels ausblendet und die DMs lässt, sind die nächsten Alternativen Apps, die das in einer eigenen Ansicht tun: minulo, SocialLite und UNDOOMED. Wenn du in Safari bleiben willst, ist Nope eine kostenlose Erweiterung für Instagram und YouTube. minulo deckt 10 Netzwerke ab, darunter Threads, Pinterest und Snapchat, und dort kannst du Reels und Shorts kostenlos ausblenden.
 
 ### Funktioniert ScrollGuard in der offiziellen Instagram-App auf dem iPhone?
 

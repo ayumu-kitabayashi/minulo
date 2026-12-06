@@ -22,7 +22,7 @@ Décidez-le avant de commencer. Une promenade, un livre, cuisiner, faire du spor
 
 ### Peut-on garder les messages Instagram pendant une détox numérique ?
 
-Oui, avec minulo sur iPhone. Activez Tous les onglets sauf les messages pour Instagram : il ne reste que les messages et les notifications, et les Reels, Explorer et le fil sont masqués. Le masquage est gratuit.
+Oui, avec minulo sur iPhone. Activez Tous les onglets sauf les messages pour Instagram : il ne reste que les messages et les notifications, et les Reels, Explorer et le fil sont masqués. Vous pouvez masquer gratuitement les Reels, Explorer et le fil.
 
 ---
 

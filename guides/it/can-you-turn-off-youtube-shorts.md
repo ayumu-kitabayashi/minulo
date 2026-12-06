@@ -14,7 +14,7 @@ No. A 0 minuti compare un promemoria nel Feed di Shorts, e secondo la Guida di Y
 
 ### Posso disattivare gli Shorts e tenere i video normali di YouTube?
 
-Non nell'app YouTube. Apri YouTube in minulo con Nascondi la sezione Shorts e Nascondi la scheda Shorts attivati; video normali, Iscrizioni, Guarda più tardi e ricerca continuano a funzionare. Nascondere è gratis.
+Non nell'app YouTube. Apri YouTube in minulo con Nascondi la sezione Shorts e Nascondi la scheda Shorts attivati; video normali, Iscrizioni, Guarda più tardi e ricerca continuano a funzionare. Puoi nascondere gli Shorts gratis.
 
 ### Disattivare la cronologia delle visualizzazioni disattiva gli Shorts?
 

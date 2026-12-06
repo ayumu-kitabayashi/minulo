@@ -18,11 +18,11 @@ Usually because of short gaps: waiting for a reply, a loading screen, or a task 
 
 ### How can I use Instagram for work without getting distracted?
 
-Use it without the feed. On iPhone, minulo opens Instagram with Reels, Explore and suggested posts hidden while posting, comments and DMs keep working. Hiding is free. Stories and calls still need the official app.
+Use it without the feed. On iPhone, minulo opens Instagram with Reels, Explore and suggested posts hidden while posting, comments and DMs keep working. You can hide Reels, Explore and suggested posts for free. Stories and calls still need the official app.
 
 ### Can I block social media only during work hours?
 
-Yes. Use a Screen Time Downtime schedule or App Limit for your working hours, or minulo's blocking, which is free for up to 2 hours per block.
+Yes. Use a Screen Time Downtime schedule or App Limit for your working hours, or lock the apps in minulo, free for up to 2 hours per block.
 
 ### How do I stop checking my phone during meetings?
 

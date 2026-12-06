@@ -6,7 +6,7 @@ LoomWeb oder minulo? LoomWeb blendet Reels in 4 Diensten aus, gibt es auch für 
 
 ### Was ist der Unterschied zwischen LoomWeb und minulo?
 
-Beide öffnen soziale Netzwerke in der eigenen App, blenden Reels, Shorts und empfohlene Feeds aus und lassen die DMs stehen. LoomWeb deckt Instagram, YouTube, X und Facebook ab, gibt es auch für Android, hat ein günstigeres Pro mit Kauf auf Lebenszeit und mehr Bewertungen. minulo deckt 10 Dienste ab, darunter TikTok, Threads und Reddit, das Ausblenden ist komplett kostenlos, es kann die offiziellen Apps über die Bildschirmzeit sperren und hat eine Mac-Version und eine App in 13 Sprachen, darunter Deutsch.
+Beide öffnen soziale Netzwerke in der eigenen App, blenden Reels, Shorts und empfohlene Feeds aus und lassen die DMs stehen. LoomWeb deckt Instagram, YouTube, X und Facebook ab, gibt es auch für Android, hat ein günstigeres Pro mit Kauf auf Lebenszeit und mehr Bewertungen. minulo deckt 10 Dienste ab, darunter TikTok, Threads und Reddit. Reels und Shorts kannst du darin kostenlos ausblenden, und minulo kann die offiziellen Apps über die Bildschirmzeit sperren. Es läuft auf iPhone und Android (Google Play), dazu gibt es eine Mac-Version.
 
 ### Was kostet LoomWeb?
 

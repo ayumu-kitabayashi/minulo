@@ -22,7 +22,7 @@ Stummgeschaltete Wörter gelten für die Startseiten-Timeline und die Mitteilung
 
 ### Kann ich X nur für Nachrichten nutzen?
 
-Eine Einstellung dafür hat X nicht, und die Bildschirmzeit sperrt die ganze App mitsamt den Nachrichten. In minulo öffnet sich X mit den Nachrichten, der Tab „Für dich“ ist ausgeblendet, und die Suche sowie Videos und Grok lassen sich auch ausblenden. Das Ausblenden ist kostenlos.
+Eine Einstellung dafür hat X nicht, und die Bildschirmzeit sperrt die ganze App mitsamt den Nachrichten. In minulo öffnet sich X mit den Nachrichten, der Tab „Für dich“ ist ausgeblendet, und die Suche sowie Videos und Grok lassen sich auch ausblenden. Den Tab „Für dich“, die Suche, Videos und Grok kannst du kostenlos ausblenden.
 
 ---
 

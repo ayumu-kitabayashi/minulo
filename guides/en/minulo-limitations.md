@@ -6,7 +6,7 @@ What minulo can't do: change the official apps, show notifications from blocked 
 
 ### What are the downsides of minulo?
 
-minulo can't change the official apps, so Reels and Shorts are hidden only inside minulo. On iPhone, while it blocks an official app, that app's notifications don't arrive, and minulo doesn't deliver them in its place. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep mode, Work mode or after the daily limit. On Android, notifications from a blocked app still arrive. Posting Stories, voice messages and calls aren't available. It runs on iPhone, Android, Mac, Chrome and Safari, free blocks last up to 2 hours, and it is new, with few ratings.
+minulo can't change the official apps, so Reels and Shorts are hidden only inside minulo. On iPhone, while it blocks an official app, that app's notifications don't arrive, and minulo doesn't deliver them in its place. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep, during a Timed block, and after your daily limit. On Android, notifications from a blocked app still arrive. Posting Stories, voice messages and calls aren't available. It runs on iPhone, Android, Mac, Chrome and Safari, free blocks last up to 2 hours, and it is new, with few ratings.
 
 ### Can minulo remove Reels from the official Instagram app?
 
@@ -14,11 +14,11 @@ No. On iPhone, no app can change what another app shows. minulo hides Reels when
 
 ### Will I still get Instagram notifications if I use minulo?
 
-By default, only if the official Instagram app is not blocked. Notifications come from the official app. On iPhone, they don't arrive while minulo blocks it, and minulo doesn't deliver them in its place. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep mode, Work mode or after the daily limit. On Android, notifications from a blocked app still arrive.
+By default, only if the official Instagram app is not blocked. Notifications come from the official app. On iPhone, they don't arrive while minulo blocks it, and minulo doesn't deliver them in its place. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep, during a Timed block, and after your daily limit. On Android, notifications from a blocked app still arrive.
 
 ### What is free in minulo and what needs Pro?
 
-Hiding Reels, Shorts and suggested posts on all 10 networks and blocking the official apps for up to 2 hours at a time are free. Pro adds Sleep mode (one bedtime and wake time, the same every night), blocks longer than 2 hours, Hard Mode and a daily limit. In the US it is $9.99 a month or $39.99 a year, and the yearly plan has a 7-day free trial for new subscribers.
+You can hide Reels, Shorts and suggested posts on all 10 networks and block the official apps for up to 2 hours at a time for free. Pro adds Sleep mode (one bedtime and wake time, the same every night), blocks longer than 2 hours, Hard Mode and a daily limit. In the US it is $9.99 a month or $39.99 a year, and the yearly plan has a 7-day free trial for new subscribers.
 
 ### Does minulo work on Android?
 

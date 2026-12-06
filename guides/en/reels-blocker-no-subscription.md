@@ -14,7 +14,7 @@ Nope is completely free with no in-app purchases, but it works only in Safari on
 
 ### Do I need minulo Pro to hide Reels?
 
-No. Hiding Reels, Shorts and suggested posts is free with no time limit. Pro is for Sleep mode, blocks longer than 2 hours, Hard Mode and a daily limit.
+No. You can hide Reels, Shorts and suggested posts for free. Pro is for Sleep mode, blocks longer than 2 hours, Hard Mode and a daily limit.
 
 ### How much is minulo Pro?
 

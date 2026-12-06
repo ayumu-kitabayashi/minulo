@@ -22,7 +22,7 @@ Apple dice che l'impostazione permette ad app come App Store di riprodurre autom
 
 ### Disattivare la riproduzione automatica toglie i Reels?
 
-No. Le impostazioni di riproduzione automatica cambiano solo quando parte un video. I Reels restano in entrambe le app. Per nascondere la scheda Reels e i Reels nel feed, apri Instagram in minulo, dove nasconderli è gratis e i DM continuano a funzionare.
+No. Le impostazioni di riproduzione automatica cambiano solo quando parte un video. I Reels restano in entrambe le app. Per nascondere la scheda Reels e i Reels nel feed, apri Instagram in minulo, dove puoi nasconderli gratis e i DM continuano a funzionare.
 
 ---
 

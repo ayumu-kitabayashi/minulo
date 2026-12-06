@@ -22,7 +22,7 @@ Sí, con minulo Pro: el Modo sueño activa el bloqueo solo a tu hora de dormir, 
 
 ### ¿Hay alguna forma gratis de dejar TikTok por la noche?
 
-Sí. El tiempo de inactividad con Bloquear durante la inactividad, el modo de concentración Descanso y Sleep hours de TikTok son gratis. En minulo, ocultar Para ti es gratis, y bloquear la app oficial es gratis hasta 2 horas por bloqueo.
+Sí. El tiempo de inactividad con Bloquear durante la inactividad, el modo de concentración Descanso y Sleep hours de TikTok son gratis. En minulo puedes ocultar Para ti gratis, y bloquear la app oficial gratis hasta 2 horas por bloqueo.
 
 ---
 

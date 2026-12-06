@@ -6,11 +6,11 @@ LoomWeb ou minulo ? LoomWeb masque les Reels sur 4 réseaux, existe sur Android 
 
 ### Quelle est la différence entre LoomWeb et minulo ?
 
-Les deux ouvrent les réseaux sociaux dans leur propre app, masquent les Reels, les Shorts et les fils recommandés, et gardent les messages privés. LoomWeb couvre Instagram, YouTube, X et Facebook, existe sur Android, a un Pro moins cher avec une option à vie et plus de notes. minulo couvre 10 réseaux, dont TikTok, Threads et Reddit, laisse tout le masquage gratuit, peut bloquer les apps officielles avec Temps d’écran et a une version Mac et une app en 13 langues, dont le français.
+Les deux ouvrent les réseaux sociaux dans leur propre app, masquent les Reels, les Shorts et les fils recommandés, et gardent les messages privés. LoomWeb couvre Instagram, YouTube, X et Facebook, existe sur Android, a un Pro moins cher avec une option à vie et plus de notes. minulo couvre 10 réseaux, dont TikTok, Threads et Reddit, vous permet de masquer gratuitement les Reels et les Shorts, peut bloquer les apps officielles avec Temps d’écran et fonctionne sur iPhone et Android (Google Play), avec aussi une version Mac.
 
 ### Combien coûte LoomWeb ?
 
-LoomWeb se télécharge gratuitement, et la formule gratuite comprend votre premier Weave sur tous les sites pris en charge. Sur l’App Store français (consulté le 27/10/2026), Pro coûte 2,99 € par mois, 22,99 € par an ou 59,99 € à vie ; aux États-Unis, 2,99 $, 19,99 $ ou 49,99 $. À titre de comparaison, minulo Pro coûte 9,99 $ par mois ou 39,99 $ par an aux États-Unis, et masquer les Reels, les Shorts et les publications suggérées dans minulo est gratuit.
+LoomWeb se télécharge gratuitement, et la formule gratuite comprend votre premier Weave sur tous les sites pris en charge. Sur l’App Store français (consulté le 27/10/2026), Pro coûte 2,99 € par mois, 22,99 € par an ou 59,99 € à vie ; aux États-Unis, 2,99 $, 19,99 $ ou 49,99 $. À titre de comparaison, minulo Pro coûte 9,99 $ par mois ou 39,99 $ par an aux États-Unis, et dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées.
 
 ### Faut-il créer un compte ?
 

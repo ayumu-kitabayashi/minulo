@@ -6,7 +6,7 @@ minulo FAQ: answers to common questions about the iPhone and Android app that hi
 
 ### Can I hide Instagram Reels and still DM my friends?
 
-Yes. When you open Instagram inside minulo, the Reels and Explore tabs and suggested posts are not shown. Your DMs, your friends' posts, your own posts and profiles keep working. You choose what to hide one item at a time, and hiding is free.
+Yes. When you open Instagram inside minulo, the Reels and Explore tabs and suggested posts are not shown. Your DMs, your friends' posts, your own posts and profiles keep working. You choose what to hide one item at a time, for free.
 
 ### Can I use Instagram only for DMs and group chats?
 
@@ -18,11 +18,11 @@ On iPhone, no third-party app can change what another app shows. minulo handles 
 
 ### Can I hide YouTube Shorts and still watch normal videos?
 
-Yes. When you open YouTube inside minulo, the Shorts shelf on the home screen and the Shorts tab are not shown. Search, your subscriptions and regular-length videos keep working. Hiding Shorts is free.
+Yes. When you open YouTube inside minulo, the Shorts shelf on the home screen and the Shorts tab are not shown. Search, your subscriptions and regular-length videos keep working. You can hide Shorts for free.
 
 ### What happens when I tap the regular Instagram or TikTok icon?
 
-minulo uses iPhone Screen Time to stop the official apps you choose from opening. When you try to open one, a "Blocked" screen appears, and its "Open in minulo" button takes you to minulo instead. Choosing apps and turning blocking on are free.
+minulo uses iPhone Screen Time to stop the official apps you choose from opening. When you try to open one, a "Blocked" screen appears, and its "Open in minulo" button takes you to minulo instead. You can choose apps and turn blocking on for free.
 
 ### Besides Instagram and YouTube, which apps can I clean up?
 
@@ -38,7 +38,7 @@ When you open a Reel or Short sent to you in a DM, minulo pauses before the endl
 
 ### Is hiding Reels free? What does Pro add?
 
-Hiding Reels, Shorts and suggested posts, and blocking the official apps, are free. A free block lasts up to 2 hours, and you can start another one whenever it ends. minulo Pro adds Sleep mode, which locks the apps at one bedtime and wake time, the same every night, blocks longer than 2 hours, Hard Mode, which makes turning blocking off take effort, and a daily limit for social media. Prices are shown in the App Store in your local currency. The yearly plan comes with a 7-day free trial for new subscribers.
+You can hide Reels, Shorts and suggested posts and block the official apps for free. A free block lasts up to 2 hours, and you can start another one whenever it ends. minulo Pro adds Sleep mode, which locks the apps at one bedtime and wake time, the same every night, blocks longer than 2 hours, Hard Mode, which makes turning blocking off take effort, and a daily limit for social media. Prices are shown in the App Store in your local currency. The yearly plan comes with a 7-day free trial for new subscribers.
 
 ### I post on Instagram for work. Can I still use minulo?
 
@@ -50,11 +50,11 @@ Yes, they are the same app. FeedMinus was renamed minulo in September 2026. The 
 
 ### Which languages is minulo in? Is there an Android version?
 
-minulo is an iPhone app available in 13 languages: English, Japanese, Korean, Traditional Chinese, German, French, Spanish, Portuguese, Italian, Indonesian, Thai, Vietnamese and Russian. You can choose a language in Profile > Settings > Language. Since November 23, 2026, minulo has also been on [Google Play](https://play.google.com/store/apps/details?id=app.feedminus) for Android. A Mac version for Safari and Chrome is available too.
+minulo's iPhone app is available in English, Japanese, Korean, Traditional Chinese, German, French, Spanish, Portuguese, Italian, Indonesian, Thai, Vietnamese and Russian. You can choose a language in Profile > Settings > Language. Since November 23, 2026, minulo has also been on [Google Play](https://play.google.com/store/apps/details?id=app.feedminus) for Android. A Mac version for Safari and Chrome is available too.
 
 ### How is minulo different from SocialLite?
 
-Both hide Reels and Shorts, keep your DMs, and can lock the official apps with iPhone Screen Time and send you to their own view. SocialLite has far more ratings (15,412 in the US as of October 26, 2026). minulo also covers TikTok, Threads, Pinterest and LinkedIn, which SocialLite's App Store page does not mention, and has a Chrome extension. Hiding Reels, Shorts and suggested posts in minulo is free. minulo launched in September 2026 and is still new.
+Both hide Reels and Shorts, keep your DMs, and can lock the official apps with iPhone Screen Time and send you to their own view. SocialLite has far more ratings (15,412 in the US as of October 26, 2026). minulo also covers TikTok, Threads, Pinterest and LinkedIn, which SocialLite's App Store page does not mention, and has a Chrome extension. In minulo, you can hide Reels, Shorts and suggested posts for free. minulo launched in September 2026 and is still new.
 
 ### YouTube lets me set the Shorts limit to 0. Do I still need minulo?
 

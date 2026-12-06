@@ -6,7 +6,7 @@ Apps para iPhone que ocultan Reels de Instagram y Shorts de YouTube sin quitarte
 
 ### ¿Cuál es la mejor?
 
-Depende de lo que necesites. SocialLite es, con diferencia, la que más valoraciones tiene (15.412 en EE. UU.) y envía notificaciones push. Si solo usas Instagram, Awhile es sencilla, y Nope es totalmente gratis en Safari. Si quieres más redes, minulo es la que más cubre (10, con TikTok y Snapchat), y ocultar es gratis. UNDOOMED y Stillfeed cubren 7.
+Depende de lo que necesites. SocialLite es, con diferencia, la que más valoraciones tiene (15.412 en EE. UU.) y envía notificaciones push. Si solo usas Instagram, Awhile es sencilla, y Nope es totalmente gratis en Safari. Si quieres más redes, minulo es la que más cubre (10, con TikTok y Snapchat), y en ella puedes ocultar los Reels y los Shorts gratis. UNDOOMED y Stillfeed cubren 7.
 
 ### ¿Qué opiniones tienen?
 
@@ -22,7 +22,7 @@ Solo WallHabit dice que puede bloquear partes de apps como los Reels y los Short
 
 ### ¿Qué opción es completamente gratis?
 
-Nope dice que es totalmente gratis, sin suscripciones ni compras dentro de la app, y cubre Instagram y YouTube en Safari. En minulo, ocultar los Reels, los Shorts y las publicaciones sugeridas es gratis en las 10 redes; solo el Modo sueño, el Modo estricto, el límite diario y los bloqueos de más de 2 horas son de pago.
+Nope dice que es totalmente gratis, sin suscripciones ni compras dentro de la app, y cubre Instagram y YouTube en Safari. En minulo puedes ocultar gratis los Reels, los Shorts y las publicaciones sugeridas en las 10 redes; solo el Modo sueño, el Modo estricto, el límite diario y los bloqueos de más de 2 horas son de pago.
 
 ### ¿Cuál es una buena alternativa a SocialLite?
 

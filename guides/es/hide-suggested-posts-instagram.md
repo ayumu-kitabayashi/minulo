@@ -22,7 +22,7 @@ No. Restablecer contenido sugerido borra lo que Instagram ha aprendido de ti en 
 
 ### ¿Cómo oculto las publicaciones sugeridas sin perder los mensajes?
 
-Tiempo de uso del iPhone bloquea toda la app, mensajes incluidos, así que aquí no sirve. Usa una app que abra Instagram con las publicaciones sugeridas ocultas. En minulo, ocultar las publicaciones sugeridas, los Reels y Explorar es gratis, y los mensajes siguen funcionando.
+Tiempo de uso del iPhone bloquea toda la app, mensajes incluidos, así que aquí no sirve. Usa una app que abra Instagram con las publicaciones sugeridas ocultas. En minulo puedes ocultar gratis las publicaciones sugeridas, los Reels y Explorar, y los mensajes siguen funcionando.
 
 ---
 

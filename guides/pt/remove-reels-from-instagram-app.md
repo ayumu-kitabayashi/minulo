@@ -18,7 +18,7 @@ Não. No minulo continuam as mensagens, a busca, os seus posts e os posts de que
 
 ### É grátis?
 
-Esconder Reels, Shorts, o “Para Você” do TikTok e as publicações sugeridas é grátis no minulo. O Pro é opcional.
+No minulo, você pode esconder Reels, Shorts, o “Para Você” do TikTok e as publicações sugeridas de graça. O Pro é opcional.
 
 ---
 

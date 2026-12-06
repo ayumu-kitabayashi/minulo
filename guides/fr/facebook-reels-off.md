@@ -22,7 +22,7 @@ D’après Facebook, les reels sont recommandés selon ce qui peut vous intéres
 
 ### Peut-on utiliser Facebook sans Reels et garder ses messages ?
 
-Pas dans l’app officielle. Dans minulo, Facebook s’ouvre avec Reels et Watch masqués, et Notifications, Messages, Amis et Fil s’ouvrent depuis l’écran d’accueil de minulo. Le masquage est gratuit.
+Pas dans l’app officielle. Dans minulo, Facebook s’ouvre avec Reels et Watch masqués, et Notifications, Messages, Amis et Fil s’ouvrent depuis l’écran d’accueil de minulo. Vous pouvez masquer gratuitement les Reels et Watch.
 
 ---
 

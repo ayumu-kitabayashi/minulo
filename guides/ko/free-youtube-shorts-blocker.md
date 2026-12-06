@@ -6,7 +6,7 @@
 
 ### 아이폰에서 유튜브 쇼츠를 무료로 차단하는 앱이 있어요?
 
-있어요. minulo, Stillfeed, Reelmute는 앱 안에서 쇼츠 숨기기가 무료이고 추가 기능만 유료예요. Nope은 완전 무료지만 Safari의 youtube.com에서만 돼요.
+있어요. minulo, Stillfeed, Reelmute에서는 앱 안에서 쇼츠를 무료로 숨길 수 있고 추가 기능만 유료예요. Nope은 완전 무료지만 Safari의 youtube.com에서만 돼요.
 
 ### 쇼츠만 없애고 일반 유튜브 영상은 볼 수 있어요?
 

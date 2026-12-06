@@ -10,7 +10,7 @@ Yes. minulo's Every tab but DMs setting is free. It hides Reels, Explore, the ho
 
 ### Why do other apps charge for DMs only?
 
-In most apps of this kind, hiding Reels is free and the stricter views are paid. UNDOOMED (per its website) and Stillfeed put messages-only in Pro, Reelmute in Premium, and Konvo needs a subscription to use DMs at all.
+Most apps of this kind let you hide Reels for free and charge for the stricter views. UNDOOMED (per its website) and Stillfeed put messages-only in Pro, Reelmute in Premium, and Konvo needs a subscription to use DMs at all.
 
 ### Do group chats still work?
 
@@ -22,7 +22,7 @@ Not inside minulo, because Instagram's website doesn't have calls or voice messa
 
 ### Will I still get message notifications?
 
-By default, only while the official Instagram app is not blocked. Notifications come from the official app, and on iPhone they don't arrive while minulo blocks it. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep mode, Work mode or after the daily limit. On Android, notifications from a blocked app still arrive.
+By default, only while the official Instagram app is not blocked. Notifications come from the official app, and on iPhone they don't arrive while minulo blocks it. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep, during a Timed block, and after your daily limit. On Android, notifications from a blocked app still arrive.
 
 ---
 

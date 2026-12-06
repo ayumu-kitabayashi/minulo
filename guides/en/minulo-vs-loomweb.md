@@ -1,16 +1,16 @@
 # minulo vs LoomWeb: Two Apps That Hide Reels and Shorts (2026)
 
-LoomWeb vs minulo: LoomWeb hides Reels on 4 networks, has Android and a cheaper Pro. minulo covers 10 networks, hiding is free, and there is no account.
+LoomWeb vs minulo: LoomWeb hides Reels on 4 networks, has Android and a cheaper Pro. minulo covers 10 networks, lets you hide Reels and Shorts for free, and needs no account.
 
 ## Short answers
 
 ### What is the difference between LoomWeb and minulo?
 
-Both open social media in their own app and hide Reels, Shorts and recommended feeds, and both keep DMs. LoomWeb covers Instagram, YouTube, X and Facebook, has an Android version and a cheaper Pro plan with a lifetime option, and has more US ratings. minulo covers 10 networks including TikTok, Threads and Reddit, keeps all hiding free, can lock the official apps with Screen Time, and has a Mac version and a 13-language app.
+Both open social media in their own app and hide Reels, Shorts and recommended feeds, and both keep DMs. LoomWeb covers Instagram, YouTube, X and Facebook, has an Android version and a cheaper Pro plan with a lifetime option, and has more US ratings. minulo covers 10 networks including TikTok, Threads and Reddit, lets you hide Reels and Shorts for free, can lock the official apps with Screen Time, and is on iPhone and Android (Google Play), with a Mac version too.
 
 ### How much does LoomWeb cost?
 
-LoomWeb is free to download, and the free plan includes your first Weave on all supported sites. On the US App Store (checked 2026-10-27), Pro is $2.99 a month, $19.99 a year or $49.99 for life; in Japan it is ¥500, ¥3,000 or ¥8,000. For comparison, minulo’s Pro is $9.99 a month or $39.99 a year in the US, and hiding Reels, Shorts and suggested posts in minulo is free.
+LoomWeb is free to download, and the free plan includes your first Weave on all supported sites. On the US App Store (checked 2026-10-27), Pro is $2.99 a month, $19.99 a year or $49.99 for life; in Japan it is ¥500, ¥3,000 or ¥8,000. For comparison, minulo’s Pro is $9.99 a month or $39.99 a year in the US, and in minulo you can hide Reels, Shorts and suggested posts for free.
 
 ### Do I need an account?
 

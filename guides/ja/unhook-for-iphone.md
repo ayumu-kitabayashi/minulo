@@ -6,7 +6,7 @@ Unhook は Chrome・Firefox・Edge のブラウザ拡張で、ストアの説明
 
 ### Unhook の iPhone 版はある？
 
-Unhook の拡張機能のサイトにあるのは Chrome・Firefox・Edge 向けで、Chrome ウェブストアの説明には Safari や iPhone の記載がありません。App Store には Be Timeful Inc の「Unhook:」がありますが、同じ開発元かは確かめられませんでした。iPhone では minulo で YouTube のショート・ホームのおすすめ・コメントを消せて、消すのは無料です。
+Unhook の拡張機能のサイトにあるのは Chrome・Firefox・Edge 向けで、Chrome ウェブストアの説明には Safari や iPhone の記載がありません。App Store には Be Timeful Inc の「Unhook:」がありますが、同じ開発元かは確かめられませんでした。iPhone では minulo で YouTube のショート・ホームのおすすめ・コメントを無料で消せます。
 
 ### Unhook は iPhone の Safari で使える？
 
@@ -26,7 +26,7 @@ minulo の中なら消せます。「コメント」は YouTube で消せる項�
 
 ### minulo は無料で使える？
 
-ショート・ホームのおすすめ・コメントを消すのは無料で、時間の制限もありません。スリープモード・2時間より長いブロック・ハードモード・1日の上限は minulo Pro です。
+ショート・ホームのおすすめ・コメントは無料で消せます。スリープモード・2時間より長いブロック・ハードモード・1日の上限は minulo Pro です。
 
 ---
 

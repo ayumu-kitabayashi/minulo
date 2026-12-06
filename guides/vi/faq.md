@@ -42,7 +42,7 @@ Khi bạn mở một Reel hay Short được gửi qua tin nhắn, minulo sẽ d
 
 ### Có tiếng Việt không? Có bản Android không?
 
-minulo là ứng dụng iPhone, dùng được bằng 13 ngôn ngữ: tiếng Anh, tiếng Nhật, tiếng Hàn, tiếng Trung phồn thể, tiếng Đức, tiếng Pháp, tiếng Tây Ban Nha, tiếng Bồ Đào Nha, tiếng Ý, tiếng Indonesia, tiếng Thái, tiếng Việt và tiếng Nga. Bạn có thể chọn ngôn ngữ ở Hồ sơ > Cài đặt > Ngôn ngữ. Từ ngày 23 tháng 11 năm 2026, minulo cũng có bản Android trên [Google Play](https://play.google.com/store/apps/details?id=app.feedminus). Ngoài ra còn có bản cho Mac, dùng trong Safari và Chrome.
+Ứng dụng minulo trên iPhone dùng được bằng các ngôn ngữ sau: tiếng Anh, tiếng Nhật, tiếng Hàn, tiếng Trung phồn thể, tiếng Đức, tiếng Pháp, tiếng Tây Ban Nha, tiếng Bồ Đào Nha, tiếng Ý, tiếng Indonesia, tiếng Thái, tiếng Việt và tiếng Nga. Bạn có thể chọn ngôn ngữ ở Hồ sơ > Cài đặt > Ngôn ngữ. Từ ngày 23 tháng 11 năm 2026, minulo cũng có bản Android trên [Google Play](https://play.google.com/store/apps/details?id=app.feedminus). Ngoài ra còn có bản cho Mac, dùng trong Safari và Chrome.
 
 ### minulo khác SocialLite ở điểm nào?
 

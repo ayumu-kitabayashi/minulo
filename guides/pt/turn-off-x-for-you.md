@@ -22,7 +22,7 @@ As palavras silenciadas valem para a timeline da Página Inicial e para as notif
 
 ### Dá para usar o X só para mensagens?
 
-O X não tem uma configuração para isso, e o Tempo de Uso bloqueia o app inteiro, mensagens incluídas. No minulo, o X abre nas Mensagens com a aba Para você oculta, e Busca, Vídeo e Grok também podem ser ocultados. Ocultar é grátis.
+O X não tem uma configuração para isso, e o Tempo de Uso bloqueia o app inteiro, mensagens incluídas. No minulo, o X abre nas Mensagens com a aba Para você oculta, e Busca, Vídeo e Grok também podem ser ocultados. Você pode ocultar essas abas de graça.
 
 ---
 

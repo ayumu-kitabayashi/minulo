@@ -14,7 +14,7 @@ No. A los 0 minutos aparece un recordatorio en el feed de Shorts, y la ayuda de 
 
 ### ¿Puedo quitar los Shorts y seguir viendo los vídeos normales de YouTube?
 
-En la propia app de YouTube, no. Abre YouTube en minulo con Ocultar la sección de Shorts y Ocultar la pestaña Shorts activados; los vídeos normales, las suscripciones, Ver más tarde y la búsqueda siguen funcionando. Ocultar es gratis.
+En la propia app de YouTube, no. Abre YouTube en minulo con Ocultar la sección de Shorts y Ocultar la pestaña Shorts activados; los vídeos normales, las suscripciones, Ver más tarde y la búsqueda siguen funcionando. Puedes ocultar los Shorts gratis.
 
 ### ¿Desactivar el historial de reproducciones desactiva los Shorts?
 

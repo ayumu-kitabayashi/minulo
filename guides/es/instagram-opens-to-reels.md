@@ -22,7 +22,7 @@ Instagram diseñó así su app para iPad. Cuando la lanzó en septiembre de 2025
 
 ### ¿Cómo abro Instagram directamente en los mensajes?
 
-En la app de Instagram no hemos encontrado ningún ajuste para eso. En minulo, Mensajes se abre directamente desde el inicio de minulo, y puedes activar Todas las pestañas menos los mensajes para que solo queden los mensajes y las notificaciones. Ocultar es gratis.
+En la app de Instagram no hemos encontrado ningún ajuste para eso. En minulo, Mensajes se abre directamente desde el inicio de minulo, y puedes activar Todas las pestañas menos los mensajes para que solo queden los mensajes y las notificaciones. Puedes ocultar las demás pestañas gratis.
 
 ---
 

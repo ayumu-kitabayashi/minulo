@@ -10,7 +10,7 @@ minulo n’a pas de compte et ne reçoit jamais l’identifiant ni le mot de pas
 
 ### minulo est-il fiable ?
 
-Oui. minulo est sur l’App Store (vendeur : ayumu kitabayashi) et il est développé par ReliefNote, une entreprise individuelle d’Hokkaido, au Japon, créée en juillet 2025 par Ayumu Kitabayashi. Masquer les Reels et les Shorts est gratuit. C’est une app récente (septembre 2026), qui a donc encore peu de notes.
+Oui. minulo est sur l’App Store (vendeur : ayumu kitabayashi) et il est développé par ReliefNote, une entreprise individuelle d’Hokkaido, au Japon, créée en juillet 2025 par Ayumu Kitabayashi. Vous pouvez masquer gratuitement les Reels et les Shorts. C’est une app récente (septembre 2026), qui a donc encore peu de notes.
 
 ### minulo peut-il voir mon mot de passe Instagram ?
 

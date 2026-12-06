@@ -1,12 +1,12 @@
 # Is there News Feed Eradicator for iPhone? Hiding social media feeds and keeping messages (2026)
 
-News Feed Eradicator is a Chrome extension. On iPhone, minulo hides the Facebook, LinkedIn, Instagram and YouTube feeds while messages keep working, and hiding is free.
+News Feed Eradicator is a Chrome extension. On iPhone, minulo hides the Facebook, LinkedIn, Instagram and YouTube feeds for free while messages keep working.
 
 ## Short answers
 
 ### Is News Feed Eradicator available on iPhone?
 
-Its Chrome Web Store listing describes a Chrome extension and doesn't mention iPhone or Safari. On iPhone, minulo hides the Facebook home feed, the LinkedIn news feed and every Instagram tab but DMs, and hiding is free.
+Its Chrome Web Store listing describes a Chrome extension and doesn't mention iPhone or Safari. On iPhone, minulo hides the Facebook home feed, the LinkedIn news feed and every Instagram tab but DMs, all for free.
 
 ### Can I hide the Facebook feed on iPhone and keep messages?
 
@@ -26,7 +26,7 @@ No. Hidden parts are hidden only inside minulo. To stop yourself from opening th
 
 ### Is minulo free?
 
-Hiding is free on all 10 networks with no time limit. Sleep mode, longer blocks, Hard Mode and a daily limit are in minulo Pro.
+You can hide what you choose on all 10 networks for free. Sleep mode, longer blocks, Hard Mode and a daily limit are in minulo Pro.
 
 ---
 

@@ -22,7 +22,7 @@ Laut Opal lässt sich Deep Focus nach dem Start weder umgehen noch abbrechen. Au
 
 ### Was, wenn ich nur Reels und Shorts stoppen will und Instagram nicht blockieren möchte?
 
-Brick, Opal und die Bildschirmzeit blockieren die ganze App, also auch die DMs. minulo öffnet Instagram, YouTube, TikTok und 7 weitere Dienste mit ausgeblendeten Reels, Shorts und vorgeschlagenen Beiträgen, und die DMs funktionieren weiter. Das Ausblenden ist kostenlos.
+Brick, Opal und die Bildschirmzeit blockieren die ganze App, also auch die DMs. minulo öffnet Instagram, YouTube, TikTok und 7 weitere Dienste mit ausgeblendeten Reels, Shorts und vorgeschlagenen Beiträgen, und die DMs funktionieren weiter. Reels, Shorts und vorgeschlagene Beiträge kannst du kostenlos ausblenden.
 
 ---
 

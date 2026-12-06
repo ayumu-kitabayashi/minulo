@@ -18,7 +18,7 @@ Di solito per via dei piccoli vuoti: l'attesa di una risposta, una schermata che
 
 ### Come uso Instagram per lavoro senza distrarmi?
 
-Usalo senza il feed. Su iPhone, minulo apre Instagram con Reels, Esplora e i post suggeriti nascosti, mentre pubblicare, commentare e i DM continuano a funzionare. Nascondere è gratis. Per le Storie e le chiamate serve ancora l'app ufficiale.
+Usalo senza il feed. Su iPhone, minulo apre Instagram con Reels, Esplora e i post suggeriti nascosti, mentre pubblicare, commentare e i DM continuano a funzionare. Puoi nascondere Reels, Esplora e i post suggeriti gratis. Per le Storie e le chiamate serve ancora l'app ufficiale.
 
 ### Posso bloccare i social solo durante l'orario di lavoro?
 

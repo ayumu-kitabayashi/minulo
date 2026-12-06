@@ -22,7 +22,7 @@ Se la password è salvata, eliminare l'app aiuta più che uscire, perché l'icon
 
 ### Come resto lontano dai social durante gli esami tenendo le chat di gruppo?
 
-Tieni le chat e togli i feed infiniti. Su iPhone, minulo apre Instagram con solo DM e notifiche quando attivi «Tutte le schede tranne i DM», nasconde gli Shorts di YouTube e il feed Per te di TikTok, e può bloccare le app ufficiali durante le sessioni di studio. Nascondere è gratis.
+Tieni le chat e togli i feed infiniti. Su iPhone, minulo apre Instagram con solo DM e notifiche quando attivi «Tutte le schede tranne i DM», nasconde gli Shorts di YouTube e il feed Per te di TikTok, e può bloccare le app ufficiali durante le sessioni di studio. Puoi nascondere Reels, Shorts e Per te gratis.
 
 ---
 

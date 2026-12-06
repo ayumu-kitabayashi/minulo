@@ -10,7 +10,7 @@ minulo non ha un account e non riceve mai ID o password dei tuoi social: accedi 
 
 ### minulo è affidabile?
 
-Sì. minulo è sull'App Store (venditore: ayumu kitabayashi) ed è realizzata da ReliefNote, un'impresa individuale di Hokkaido, in Giappone, fondata a luglio 2025 da Ayumu Kitabayashi. Nascondere Reels e Shorts è gratis. È un'app nuova (settembre 2026), quindi per ora ha poche valutazioni.
+Sì. minulo è sull'App Store (venditore: ayumu kitabayashi) ed è realizzata da ReliefNote, un'impresa individuale di Hokkaido, in Giappone, fondata a luglio 2025 da Ayumu Kitabayashi. Puoi nascondere Reels e Shorts gratis. È un'app nuova (settembre 2026), quindi per ora ha poche valutazioni.
 
 ### minulo può vedere la mia password di Instagram?
 

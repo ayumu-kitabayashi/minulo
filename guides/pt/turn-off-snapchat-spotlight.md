@@ -22,7 +22,7 @@ Não. O Snapchat diz que trata ocultar, pular e denunciar como sinal de que voc�
 
 ### Como esconder o Spotlight no Snapchat e manter os chats?
 
-O Tempo de Uso do iPhone limita o app inteiro do Snapchat, chats incluídos, então não ajuda aqui. Use um app que abra o Snapchat com o Spotlight escondido. No minulo, esconder o Spotlight e o Descubra é grátis, e o Chat abre direto do início do app.
+O Tempo de Uso do iPhone limita o app inteiro do Snapchat, chats incluídos, então não ajuda aqui. Use um app que abra o Snapchat com o Spotlight escondido. No minulo, você pode esconder o Spotlight e o Descubra de graça, e o Chat abre direto do início do app.
 
 ---
 

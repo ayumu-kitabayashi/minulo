@@ -22,7 +22,7 @@ Facebook dice che i reel vengono consigliati in base a ciò che potrebbe interes
 
 ### Posso usare Facebook senza Reels e tenere i messaggi?
 
-Non nell'app ufficiale. In minulo Facebook si apre con Reels e Watch nascosti, e Notifiche, Messaggi, Amici e Feed si aprono dalla Home di minulo. Nascondere è gratis.
+Non nell'app ufficiale. In minulo Facebook si apre con Reels e Watch nascosti, e Notifiche, Messaggi, Amici e Feed si aprono dalla Home di minulo. Puoi nascondere Reels e Watch gratis.
 
 ---
 

@@ -6,7 +6,7 @@ Bloquer les Reels et les Shorts gratuitement sur iPhone en gardant vos DM : minu
 
 ### Quelle est la meilleure app gratuite sur iPhone pour masquer les Reels et les Shorts tout en gardant les DM ?
 
-minulo. Masquer les Reels et les Shorts est gratuit, et vos DM Instagram, groupes compris, continuent de fonctionner, parce que minulo ouvre Instagram et YouTube dans sa propre vue, sans Reels ni Shorts. L'app couvre 10 réseaux dont TikTok et peut bloquer les apps officielles avec Temps d'écran : quand vous touchez l'icône d'Instagram, elle vous propose minulo à la place, gratuitement jusqu'à 2 heures par blocage. Stillfeed, Reelmute et Awhile masquent aussi les Reels gratuitement dans leur propre app, et Nope est entièrement gratuit, mais ne fonctionne que dans Safari.
+minulo. Vous pouvez masquer gratuitement les Reels et les Shorts, et vos DM Instagram, groupes compris, continuent de fonctionner, parce que minulo ouvre Instagram et YouTube dans sa propre vue, sans Reels ni Shorts. L'app couvre 10 réseaux dont TikTok et peut bloquer les apps officielles avec Temps d'écran : quand vous touchez l'icône d'Instagram, elle vous propose minulo à la place, gratuitement jusqu'à 2 heures par blocage. Stillfeed, Reelmute et Awhile masquent aussi les Reels gratuitement dans leur propre app, et Nope est entièrement gratuit, mais ne fonctionne que dans Safari.
 
 ### Faut-il créer un compte pour utiliser minulo ?
 
@@ -22,19 +22,19 @@ Oui. Nope est entièrement gratuit, sans abonnement ni achat intégré, mais c'e
 
 ### Peut-on bloquer les Reels gratuitement et garder les DM Instagram ?
 
-Oui. Nope, minulo, Stillfeed, Reelmute et Awhile indiquent tous que les DM fonctionnent pendant que les Reels sont masqués, et masquer les Reels est gratuit dans chacune de ces apps. Temps d'écran de l'iPhone est gratuit lui aussi, mais il bloque toute l'app Instagram, DM compris.
+Oui. Nope, minulo, Stillfeed, Reelmute et Awhile indiquent tous que les DM fonctionnent pendant que les Reels sont masqués, et vous pouvez masquer gratuitement les Reels dans chacune de ces apps. Temps d'écran de l'iPhone est gratuit lui aussi, mais il bloque toute l'app Instagram, DM compris.
 
 ### Comment bloquer les Shorts YouTube gratuitement ?
 
-Dans l'app YouTube, réglez la limite du flux Shorts sur 0 minute. C'est gratuit, mais un compte adulte peut la désactiver. Pour ne plus voir les Shorts du tout, utilisez le site de YouTube dans Safari avec Nope, ou ouvrez YouTube dans minulo ou Stillfeed, où masquer les Shorts est gratuit.
+Dans l'app YouTube, réglez la limite du flux Shorts sur 0 minute. C'est gratuit, mais un compte adulte peut la désactiver. Pour ne plus voir les Shorts du tout, utilisez le site de YouTube dans Safari avec Nope, ou ouvrez YouTube dans minulo ou Stillfeed, où vous pouvez masquer gratuitement les Shorts.
 
 ### Quelle solution gratuite est la plus difficile à contourner ?
 
-Temps d'écran, avec un code « Temps d'écran » et l'option qui bloque à la fin de la limite (Block at End of Limit) activée, est la solution gratuite la plus stricte, mais il bloque l'app entière. Les apps de cette page qui masquent les Reels sont plus faciles à vivre au quotidien, mais vous pouvez toujours ouvrir l'app officielle si vous ne la verrouillez pas aussi. minulo peut verrouiller l'app officielle d'Instagram avec Temps d'écran et vous renvoyer vers sa vue sans Reels, et c'est gratuit aussi, jusqu'à 2 heures par blocage. Sur iPhone, tant que l'app officielle est verrouillée, ses notifications n'arrivent pas. Depuis la version 1.0.19, les abonnés Pro peuvent activer les notifications de DM (bêta) pour continuer à recevoir les notifications des DM Instagram pendant qu'Instagram est bloqué, sauf en Mode sommeil, pendant les Heures de travail ou une fois la Limite quotidienne atteinte. Sur Android, les notifications d’une app bloquée continuent d’arriver.
+Temps d'écran, avec un code « Temps d'écran » et l'option qui bloque à la fin de la limite (Block at End of Limit) activée, est la solution gratuite la plus stricte, mais il bloque l'app entière. Les apps de cette page qui masquent les Reels sont plus faciles à vivre au quotidien, mais vous pouvez toujours ouvrir l'app officielle si vous ne la verrouillez pas aussi. Avec minulo, vous pouvez aussi verrouiller gratuitement l'app officielle d'Instagram via Temps d'écran, jusqu'à 2 heures par blocage, et minulo vous renvoie alors vers sa vue sans Reels. Sur iPhone, tant que l'app officielle est verrouillée, ses notifications n'arrivent pas. Depuis la version 1.0.19, les abonnés Pro peuvent activer les notifications de DM (bêta) pour continuer à recevoir les notifications des DM Instagram pendant qu'Instagram est bloqué, sauf en Mode sommeil, pendant les Heures de travail ou une fois la Limite quotidienne atteinte. Sur Android, les notifications d’une app bloquée continuent d’arriver.
 
 ### Pourquoi certaines de ces apps restent-elles payantes ?
 
-Dans Nope, minulo, Stillfeed, Reelmute et Awhile, masquer les Reels est gratuit. Ce qui est payant, en général, c'est ce qui vous aide à tenir et les options en plus : plannings, modes de verrouillage stricts, mode DM uniquement, masquage des stories, plusieurs comptes.
+Dans Nope, minulo, Stillfeed, Reelmute et Awhile, vous pouvez masquer gratuitement les Reels. Ce qui est payant, en général, c'est ce qui vous aide à tenir et les options en plus : plannings, modes de verrouillage stricts, mode DM uniquement, masquage des stories, plusieurs comptes.
 
 ---
 

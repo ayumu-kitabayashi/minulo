@@ -6,7 +6,7 @@ one sec 대신 쓸 앱: one sec, ScreenZen, Opal은 앱 전체를 늦추거나 �
 
 ### 릴스와 쇼츠만 끊고 싶을 때 one sec 대신 쓸 앱은?
 
-앱 전체를 멈추게 하는 대신 그 부분만 숨기는 앱을 쓰면 돼요. minulo, SocialLite, UNDOOMED는 릴스와 쇼츠를 숨긴 자체 화면으로 SNS를 보여 주고, ScrollGuard는 Safari에서 같은 일을 해요. minulo는 10개 SNS에서 숨기기가 무료이고, 공식 인스타그램·틱톡 앱을 잠가서 minulo로 오게 할 수도 있어요.
+앱 전체를 멈추게 하는 대신 그 부분만 숨기는 앱을 쓰면 돼요. minulo, SocialLite, UNDOOMED는 릴스와 쇼츠를 숨긴 자체 화면으로 SNS를 보여 주고, ScrollGuard는 Safari에서 같은 일을 해요. minulo로는 10개 SNS에서 릴스와 쇼츠를 무료로 숨길 수 있고, 공식 인스타그램·틱톡 앱을 잠가서 minulo로 오게 할 수도 있어요.
 
 ### one sec으로 인스타그램 릴스를 막을 수 있나요?
 

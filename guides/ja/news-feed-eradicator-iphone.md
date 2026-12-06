@@ -1,12 +1,12 @@
 # News Feed Eradicator の iPhone 版はある？SNS のフィードだけ消してメッセージは残す方法（2026年）
 
-News Feed Eradicator は Chrome の拡張機能です。iPhone では minulo で Facebook・LinkedIn・インスタ・YouTube のフィードを消し、メッセージはそのまま使えます。消すのは無料です。
+News Feed Eradicator は Chrome の拡張機能です。iPhone では minulo で Facebook・LinkedIn・インスタ・YouTube のフィードを無料で消せて、メッセージはそのまま使えます。
 
 ## 短い答え
 
 ### News Feed Eradicator は iPhone で使える？
 
-Chrome ウェブストアの説明は Chrome の拡張機能としてのもので、iPhone や Safari の記載はありません。iPhone では minulo で Facebook のホームのフィード、LinkedIn のニュースフィード、インスタの DM 以外のタブを消せて、消すのは無料です。
+Chrome ウェブストアの説明は Chrome の拡張機能としてのもので、iPhone や Safari の記載はありません。iPhone では minulo で Facebook のホームのフィード、LinkedIn のニュースフィード、インスタの DM 以外のタブを無料で消せます。
 
 ### iPhone で Facebook のフィードだけ消してメッセージは使える？
 
@@ -26,7 +26,7 @@ minulo の中なら使えます。Facebook を開いて「ホームのフィー�
 
 ### minulo は無料で使える？
 
-10の SNS すべてで、消すのは無料で時間の制限もありません。スリープモード・長いブロック・ハードモード・1日の上限は minulo Pro です。
+10の SNS すべてで、フィードやリールなどは無料で消せます。スリープモード・長いブロック・ハードモード・1日の上限は minulo Pro です。
 
 ---
 

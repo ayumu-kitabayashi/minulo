@@ -22,7 +22,7 @@ Não totalmente. Dá para colocar em 0 em Você › Configurações › Gerencia
 
 ### Dá para manter as DMs do Instagram e tirar os Reels?
 
-Não dentro do app do Instagram, mas dá com o minulo. Ele abre o Instagram com os Reels, o Explorar e os posts sugeridos escondidos enquanto as suas DMs continuam funcionando, e esconder é grátis. Ele faz o mesmo com os Shorts do YouTube e com o feed Para você do TikTok.
+Não dentro do app do Instagram, mas dá com o minulo. Ele abre o Instagram com os Reels, o Explorar e os posts sugeridos escondidos enquanto as suas DMs continuam funcionando, e você pode escondê-los de graça. Ele faz o mesmo com os Shorts do YouTube e com o feed Para você do TikTok.
 
 ---
 

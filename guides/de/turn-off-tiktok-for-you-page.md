@@ -22,7 +22,7 @@ Allein nicht. Wenn du das Limit erreichst, benachrichtigt dich TikTok, und du ka
 
 ### Wie höre ich auf, durch TikTok zu scrollen, und behalte meine DMs?
 
-Wenn du die TikTok-App mit der Bildschirmzeit des iPhones begrenzt, sind auch deine Nachrichten gesperrt. Öffne TikTok stattdessen in einer App, die „Für dich“ ausblendet und die Nachrichten lässt, etwa in minulo. Das Ausblenden ist kostenlos, und minulo kann die offizielle TikTok-App außerdem kostenlos für bis zu 2 Stunden pro Sperre sperren. Tippst du auf ihr Symbol, landest du in minulo.
+Wenn du die TikTok-App mit der Bildschirmzeit des iPhones begrenzt, sind auch deine Nachrichten gesperrt. Öffne TikTok stattdessen in einer App, die „Für dich“ ausblendet und die Nachrichten lässt, etwa in minulo. „Für dich“ kannst du dort kostenlos ausblenden und die offizielle TikTok-App außerdem kostenlos für bis zu 2 Stunden pro Sperre sperren. Tippst du auf ihr Symbol, landest du in minulo.
 
 ---
 

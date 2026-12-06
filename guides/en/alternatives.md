@@ -6,7 +6,7 @@ Best iPhone apps to block Instagram Reels and YouTube Shorts but keep DMs: in-ap
 
 ### Which one is the best?
 
-It depends on what you need. SocialLite has by far the most ratings (15,412 in the US) and sends push notifications. If you only use Instagram, Awhile is simple, and Nope is completely free in Safari. If you want more networks, minulo covers the most (10, including TikTok and Snapchat), and hiding is free. Fluid Friction lists 8, and UNDOOMED and Stillfeed 7.
+It depends on what you need. SocialLite has by far the most ratings (15,412 in the US) and sends push notifications. If you only use Instagram, Awhile is simple, and Nope is completely free in Safari. If you want more networks, minulo covers the most (10, including TikTok and Snapchat), and you can hide Reels and Shorts for free. Fluid Friction lists 8, and UNDOOMED and Stillfeed 7.
 
 ### What do the App Store ratings say?
 
@@ -22,7 +22,7 @@ Only WallHabit says it can block parts of apps such as Reels and Shorts, and its
 
 ### Which option is completely free?
 
-Nope says it is fully free, with no subscriptions or in-app purchases, and covers Instagram and YouTube in Safari. In minulo, hiding Reels, Shorts and suggested posts is free on all 10 networks; only Sleep mode, Hard Mode, a daily limit and blocks longer than 2 hours are paid.
+Nope says it is fully free, with no subscriptions or in-app purchases, and covers Instagram and YouTube in Safari. In minulo, you can hide Reels, Shorts and suggested posts for free on all 10 networks; only Sleep mode, Hard Mode, a daily limit and blocks longer than 2 hours are paid.
 
 ### What is a good SocialLite alternative?
 

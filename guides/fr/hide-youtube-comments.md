@@ -18,7 +18,7 @@ Oui. Désactivez Commentaires dans le menu de la roue dentée à côté de YouTu
 
 ### Puis-je masquer les Shorts en même temps ?
 
-Oui. Shorts, Recommandations de l’accueil et Tout l’accueil sauf la recherche sont des interrupteurs du même menu, et les masquer est gratuit aussi.
+Oui. Shorts, Recommandations de l’accueil et Tout l’accueil sauf la recherche sont des interrupteurs du même menu, et vous pouvez aussi les masquer gratuitement.
 
 ### Les commentaires sont-ils masqués dans l’app officielle de YouTube ?
 
@@ -26,7 +26,7 @@ Non. minulo ne peut pas modifier l’app officielle. Si vous voulez ne plus l’
 
 ### Est-ce gratuit ?
 
-Oui. Masquer les commentaires, les Shorts et les recommandations de l’accueil est gratuit, sans limite de durée. Le Mode sommeil, les blocages plus longs, le Mode strict et la Limite quotidienne font partie de minulo Pro.
+Oui. Vous pouvez masquer gratuitement les commentaires, les Shorts et les recommandations de l’accueil. Le Mode sommeil, les blocages plus longs, le Mode strict et la Limite quotidienne font partie de minulo Pro.
 
 ---
 

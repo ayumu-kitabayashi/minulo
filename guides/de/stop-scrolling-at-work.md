@@ -18,7 +18,7 @@ Meist wegen kurzer Lücken: Du wartest auf eine Antwort, etwas lädt, oder eine 
 
 ### Wie nutze ich Instagram beruflich, ohne mich ablenken zu lassen?
 
-Nutze es ohne den Feed. Auf dem iPhone öffnet minulo Instagram ohne Reels, Entdecken und vorgeschlagene Beiträge, während Posten, Kommentare und DMs weiter funktionieren. Das Ausblenden ist kostenlos. Für Stories und Anrufe brauchst du weiterhin die offizielle App.
+Nutze es ohne den Feed. Auf dem iPhone öffnet minulo Instagram ohne Reels, Entdecken und vorgeschlagene Beiträge, während Posten, Kommentare und DMs weiter funktionieren. Reels, Entdecken und vorgeschlagene Beiträge kannst du kostenlos ausblenden. Für Stories und Anrufe brauchst du weiterhin die offizielle App.
 
 ### Kann ich Social Media nur während der Arbeitszeit blockieren?
 

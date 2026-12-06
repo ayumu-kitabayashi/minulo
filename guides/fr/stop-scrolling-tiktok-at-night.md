@@ -22,7 +22,7 @@ Oui, avec minulo Pro : le Mode sommeil active le blocage tout seul à votre heur
 
 ### Existe-t-il un moyen gratuit d’arrêter TikTok la nuit ?
 
-Oui. Le temps d’arrêt avec Bloquer l’appareil, le mode de concentration Repos et les Heures de sommeil de TikTok sont gratuits. Dans minulo, masquer « Pour toi » est gratuit, et verrouiller l’app officielle est gratuit jusqu’à 2 heures par blocage.
+Oui. Le temps d’arrêt avec Bloquer l’appareil, le mode de concentration Repos et les Heures de sommeil de TikTok sont gratuits. Dans minulo, vous pouvez masquer gratuitement « Pour toi », et verrouiller gratuitement l’app officielle jusqu’à 2 heures par blocage.
 
 ---
 

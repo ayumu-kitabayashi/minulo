@@ -22,7 +22,7 @@ Sì, con minulo Pro: la Modalità sonno attiva il blocco da sola ogni notte all'
 
 ### Esiste un modo gratuito per fermare TikTok di notte?
 
-Sì. La Pausa di utilizzo con Blocca all'inizio della pausa, la full immersion Sonno e il Promemoria di sonno di TikTok sono gratis. In minulo nascondere Per te è gratis, e bloccare l'app ufficiale è gratis fino a 2 ore per blocco.
+Sì. La Pausa di utilizzo con Blocca all'inizio della pausa, la full immersion Sonno e il Promemoria di sonno di TikTok sono gratis. In minulo puoi nascondere Per te gratis e bloccare gratis l'app ufficiale fino a 2 ore per blocco.
 
 ---
 

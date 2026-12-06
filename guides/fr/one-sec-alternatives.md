@@ -14,7 +14,7 @@ Non, pas les Reels en particulier. one sec agit sur des apps entières : quand v
 
 ### one sec est-il gratuit ?
 
-Utiliser one sec avec une seule app est gratuit. Pour davantage d'apps, il faut one sec pro, proposé au mois, à l'année ou à vie. Dans minulo, masquer les Reels, les Shorts et les publications suggérées est gratuit, tout comme verrouiller les apps officielles jusqu'à 2 heures d'affilée.
+Utiliser one sec avec une seule app est gratuit. Pour davantage d'apps, il faut one sec pro, proposé au mois, à l'année ou à vie. Dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées, et verrouiller gratuitement les apps officielles jusqu'à 2 heures d'affilée.
 
 ### Qu'est-ce que one sec fait mieux qu'une app qui masque les Reels ?
 

@@ -18,7 +18,7 @@ Das hängt davon ab, was passieren soll, wenn du zur App greifst. Opal und Brick
 
 ### Was ist eine gute Opal-Alternative, wenn ich Instagram-DMs weiter brauche?
 
-Apps, die nur Reels und Shorts ausblenden, lassen die DMs funktionieren. minulo zeigt Instagram und 9 weitere Dienste mit ausgeblendeten Reels, Shorts und vorgeschlagenen Beiträgen und kann die offizielle Instagram-App sperren, sodass du stattdessen minulo öffnest. Das Ausblenden ist kostenlos.
+Apps, die nur Reels und Shorts ausblenden, lassen die DMs funktionieren. minulo zeigt Instagram und 9 weitere Dienste mit ausgeblendeten Reels, Shorts und vorgeschlagenen Beiträgen und kann die offizielle Instagram-App sperren, sodass du stattdessen minulo öffnest. Reels, Shorts und vorgeschlagene Beiträge kannst du kostenlos ausblenden.
 
 ### Blockiert Opal Instagram-DMs?
 

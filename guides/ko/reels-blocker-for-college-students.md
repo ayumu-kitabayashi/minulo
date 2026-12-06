@@ -18,7 +18,7 @@
 
 ### 무료로 할 수 있어요?
 
-네. DM은 남기고 릴스를 숨기는 건 minulo, UNDOOMED, Stillfeed에서 무료예요. minulo의 메시지만 쓰는 설정도 무료예요. instagram.com과 youtube.com용 Safari 확장인 Nope는 완전히 무료라고 밝히고 있어요.
+네. minulo, UNDOOMED, Stillfeed에서는 DM은 남기고 릴스를 무료로 숨길 수 있어요. minulo의 메시지만 쓰는 설정도 무료예요. instagram.com과 youtube.com용 Safari 확장인 Nope는 완전히 무료라고 밝히고 있어요.
 
 ### 유튜브 쇼츠와 틱톡에도 돼요?
 

@@ -22,7 +22,7 @@ O Facebook diz que os reels são recomendados com base no que pode ser relevante
 
 ### Dá para usar o Facebook sem Reels e manter as mensagens?
 
-No app oficial, não. No minulo, o Facebook abre com Reels e Watch ocultos, e Notificações, Mensagens, Amigos e Feed abrem da tela inicial do minulo. Ocultar é grátis.
+No app oficial, não. No minulo, o Facebook abre com Reels e Watch ocultos, e Notificações, Mensagens, Amigos e Feed abrem da tela inicial do minulo. Você pode ocultar Reels e Watch de graça.
 
 ---
 

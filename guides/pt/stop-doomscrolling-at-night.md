@@ -6,7 +6,7 @@ Parar de rolar a tela de madrugada no iPhone: Repouso com bloqueio, Foco Sono, t
 
 ### Como parar de rolar Reels e Shorts à noite no iPhone?
 
-Abra o Instagram e o YouTube no minulo, onde os Reels e os Shorts ficam ocultos de graça e as DMs e os vídeos normais continuam funcionando, e bloqueie os apps oficiais do Instagram e do YouTube na hora de dormir, na aba Bloquear do minulo. Bloquear é grátis por até 2 horas por vez, e o horário automático de toda noite é do Pro. Assim, se você tocar no ícone do Instagram na cama, vai parar no minulo, onde não há Reels para rolar. Se não tiver problema bloquear as DMs também, agende o Repouso em Ajustes > Tempo de Uso e ative Bloquear ao Repousar. O Foco Sono sozinho não impede que os apps abram.
+Abra o Instagram e o YouTube no minulo, onde os Reels e os Shorts ficam ocultos de graça e as DMs e os vídeos normais continuam funcionando, e bloqueie os apps oficiais do Instagram e do YouTube na hora de dormir, na aba Bloquear do minulo. Você pode bloqueá-los de graça por até 2 horas por vez, e o horário automático de toda noite é do Pro. Assim, se você tocar no ícone do Instagram na cama, vai parar no minulo, onde não há Reels para rolar. Se não tiver problema bloquear as DMs também, agende o Repouso em Ajustes > Tempo de Uso e ative Bloquear ao Repousar. O Foco Sono sozinho não impede que os apps abram.
 
 ### Como parar de ver Reels e Shorts na cama?
 
@@ -30,7 +30,7 @@ Só com o Tempo de Uso, não, porque ele bloqueia o app inteiro, DMs incluídas.
 
 ### Tem um jeito grátis de parar de rolar antes de dormir?
 
-Tem. O Repouso, o Foco Sono, os tons de cinza, o Limite do Feed dos Shorts do YouTube e o modo de descanso do Instagram são todos grátis. No minulo, esconder Reels e Shorts é grátis, e bloquear os apps oficiais é grátis por até 2 horas por bloqueio. Os agendamentos automáticos toda noite são do Pro.
+Tem. O Repouso, o Foco Sono, os tons de cinza, o Limite do Feed dos Shorts do YouTube e o modo de descanso do Instagram são todos grátis. No minulo, você pode esconder Reels e Shorts de graça e também bloquear os apps oficiais sem pagar, por até 2 horas por bloqueio. Os agendamentos automáticos toda noite são do Pro.
 
 ---
 

@@ -6,7 +6,7 @@ SocialLite ist eine eigene App, die die offiziellen Apps sperren kann, ScrollGua
 
 ### Was ist besser, SocialLite oder ScrollGuard?
 
-Das hängt davon ab, wo du scrollen willst. SocialLite ist eine eigene App, die die offiziellen Apps sperren kann und Push-Mitteilungen für Instagram und Snapchat hat. ScrollGuard bleibt in Safari, führt TikTok auf und hat eine Android-Version. minulo ist eine eigene App, die ebenfalls TikTok aufführt, und das Ausblenden ist kostenlos.
+Das hängt davon ab, wo du scrollen willst. SocialLite ist eine eigene App, die die offiziellen Apps sperren kann und Push-Mitteilungen für Instagram und Snapchat hat. ScrollGuard bleibt in Safari, führt TikTok auf und hat eine Android-Version. minulo ist eine eigene App, die ebenfalls TikTok aufführt. Reels und Shorts kannst du darin kostenlos ausblenden.
 
 ### Ist ScrollGuard sicher?
 

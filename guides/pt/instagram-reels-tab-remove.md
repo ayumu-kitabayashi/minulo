@@ -6,7 +6,7 @@ O Instagram não tem um ajuste que tire a aba Reels da barra de baixo. O que o I
 
 ### Dá para tirar a aba Reels do Instagram?
 
-No app do Instagram, não. O Instagram não anunciou nenhum ajuste que tire ou esconda a aba Reels, e não encontramos nenhum em outubro de 2026. Para usar o Instagram sem ela, abra o Instagram num app que esconda a aba, como o minulo, onde esconder é grátis e as DMs continuam funcionando.
+No app do Instagram, não. O Instagram não anunciou nenhum ajuste que tire ou esconda a aba Reels, e não encontramos nenhum em outubro de 2026. Para usar o Instagram sem ela, abra o Instagram num app que esconda a aba, como o minulo, onde dá para esconder a aba de graça e as DMs continuam funcionando.
 
 ### Dá para mudar a aba Reels de lugar ou trocar a ordem das abas no Instagram?
 
@@ -22,7 +22,7 @@ Não. O Tempo de Uso limita apps inteiros ou categorias de apps, não abas dentr
 
 ### Como uso o Instagram sem a aba Reels?
 
-Abra o Instagram no minulo, no iPhone. Ocultar a aba Reels e Ocultar Explorar tiram essas abas, e Todas as abas menos mensagens deixa só as DMs e as notificações. Esconder é grátis. O app oficial do Instagram não muda.
+Abra o Instagram no minulo, no iPhone. Ocultar a aba Reels e Ocultar Explorar tiram essas abas, e Todas as abas menos mensagens deixa só as DMs e as notificações. Dá para esconder essas abas de graça. O app oficial do Instagram não muda.
 
 ---
 

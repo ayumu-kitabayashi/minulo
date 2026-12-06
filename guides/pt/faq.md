@@ -6,7 +6,7 @@ Perguntas frequentes sobre o minulo, app para iPhone e Android que oculta só Re
 
 ### Posso ocultar os Reels do Instagram e continuar falando com amigos por DM?
 
-Sim. Quando você abre o Instagram dentro do minulo, as abas Reels e Explorar e as publicações sugeridas não aparecem. Suas DMs, as publicações dos seus amigos, as suas e os perfis continuam funcionando. Você escolhe o que ocultar item por item, e ocultar é grátis.
+Sim. Quando você abre o Instagram dentro do minulo, as abas Reels e Explorar e as publicações sugeridas não aparecem. Suas DMs, as publicações dos seus amigos, as suas e os perfis continuam funcionando. Você escolhe o que ocultar item por item, de graça.
 
 ### Posso usar o Instagram só para mensagens e grupos?
 
@@ -14,7 +14,7 @@ Pode. Ative «Todas as abas menos mensagens» no Instagram (o TikTok tem o mesmo
 
 ### Posso ocultar os Shorts do YouTube e continuar vendo vídeos normais?
 
-Sim. Quando você abre o YouTube dentro do minulo, a seção de Shorts da página inicial e a aba Shorts não aparecem. A busca, suas inscrições e os vídeos de duração normal continuam disponíveis. Ocultar os Shorts é grátis.
+Sim. Quando você abre o YouTube dentro do minulo, a seção de Shorts da página inicial e a aba Shorts não aparecem. A busca, suas inscrições e os vídeos de duração normal continuam disponíveis. Você pode ocultar os Shorts de graça.
 
 ### O que acontece quando toco no ícone de sempre do Instagram ou do TikTok?
 
@@ -32,9 +32,9 @@ O minulo nunca recebe seu usuário nem sua senha. Você entra diretamente na pá
 
 Quando você abre um Reel ou um Short recebido por DM, o minulo para você antes do fluxo sem fim de vídeos verticais. Se quiser mesmo assistir, toque em "Abrir por 5 min" para ver por cinco minutos. Depois de cinco minutos, o bloqueio volta sozinho.
 
-### Ocultar os Reels é grátis? O que o Pro adiciona?
+### Dá para ocultar os Reels de graça? O que o Pro adiciona?
 
-Ocultar Reels, Shorts e publicações sugeridas, e bloquear os apps oficiais, é grátis. Um bloqueio grátis dura até 2 horas, e você pode começar outro assim que ele terminar. O minulo Pro adiciona o Modo sono, que bloqueia os apps com uma hora de dormir e uma de acordar, as mesmas todas as noites, bloqueios de mais de 2 horas, o Modo Rígido, que torna desativar o bloqueio mais trabalhoso, e um limite diário para as redes. Os preços aparecem na App Store na sua moeda. O plano anual tem 7 dias de teste grátis para novos assinantes.
+Você pode ocultar Reels, Shorts e publicações sugeridas e bloquear os apps oficiais de graça. Um bloqueio grátis dura até 2 horas, e você pode começar outro assim que ele terminar. O minulo Pro adiciona o Modo sono, que bloqueia os apps com uma hora de dormir e uma de acordar, as mesmas todas as noites, bloqueios de mais de 2 horas, o Modo Rígido, que torna desativar o bloqueio mais trabalhoso, e um limite diário para as redes. Os preços aparecem na App Store na sua moeda. O plano anual tem 7 dias de teste grátis para novos assinantes.
 
 ### Eu posto no Instagram a trabalho. Posso usar o minulo?
 
@@ -46,11 +46,11 @@ Sim, são o mesmo app. O FeedMinus mudou de nome para minulo em setembro de 2026
 
 ### Em quais idiomas o minulo está? Existe versão para Android?
 
-O minulo é um app para iPhone disponível em 13 idiomas: português, inglês, japonês, coreano, chinês tradicional, alemão, francês, espanhol, italiano, indonésio, tailandês, vietnamita e russo. Você escolhe o idioma no app, em Perfil > Ajustes > Idioma. Desde 23 de novembro de 2026, o minulo também está no [Google Play](https://play.google.com/store/apps/details?id=app.feedminus) para Android. Também existe uma versão para Mac, que funciona no Safari e no Chrome.
+O app do minulo para iPhone está disponível em português, inglês, japonês, coreano, chinês tradicional, alemão, francês, espanhol, italiano, indonésio, tailandês, vietnamita e russo. Você escolhe o idioma no app, em Perfil > Ajustes > Idioma. Desde 23 de novembro de 2026, o minulo também está no [Google Play](https://play.google.com/store/apps/details?id=app.feedminus) para Android. Também existe uma versão para Mac, que funciona no Safari e no Chrome.
 
 ### Qual é a diferença entre o minulo e o SocialLite?
 
-Os dois ocultam os Reels e os Shorts, deixam você usar as DMs e podem bloquear os apps oficiais com o Tempo de Uso do iPhone e levar você à própria visualização. O SocialLite tem muito mais avaliações (15.412 nos EUA em 26 de outubro de 2026). O minulo também suporta TikTok, Threads, Pinterest e LinkedIn, que a página do SocialLite na App Store não menciona, e tem uma extensão para o Chrome. Ocultar Reels, Shorts e posts sugeridos no minulo é grátis. O minulo foi lançado em setembro de 2026 e ainda é novo.
+Os dois ocultam os Reels e os Shorts, deixam você usar as DMs e podem bloquear os apps oficiais com o Tempo de Uso do iPhone e levar você à própria visualização. O SocialLite tem muito mais avaliações (15.412 nos EUA em 26 de outubro de 2026). O minulo também suporta TikTok, Threads, Pinterest e LinkedIn, que a página do SocialLite na App Store não menciona, e tem uma extensão para o Chrome. No minulo, você pode ocultar Reels, Shorts e posts sugeridos de graça. O minulo foi lançado em setembro de 2026 e ainda é novo.
 
 ### O YouTube deixa colocar o limite de Shorts em 0. Ainda preciso do minulo?
 

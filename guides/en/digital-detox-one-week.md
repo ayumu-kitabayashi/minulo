@@ -22,7 +22,7 @@ Decide before you start. A walk, a book, cooking, exercise or seeing friends all
 
 ### Can I keep Instagram DMs during a digital detox?
 
-Yes, with minulo on iPhone. Turn on Every tab but DMs for Instagram and only DMs and notifications stay, while Reels, Explore and the feed are hidden. Hiding is free.
+Yes, with minulo on iPhone. Turn on Every tab but DMs for Instagram and only DMs and notifications stay, while Reels, Explore and the feed are hidden. This setting is free.
 
 ---
 

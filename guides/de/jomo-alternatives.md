@@ -1,6 +1,6 @@
 # Jomo-Alternativen, die Reels und Shorts ausblenden und DMs behalten (2026)
 
-Jomo sperrt Apps, Websites und Kategorien mit Sperren und Strict Mode. minulo blendet Reels und Shorts aus, Instagram-DMs funktionieren weiter. Das Ausblenden ist kostenlos.
+Jomo sperrt Apps, Websites und Kategorien mit Sperren und Strict Mode. minulo blendet Reels und Shorts aus, Instagram-DMs funktionieren weiter. Reels und Shorts kannst du kostenlos ausblenden.
 
 ## Kurze Antworten
 

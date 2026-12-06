@@ -30,7 +30,7 @@ Non solo con Tempo di utilizzo, perché blocca l'intera app, DM compresi. Con mi
 
 ### C'è un modo gratuito per smettere di scorrere prima di dormire?
 
-Sì. Pausa di utilizzo, full immersion Sonno, scala di grigi, il limite per il Feed di Shorts di YouTube e la modalità non disturbare di Instagram sono tutti gratis. In minulo nascondere Reels e Shorts è gratis, e bloccare le app ufficiali è gratis fino a 2 ore per blocco; gli orari automatici ogni notte sono in Pro.
+Sì. Pausa di utilizzo, full immersion Sonno, scala di grigi, il limite per il Feed di Shorts di YouTube e la modalità non disturbare di Instagram sono tutti gratis. In minulo puoi nascondere Reels e Shorts gratis e bloccare gratis le app ufficiali fino a 2 ore per blocco; gli orari automatici ogni notte sono in Pro.
 
 ---
 

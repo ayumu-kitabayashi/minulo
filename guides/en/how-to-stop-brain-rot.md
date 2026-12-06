@@ -22,7 +22,7 @@ Resetting clears what the app suggests, but the feed fills up again as you watch
 
 ### Is minulo free?
 
-Downloading minulo and hiding Reels and Shorts are free. Locking the official apps is free for up to 2 hours per block. minulo Pro adds longer blocks, Sleep mode, Hard Mode and a daily limit.
+You can download minulo and hide Reels and Shorts for free. You can lock the official apps for free, up to 2 hours per block. minulo Pro adds longer blocks, Sleep mode, Hard Mode and a daily limit.
 
 ---
 

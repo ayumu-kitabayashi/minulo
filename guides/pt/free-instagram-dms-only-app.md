@@ -10,7 +10,7 @@ Existe, sim: o ajuste Todas as abas menos mensagens do minulo é grátis. Ele oc
 
 ### Por que outros apps cobram pelo modo só DMs?
 
-Na maioria dos apps desse tipo, ocultar os Reels é grátis e as visualizações mais restritas são pagas. O UNDOOMED (segundo o site) e o Stillfeed colocam o modo só mensagens no Pro, o Reelmute no Premium, e o Konvo exige uma assinatura até para usar as DMs.
+Na maioria dos apps desse tipo, você pode ocultar os Reels de graça, e as visualizações mais restritas são pagas. O UNDOOMED (segundo o site) e o Stillfeed colocam o modo só mensagens no Pro, o Reelmute no Premium, e o Konvo exige uma assinatura até para usar as DMs.
 
 ### Os grupos continuam funcionando?
 

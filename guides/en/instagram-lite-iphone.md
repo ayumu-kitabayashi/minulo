@@ -6,7 +6,7 @@ Instagram Lite is on Google Play for Android, and we found no Instagram Lite on 
 
 ### Is Instagram Lite available on iPhone?
 
-We found no Instagram Lite when we searched the App Store in the US, Japan, Korea and India on 2026-11-01. Google Play lists it for Android. On iPhone, minulo opens Instagram with Reels and Explore hidden while DMs keep working, and hiding is free.
+We found no Instagram Lite when we searched the App Store in the US, Japan, Korea and India on 2026-11-01. Google Play lists it for Android. On iPhone, minulo opens Instagram with Reels and Explore hidden while DMs keep working, and you can hide both for free.
 
 ### What is the simplest way to use Instagram on iPhone?
 

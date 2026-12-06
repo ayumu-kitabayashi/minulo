@@ -6,7 +6,7 @@ Phone out for homework, an hour of Reels later. minulo is a free iPhone app that
 
 ### Is it free to use?
 
-Yes. Hiding Reels, Shorts and TikTok For You is free. Blocking the official apps is also free for up to 2 hours at a time and can be started again any number of times. Longer blocks and Sleep mode are part of minulo Pro.
+Yes. You can hide Reels, Shorts and TikTok For You for free. You can also block the official apps for free, up to 2 hours at a time, and start a new block any number of times. Longer blocks and Sleep mode are part of minulo Pro.
 
 ### What about Android?
 

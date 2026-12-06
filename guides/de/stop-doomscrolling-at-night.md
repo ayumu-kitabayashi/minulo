@@ -6,7 +6,7 @@ Nachts nicht mehr scrollen: Auszeit mit „Zur Auszeit blockieren“, Fokus „S
 
 ### Wie höre ich nachts auf dem iPhone auf, durch Reels und Shorts zu scrollen?
 
-Öffne Instagram und YouTube in minulo, wo Reels und Shorts kostenlos ausgeblendet sind und DMs und normale Videos weiter funktionieren, und sperr die offiziellen Apps von Instagram und YouTube zur Schlafenszeit im Tab Blockieren von minulo. Das Sperren ist kostenlos für bis zu 2 Stunden pro Sperre, ein automatischer Zeitplan für jede Nacht gehört zu Pro. Tippst du im Bett auf das Instagram-Symbol, landest du dann in minulo, wo es keine Reels zum Scrollen gibt. Wenn auch die DMs gesperrt sein dürfen, plane unter Einstellungen > Bildschirmzeit eine Auszeit und aktiviere „Zur Auszeit blockieren“. Der Fokus „Schlafen“ allein verhindert nicht, dass sich Apps öffnen.
+Öffne Instagram und YouTube in minulo, wo Reels und Shorts kostenlos ausgeblendet sind und DMs und normale Videos weiter funktionieren, und sperr die offiziellen Apps von Instagram und YouTube zur Schlafenszeit im Tab Blockieren von minulo. Du kannst sie kostenlos für bis zu 2 Stunden pro Sperre sperren, und ein automatischer Zeitplan für jede Nacht gehört zu Pro. Tippst du im Bett auf das Instagram-Symbol, landest du dann in minulo, wo es keine Reels zum Scrollen gibt. Wenn auch die DMs gesperrt sein dürfen, plane unter Einstellungen > Bildschirmzeit eine Auszeit und aktiviere „Zur Auszeit blockieren“. Der Fokus „Schlafen“ allein verhindert nicht, dass sich Apps öffnen.
 
 ### Wie höre ich auf, im Bett Reels und Shorts zu schauen?
 

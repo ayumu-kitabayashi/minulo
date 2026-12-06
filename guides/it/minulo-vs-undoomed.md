@@ -14,7 +14,7 @@ Sull'App Store USA ha 108 valutazioni con una media di 4,3 stelle (ottobre 2026)
 
 ### UNDOOMED è gratis?
 
-Si scarica gratis. La sua scheda sull'App Store dice che le opzioni cambiano a seconda del servizio e del piano e che i filtri avanzati richiedono Pro, e il suo sito mette Messages Only tra le funzioni Pro. In minulo nascondere Reels, Shorts e post suggeriti è gratis, e lo è anche l'impostazione con solo i DM; Pro aggiunge la Modalità sonno, la Modalità rigida e il Limite giornaliero.
+Si scarica gratis. La sua scheda sull'App Store dice che le opzioni cambiano a seconda del servizio e del piano e che i filtri avanzati richiedono Pro, e il suo sito mette Messages Only tra le funzioni Pro. In minulo puoi nascondere Reels, Shorts e post suggeriti gratis, e anche l'impostazione con solo i DM non costa nulla; Pro aggiunge la Modalità sonno, la Modalità rigida e il Limite giornaliero.
 
 ### Quale conviene a uno studente che ha bisogno di Instagram per le chat di gruppo?
 

@@ -22,7 +22,7 @@ No. Snapchat says it treats hiding, skipping and reporting as signs that you don
 
 ### How do I hide Spotlight on Snapchat but keep my chats?
 
-iPhone Screen Time limits the whole Snapchat app, chats included, so it does not help here. Use an app that opens Snapchat with Spotlight hidden. In minulo, hiding Spotlight and Discover is free, and chat opens straight from the home screen.
+iPhone Screen Time limits the whole Snapchat app, chats included, so it does not help here. Use an app that opens Snapchat with Spotlight hidden. In minulo, you can hide Spotlight and Discover for free, and chat opens straight from the home screen.
 
 ---
 

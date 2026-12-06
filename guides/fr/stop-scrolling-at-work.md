@@ -18,7 +18,7 @@ En général à cause de petits creux : attendre une réponse, un écran de char
 
 ### Comment utiliser Instagram pour le travail sans se laisser distraire ?
 
-Utilisez-le sans le fil. Sur iPhone, minulo ouvre Instagram avec les Reels, Explorer et les publications suggérées masqués, tandis que publier, commenter et les messages continuent de fonctionner. Le masquage est gratuit. Les Stories et les appels demandent toujours l’app officielle.
+Utilisez-le sans le fil. Sur iPhone, minulo ouvre Instagram avec les Reels, Explorer et les publications suggérées masqués, tandis que publier, commenter et les messages continuent de fonctionner. Vous pouvez masquer gratuitement les Reels, Explorer et les publications suggérées. Les Stories et les appels demandent toujours l’app officielle.
 
 ### Peut-on bloquer les réseaux sociaux seulement pendant les heures de travail ?
 

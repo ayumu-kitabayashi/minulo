@@ -22,7 +22,7 @@ Wenn dein Passwort gespeichert ist, hilft das Löschen der App mehr als das Abme
 
 ### Wie bleibe ich in der Prüfungszeit von Social Media weg, ohne die Gruppenchats zu verlieren?
 
-Behalte die Chats und entferne die endlosen Feeds. Auf dem iPhone öffnet minulo Instagram mit „Alle Tabs außer DMs“ nur mit DMs und Benachrichtigungen, blendet YouTube Shorts und den Für-dich-Feed von TikTok aus und kann die offiziellen Apps während der Lernzeiten sperren. Das Ausblenden ist kostenlos.
+Behalte die Chats und entferne die endlosen Feeds. Auf dem iPhone öffnet minulo Instagram mit „Alle Tabs außer DMs“ nur mit DMs und Benachrichtigungen, blendet YouTube Shorts und den Für-dich-Feed von TikTok aus und kann die offiziellen Apps während der Lernzeiten sperren. Die Feeds kannst du kostenlos ausblenden.
 
 ---
 

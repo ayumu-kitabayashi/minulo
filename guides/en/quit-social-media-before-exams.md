@@ -22,7 +22,7 @@ If your password is saved, deleting the app helps more than logging out because 
 
 ### How do I stay off social media during exams but keep group chats?
 
-Keep the chats and remove the endless feeds. On iPhone, minulo opens Instagram with only DMs and notifications when you turn on Every tab but DMs, hides YouTube Shorts and TikTok's For You feed, and can lock the official apps during study sessions. Hiding is free.
+Keep the chats and remove the endless feeds. On iPhone, minulo opens Instagram with only DMs and notifications when you turn on Every tab but DMs, hides YouTube Shorts and TikTok's For You feed, and can lock the official apps during study sessions. You can hide the feeds for free.
 
 ---
 

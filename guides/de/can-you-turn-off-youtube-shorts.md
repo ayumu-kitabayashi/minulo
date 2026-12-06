@@ -14,7 +14,7 @@ Nein. Bei 0 Minuten erscheint im Shorts-Feed ein Hinweis, und laut YouTube-Hilfe
 
 ### Kann ich Shorts ausschalten und normale YouTube-Videos behalten?
 
-In der YouTube-App selbst nicht. Öffne YouTube in minulo und schalte „Shorts-Leiste ausblenden“ und „Shorts-Tab ausblenden“ ein; normale Videos, Abos, „Später ansehen“ und die Suche funktionieren weiter. Das Ausblenden ist kostenlos.
+In der YouTube-App selbst nicht. Öffne YouTube in minulo und schalte „Shorts-Leiste ausblenden“ und „Shorts-Tab ausblenden“ ein; normale Videos, Abos, „Später ansehen“ und die Suche funktionieren weiter. Shorts kannst du kostenlos ausblenden.
 
 ### Verschwinden Shorts, wenn ich den Wiedergabeverlauf ausschalte?
 

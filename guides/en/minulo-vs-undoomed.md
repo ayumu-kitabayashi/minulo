@@ -22,7 +22,7 @@ UNDOOMED has 108 US ratings (average 4.3) and has been on the App Store since Oc
 
 ### Is UNDOOMED free?
 
-It is free to download. Its App Store listing says options vary by network and plan and that advanced filters require Pro, and its website lists Messages Only under Pro. In minulo, hiding Reels, Shorts and suggested posts and the DMs-only setting are free; Pro adds Sleep mode, Hard Mode and a daily limit.
+It is free to download. Its App Store listing says options vary by network and plan and that advanced filters require Pro, and its website lists Messages Only under Pro. In minulo, you can hide Reels, Shorts and suggested posts and use the DMs-only setting for free; Pro adds Sleep mode, Hard Mode and a daily limit.
 
 ### Is UNDOOMED safe?
 

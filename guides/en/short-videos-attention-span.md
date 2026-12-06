@@ -22,7 +22,7 @@ No study has set a safe number of minutes. The research compares people who watc
 
 ### Can I block Reels and Shorts but keep Instagram and YouTube?
 
-Yes. On iPhone, minulo opens Instagram and YouTube with Reels and Shorts hidden while DMs, search and regular videos keep working. Hiding them is free.
+Yes. On iPhone, minulo opens Instagram and YouTube with Reels and Shorts hidden while DMs, search and regular videos keep working. You can hide Reels and Shorts for free.
 
 ---
 

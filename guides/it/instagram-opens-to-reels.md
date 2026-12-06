@@ -22,7 +22,7 @@ No. A ottobre 2026 non abbiamo trovato nel Centro assistenza di Instagram un'imp
 
 ### Come apro Instagram direttamente sui DM?
 
-Nell'app di Instagram non abbiamo trovato un'impostazione per farlo. In minulo, Messaggi si apre direttamente dalla schermata principale di minulo, e puoi attivare Tutte le schede tranne i DM così restano solo i DM e le notifiche. Nascondere è gratis.
+Nell'app di Instagram non abbiamo trovato un'impostazione per farlo. In minulo, Messaggi si apre direttamente dalla schermata principale di minulo, e puoi attivare Tutte le schede tranne i DM così restano solo i DM e le notifiche. Puoi nascondere le altre schede gratis.
 
 ---
 

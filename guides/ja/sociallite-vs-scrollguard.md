@@ -6,7 +6,7 @@ SocialLite は公式アプリも止められる独立したアプリ、ScrollGua
 
 ### SocialLite と ScrollGuard はどちらがいい？
 
-どこで SNS を見たいかによります。SocialLite は独立したアプリで、公式アプリを止められ、インスタと Snapchat のプッシュ通知があります。ScrollGuard は Safari のまま使え、TikTok に対応し、Android 版もあります。minulo は独立したアプリで TikTok にも対応し、消すのは無料です。
+どこで SNS を見たいかによります。SocialLite は独立したアプリで、公式アプリを止められ、インスタと Snapchat のプッシュ通知があります。ScrollGuard は Safari のまま使え、TikTok に対応し、Android 版もあります。minulo は独立したアプリで TikTok にも対応し、リールやショートは無料で消せます。
 
 ### ScrollGuard は安全？
 

@@ -6,7 +6,7 @@ iPhone-Apps, die Instagram Reels und YouTube Shorts ausblenden und DMs behalten:
 
 ### Welche App ist die beste?
 
-Das hängt davon ab, was du brauchst. SocialLite hat mit Abstand die meisten Bewertungen (15.412 in den USA) und schickt Push-Benachrichtigungen. Wenn du nur Instagram nutzt, ist Awhile einfach, und Nope ist in Safari komplett kostenlos. Wenn du mehr Netzwerke willst, deckt minulo am meisten ab (10, auch TikTok und Snapchat), und das Ausblenden ist kostenlos. UNDOOMED und Stillfeed decken je 7 ab.
+Das hängt davon ab, was du brauchst. SocialLite hat mit Abstand die meisten Bewertungen (15.412 in den USA) und schickt Push-Benachrichtigungen. Wenn du nur Instagram nutzt, ist Awhile einfach, und Nope ist in Safari komplett kostenlos. Wenn du mehr Netzwerke willst, deckt minulo am meisten ab (10, auch TikTok und Snapchat), und dort kannst du Reels und Shorts kostenlos ausblenden. UNDOOMED und Stillfeed decken je 7 ab.
 
 ### Wie sind die Bewertungen?
 

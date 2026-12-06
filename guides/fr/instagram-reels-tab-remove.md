@@ -22,7 +22,7 @@ Non. Temps d’écran limite des apps entières ou des catégories d’apps, pas
 
 ### Comment utiliser Instagram sans l’onglet Reels ?
 
-Ouvrez Instagram dans minulo sur iPhone. Masquer l’onglet Reels et Masquer Explorer retirent ces onglets, et Tous les onglets sauf les messages ne laisse que les messages et les notifications. Le masquage est gratuit. L’app officielle Instagram elle-même ne change pas.
+Ouvrez Instagram dans minulo sur iPhone. Masquer l’onglet Reels et Masquer Explorer retirent ces onglets, et Tous les onglets sauf les messages ne laisse que les messages et les notifications. Vous pouvez masquer ces onglets gratuitement. L’app officielle Instagram elle-même ne change pas.
 
 ---
 

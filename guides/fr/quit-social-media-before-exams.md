@@ -22,7 +22,7 @@ Si votre mot de passe est enregistré, supprimer l’app aide plus que se décon
 
 ### Comment rester loin des réseaux sociaux pendant les examens sans quitter les groupes ?
 
-Gardez les conversations et retirez les fils sans fin. Sur iPhone, minulo ouvre Instagram avec seulement les messages et les notifications quand vous activez Tous les onglets sauf les messages, masque les Shorts de YouTube et le fil « Pour toi » de TikTok, et peut verrouiller les apps officielles pendant les séances de révision. Le masquage est gratuit.
+Gardez les conversations et retirez les fils sans fin. Sur iPhone, minulo ouvre Instagram avec seulement les messages et les notifications quand vous activez Tous les onglets sauf les messages, masque les Shorts de YouTube et le fil « Pour toi » de TikTok, et peut verrouiller les apps officielles pendant les séances de révision. Vous pouvez masquer gratuitement les Reels, les Shorts et « Pour toi ».
 
 ---
 

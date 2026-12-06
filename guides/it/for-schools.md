@@ -6,7 +6,7 @@ Aperto il telefono per i compiti, passata un'ora sui Reels. minulo è un'app gra
 
 ### È gratis?
 
-Sì. Nascondere Reels, Shorts e i Per te di TikTok è gratis. Anche bloccare le app ufficiali è gratis, fino a 2 ore alla volta, e si può riavviare tutte le volte che si vuole. I blocchi più lunghi e la Modalità sonno fanno parte di minulo Pro.
+Sì. Si possono nascondere gratis Reels, Shorts e i Per te di TikTok. Anche le app ufficiali si possono bloccare gratis, fino a 2 ore alla volta, e il blocco si può riavviare tutte le volte che si vuole. I blocchi più lunghi e la Modalità sonno fanno parte di minulo Pro.
 
 ### E su Android?
 

@@ -18,7 +18,7 @@ Tempo di utilizzo blocca l'intera app di Instagram, quindi le chat di gruppo res
 
 ### Esiste un'opzione gratuita?
 
-Sì. Nascondere i Reels tenendo i DM è gratis in minulo, UNDOOMED e Stillfeed, e anche l'impostazione solo messaggi di minulo è gratis. Nope, un'estensione per Safari per instagram.com e youtube.com, dice di essere completamente gratis.
+Sì. In minulo, UNDOOMED e Stillfeed puoi nascondere i Reels gratis e tenere i DM, e anche l'impostazione solo messaggi di minulo non costa nulla. Nope, un'estensione per Safari per instagram.com e youtube.com, dice di essere completamente gratis.
 
 ### Funziona anche per gli Shorts di YouTube e per TikTok?
 

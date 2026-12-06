@@ -6,7 +6,7 @@ Unhook는 Chrome, Firefox, Edge용 브라우저 확장이고 스토어 설명에
 
 ### Unhook 아이폰 앱이 있나요?
 
-Unhook 확장 프로그램 사이트에 있는 건 Chrome, Firefox, Edge용이고, Chrome 웹 스토어 설명에는 Safari나 아이폰 이야기가 없어요. App Store에 Be Timeful Inc의 'Unhook:'이 있지만 같은 개발사인지는 확인하지 못했어요. 아이폰에서는 minulo로 유튜브 쇼츠, 홈 추천, 댓글을 숨길 수 있고 숨기기는 무료예요.
+Unhook 확장 프로그램 사이트에 있는 건 Chrome, Firefox, Edge용이고, Chrome 웹 스토어 설명에는 Safari나 아이폰 이야기가 없어요. App Store에 Be Timeful Inc의 'Unhook:'이 있지만 같은 개발사인지는 확인하지 못했어요. 아이폰에서는 minulo로 유튜브 쇼츠, 홈 추천, 댓글을 무료로 숨길 수 있어요.
 
 ### Unhook는 아이폰 Safari에서 되나요?
 
@@ -26,7 +26,7 @@ minulo 안에서는 돼요. 댓글은 유튜브에서 숨길 수 있는 항목 �
 
 ### minulo는 무료인가요?
 
-쇼츠, 홈 추천, 댓글 숨기기는 무료이고 시간 제한도 없어요. 수면 모드, 2시간보다 긴 차단, 하드 모드, 하루 한도는 minulo Pro예요.
+쇼츠, 홈 추천, 댓글은 무료로 숨길 수 있어요. 수면 모드, 2시간보다 긴 차단, 하드 모드, 하루 한도는 minulo Pro예요.
 
 ---
 

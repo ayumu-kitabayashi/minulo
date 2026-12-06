@@ -6,7 +6,7 @@ Unhook ist eine Browsererweiterung für Chrome, Firefox und Edge, und ihr Eintra
 
 ### Gibt es eine Unhook-App fürs iPhone?
 
-Die Website der Unhook-Erweiterung bietet sie für Chrome, Firefox und Edge an, und der Eintrag im Chrome Web Store erwähnt weder Safari noch das iPhone. Im App Store gibt es eine App namens „Unhook:“ von Be Timeful Inc, aber wir konnten nicht bestätigen, dass sie vom selben Entwickler stammt. minulo blendet auf dem iPhone YouTube Shorts, Empfehlungen auf der Startseite und Kommentare aus, und das Ausblenden ist kostenlos.
+Die Website der Unhook-Erweiterung bietet sie für Chrome, Firefox und Edge an, und der Eintrag im Chrome Web Store erwähnt weder Safari noch das iPhone. Im App Store gibt es eine App namens „Unhook:“ von Be Timeful Inc, aber wir konnten nicht bestätigen, dass sie vom selben Entwickler stammt. minulo blendet auf dem iPhone YouTube Shorts, Empfehlungen auf der Startseite und Kommentare kostenlos aus.
 
 ### Funktioniert Unhook in Safari auf dem iPhone?
 
@@ -26,7 +26,7 @@ Nein. Shorts und Empfehlungen sind nur ausgeblendet, wenn du YouTube in minulo �
 
 ### Ist minulo kostenlos?
 
-Das Ausblenden von Shorts, Empfehlungen auf der Startseite und Kommentaren ist kostenlos und ohne Zeitlimit. Der Schlafmodus, Sperren über 2 Stunden, der Hardmodus und das Tageslimit gehören zu minulo Pro.
+Shorts, Empfehlungen auf der Startseite und Kommentare kannst du kostenlos ausblenden. Der Schlafmodus, Sperren über 2 Stunden, der Hardmodus und das Tageslimit gehören zu minulo Pro.
 
 ---
 

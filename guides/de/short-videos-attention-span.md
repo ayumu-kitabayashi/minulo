@@ -22,7 +22,7 @@ Keine Studie hat eine sichere Anzahl von Minuten festgelegt. Die Forschung vergl
 
 ### Kann ich Reels und Shorts blockieren und Instagram und YouTube behalten?
 
-Ja. Auf dem iPhone öffnet minulo Instagram und YouTube ohne Reels und Shorts, während DMs, die Suche und normale Videos weiter funktionieren. Das Ausblenden ist kostenlos.
+Ja. Auf dem iPhone öffnet minulo Instagram und YouTube ohne Reels und Shorts, während DMs, die Suche und normale Videos weiter funktionieren. Reels und Shorts kannst du kostenlos ausblenden.
 
 ---
 

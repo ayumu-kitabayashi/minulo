@@ -6,7 +6,7 @@ Unhook est une extension de navigateur pour Chrome, Firefox et Edge, et sa fiche
 
 ### Existe-t-il une app Unhook pour iPhone ?
 
-Le site de l’extension Unhook la propose pour Chrome, Firefox et Edge, et sa fiche sur le Chrome Web Store ne mentionne ni Safari ni l’iPhone. Une app nommée « Unhook: », éditée par Be Timeful Inc, existe sur l’App Store, mais nous n’avons pas pu confirmer qu’elle vient du même développeur. minulo masque les Shorts, les recommandations de l’accueil et les commentaires de YouTube sur iPhone, et masquer est gratuit.
+Le site de l’extension Unhook la propose pour Chrome, Firefox et Edge, et sa fiche sur le Chrome Web Store ne mentionne ni Safari ni l’iPhone. Une app nommée « Unhook: », éditée par Be Timeful Inc, existe sur l’App Store, mais nous n’avons pas pu confirmer qu’elle vient du même développeur. Sur iPhone, vous pouvez masquer gratuitement avec minulo les Shorts, les recommandations de l’accueil et les commentaires de YouTube.
 
 ### Unhook fonctionne-t-il dans Safari sur iPhone ?
 
@@ -26,7 +26,7 @@ Non. Les Shorts et les recommandations ne sont masqués que lorsque vous ouvrez 
 
 ### minulo est-il gratuit ?
 
-Masquer les Shorts, les recommandations de l’accueil et les commentaires est gratuit, sans limite de durée. Le Mode sommeil, les blocages de plus de 2 heures, le Mode strict et la Limite quotidienne font partie de minulo Pro.
+Vous pouvez masquer gratuitement les Shorts, les recommandations de l’accueil et les commentaires. Le Mode sommeil, les blocages de plus de 2 heures, le Mode strict et la Limite quotidienne font partie de minulo Pro.
 
 ---
 

@@ -22,7 +22,7 @@ Decídelo antes de empezar. Un paseo, un libro, cocinar, hacer ejercicio o queda
 
 ### ¿Puedo quedarme con los mensajes de Instagram durante una desintoxicación digital?
 
-Sí, con minulo en el iPhone. Activa Todas las pestañas menos los mensajes para Instagram y solo quedan los mensajes y las notificaciones, mientras los Reels, Explorar y el feed quedan ocultos. Ocultar es gratis.
+Sí, con minulo en el iPhone. Activa Todas las pestañas menos los mensajes para Instagram y solo quedan los mensajes y las notificaciones, mientras los Reels, Explorar y el feed quedan ocultos. Esta vista es gratis.
 
 ---
 

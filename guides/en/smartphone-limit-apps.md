@@ -6,7 +6,7 @@
 
 ### Are there free apps to limit screen time on iPhone?
 
-Yes. iPhone Screen Time is built in and free, and every app in this table is free to download. What is free differs by app: one sec is free for one app, and in minulo hiding Reels and Shorts and blocking the official apps for up to 2 hours at a time are free.
+Yes. iPhone Screen Time is built in and free, and every app in this table is free to download. What is free differs by app: one sec is free for one app, and in minulo you can hide Reels and Shorts and block the official apps for up to 2 hours at a time for free.
 
 ### What is the best social media blocker app?
 

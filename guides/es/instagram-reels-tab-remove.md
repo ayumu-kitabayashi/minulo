@@ -22,7 +22,7 @@ No. Tiempo de uso limita apps enteras o categorías de apps, no pestañas dentro
 
 ### ¿Cómo uso Instagram sin la pestaña de Reels?
 
-Abre Instagram en minulo en el iPhone. Ocultar la pestaña Reels y Ocultar Explorar quitan esas pestañas, y Todas las pestañas menos los mensajes deja solo los mensajes directos y las notificaciones. Ocultar es gratis. La app oficial de Instagram no cambia.
+Abre Instagram en minulo en el iPhone. Ocultar la pestaña Reels y Ocultar Explorar quitan esas pestañas, y Todas las pestañas menos los mensajes deja solo los mensajes directos y las notificaciones. Puedes ocultar estas pestañas gratis. La app oficial de Instagram no cambia.
 
 ---
 

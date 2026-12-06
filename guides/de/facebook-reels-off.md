@@ -22,7 +22,7 @@ Laut Facebook werden Reels nach Relevanz empfohlen. Dabei zählen Signale wie da
 
 ### Kann ich Facebook ohne Reels nutzen und meine Nachrichten behalten?
 
-In der offiziellen App nicht. In minulo öffnet sich Facebook mit ausgeblendeten Reels und Watch, und Benachrichtigungen, Nachrichten, Freunde und Feed öffnest du vom minulo-Startbildschirm. Das Ausblenden ist kostenlos.
+In der offiziellen App nicht. In minulo öffnet sich Facebook mit ausgeblendeten Reels und Watch, und Benachrichtigungen, Nachrichten, Freunde und Feed öffnest du vom minulo-Startbildschirm. Reels und Watch kannst du kostenlos ausblenden.
 
 ---
 

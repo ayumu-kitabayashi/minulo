@@ -10,7 +10,7 @@ O minulo não tem conta e nunca recebe seu usuário nem sua senha das redes soci
 
 ### O minulo é confiável?
 
-O minulo está na App Store (vendedor: ayumu kitabayashi) e é feito pela ReliefNote, uma empresa individual de Hokkaido, no Japão, fundada em julho de 2025 por Ayumu Kitabayashi. Ocultar os Reels e os Shorts é grátis. É um app novo (setembro de 2026), então ainda tem poucas avaliações.
+O minulo está na App Store (vendedor: ayumu kitabayashi) e é feito pela ReliefNote, uma empresa individual de Hokkaido, no Japão, fundada em julho de 2025 por Ayumu Kitabayashi. Você pode ocultar os Reels e os Shorts de graça. É um app novo (setembro de 2026), então ainda tem poucas avaliações.
 
 ### O minulo consegue ver a minha senha do Instagram?
 

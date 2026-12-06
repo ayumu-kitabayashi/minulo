@@ -1,12 +1,12 @@
 # Existe News Feed Eradicator para iPhone? Como ocultar os feeds das redes sociais e manter as mensagens (2026)
 
-O News Feed Eradicator é uma extensão do Chrome. No iPhone, o minulo oculta os feeds do Facebook, do LinkedIn, do Instagram e do YouTube enquanto as mensagens continuam funcionando, e ocultar é grátis.
+O News Feed Eradicator é uma extensão do Chrome. No iPhone, o minulo oculta os feeds do Facebook, do LinkedIn, do Instagram e do YouTube enquanto as mensagens continuam funcionando, e você pode ocultá-los de graça.
 
 ## Respostas curtas
 
 ### O News Feed Eradicator está disponível para iPhone?
 
-A página dele na Chrome Web Store descreve uma extensão do Chrome e não menciona iPhone nem Safari. No iPhone, o minulo oculta o feed inicial do Facebook, o feed de notícias do LinkedIn e todas as abas do Instagram menos as mensagens, e ocultar é grátis.
+A página dele na Chrome Web Store descreve uma extensão do Chrome e não menciona iPhone nem Safari. No iPhone, o minulo oculta o feed inicial do Facebook, o feed de notícias do LinkedIn e todas as abas do Instagram menos as mensagens, e você pode ocultar esses feeds e abas de graça.
 
 ### Dá para ocultar o feed do Facebook no iPhone e manter as mensagens?
 
@@ -26,7 +26,7 @@ Não. Os itens ocultos só ficam ocultos dentro do minulo. Para não abrir os ap
 
 ### O minulo é grátis?
 
-Ocultar é grátis nas 10 redes, sem limite de tempo. O Modo sono, bloqueios mais longos, o Modo Rígido e o limite diário fazem parte do minulo Pro.
+Nas 10 redes, dá para ocultar o que você escolher de graça. O Modo sono, bloqueios mais longos, o Modo Rígido e o limite diário fazem parte do minulo Pro.
 
 ---
 

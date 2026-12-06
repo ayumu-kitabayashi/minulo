@@ -22,7 +22,7 @@ Nenhum estudo definiu um número seguro de minutos. As pesquisas comparam quem a
 
 ### Dá para bloquear Reels e Shorts e continuar com o Instagram e o YouTube?
 
-Dá. No iPhone, o minulo abre o Instagram e o YouTube com os Reels e os Shorts escondidos, enquanto as DMs, a busca e os vídeos normais continuam funcionando. Esconder é grátis.
+Dá. No iPhone, o minulo abre o Instagram e o YouTube com os Reels e os Shorts escondidos, enquanto as DMs, a busca e os vídeos normais continuam funcionando. Você pode esconder os Reels e os Shorts de graça.
 
 ---
 

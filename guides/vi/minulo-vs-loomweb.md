@@ -6,7 +6,7 @@ LoomWeb hay minulo? LoomWeb ẩn Reels trên 4 mạng, có bản Android và gó
 
 ### LoomWeb và minulo khác nhau thế nào?
 
-Cả hai đều mở mạng xã hội ngay trong ứng dụng, ẩn Reels, Shorts và bảng tin đề xuất, và đều giữ lại tin nhắn. LoomWeb hỗ trợ Instagram, YouTube, X và Facebook, có bản Android, gói Pro rẻ hơn kèm lựa chọn mua trọn đời, và có nhiều đánh giá hơn ở Mỹ. minulo hỗ trợ 10 mạng, gồm TikTok, Threads và Reddit, mọi tính năng ẩn đều miễn phí, có thể khóa ứng dụng chính thức bằng Thời gian sử dụng, có bản Mac và ứng dụng bằng 13 ngôn ngữ, trong đó có tiếng Việt.
+Cả hai đều mở mạng xã hội ngay trong ứng dụng, ẩn Reels, Shorts và bảng tin đề xuất, và đều giữ lại tin nhắn. LoomWeb hỗ trợ Instagram, YouTube, X và Facebook, có bản Android, gói Pro rẻ hơn kèm lựa chọn mua trọn đời, và có nhiều đánh giá hơn ở Mỹ. minulo hỗ trợ 10 mạng, gồm TikTok, Threads và Reddit, cho bạn ẩn Reels và Shorts miễn phí, có thể khóa ứng dụng chính thức bằng Thời gian sử dụng, dùng được trên iPhone và Android (Google Play), và có cả bản Mac.
 
 ### LoomWeb giá bao nhiêu?
 

@@ -6,7 +6,7 @@ Instagram n’a aucun réglage pour retirer l’onglet Explorer. Comment changer
 
 ### Peut-on supprimer la page Explorer sur Instagram ?
 
-Pas avec un réglage. En octobre 2026, nous n’en avons pas trouvé dans l’aide d’Instagram. Vous pouvez changer ce qu’Explorer affiche, mais l’onglet reste. Pour le masquer, ouvrez Instagram dans une app qui masque Explorer, comme minulo, où c’est gratuit et où les messages continuent de fonctionner.
+Pas avec un réglage. En octobre 2026, nous n’en avons pas trouvé dans l’aide d’Instagram. Vous pouvez changer ce qu’Explorer affiche, mais l’onglet reste. Pour le masquer, ouvrez Instagram dans une app qui masque Explorer, comme minulo, où vous pouvez le masquer gratuitement et où les messages continuent de fonctionner.
 
 ### Comment nettoyer sa page Explorer sur Instagram ?
 

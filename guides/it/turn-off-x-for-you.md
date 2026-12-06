@@ -22,7 +22,7 @@ Le parole silenziate valgono per la timeline della Home e per le notifiche, quin
 
 ### Posso usare X solo per i DM?
 
-X non ha un'impostazione per farlo. Tempo di utilizzo blocca l'intera app, messaggi compresi. In minulo, X si apre sui Messaggi con la scheda For you nascosta, e si possono nascondere anche Cerca, Video e Grok. Nascondere è gratis.
+X non ha un'impostazione per farlo. Tempo di utilizzo blocca l'intera app, messaggi compresi. In minulo, X si apre sui Messaggi con la scheda For you nascosta, e si possono nascondere anche Cerca, Video e Grok. Puoi nascondere queste schede gratis.
 
 ---
 

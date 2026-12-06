@@ -6,7 +6,7 @@ one sec mette una pausa prima di aprire un'app, ma poi si apre tutto, Reels comp
 
 ### Qual è una buona alternativa a one sec se voglio fermare solo Reels e Shorts?
 
-Usa un'app che nasconde quelle parti invece di mettere in pausa l'app intera. minulo, SocialLite e UNDOOMED mostrano i social nella loro vista con Reels e Shorts nascosti, e ScrollGuard fa lo stesso in Safari. In minulo nascondere è gratis su 10 servizi, e minulo può bloccare le app ufficiali di Instagram e TikTok così finisci su minulo.
+Usa un'app che nasconde quelle parti invece di mettere in pausa l'app intera. minulo, SocialLite e UNDOOMED mostrano i social nella loro vista con Reels e Shorts nascosti, e ScrollGuard fa lo stesso in Safari. In minulo puoi nascondere Reels e Shorts gratis su 10 servizi, e minulo può bloccare le app ufficiali di Instagram e TikTok così finisci su minulo.
 
 ### one sec blocca i Reels di Instagram?
 

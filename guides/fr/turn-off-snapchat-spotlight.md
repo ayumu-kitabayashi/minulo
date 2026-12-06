@@ -22,7 +22,7 @@ Non. Snapchat indique qu’il considère le fait de masquer, d’ignorer ou de s
 
 ### Comment masquer Spotlight sur Snapchat tout en gardant ses discussions ?
 
-Temps d’écran sur l’iPhone limite toute l’app Snapchat, discussions comprises : il ne sert donc pas ici. Utilisez une app qui ouvre Snapchat avec Spotlight masqué. Dans minulo, masquer Spotlight et Découvrir est gratuit, et le Chat s’ouvre directement depuis l’accueil.
+Temps d’écran sur l’iPhone limite toute l’app Snapchat, discussions comprises : il ne sert donc pas ici. Utilisez une app qui ouvre Snapchat avec Spotlight masqué. Dans minulo, vous pouvez masquer gratuitement Spotlight et Découvrir, et le Chat s’ouvre directement depuis l’accueil.
 
 ---
 

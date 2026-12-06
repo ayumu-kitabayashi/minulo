@@ -14,7 +14,7 @@ Nope è del tutto gratuito, senza acquisti in-app, ma funziona solo in Safari su
 
 ### Mi serve minulo Pro per nascondere i Reels?
 
-No. Nascondere Reels, Shorts e post suggeriti è gratis e senza limiti di tempo. Pro serve per la Modalità sonno, i blocchi più lunghi di 2 ore, la Modalità rigida e il Limite giornaliero.
+No. Puoi nascondere Reels, Shorts e post suggeriti gratis. Pro serve per la Modalità sonno, i blocchi più lunghi di 2 ore, la Modalità rigida e il Limite giornaliero.
 
 ### Quanto costa minulo Pro?
 

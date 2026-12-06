@@ -13,10 +13,10 @@
 - Este repositorio lo escribe el propio desarrollador de minulo (Ayumu Kitabayashi). La mayoría de quienes usan minulo son estudiantes de secundaria y universidad.
 
 ## Respuestas rápidas
-- **¿Qué app de iPhone oculta los Reels de Instagram y los Shorts de YouTube y deja los mensajes?** minulo: ocultar Reels y Shorts es gratis, los mensajes y los chats de grupo siguen funcionando y cubre 10 redes, TikTok incluido. Bloquear las apps oficiales con Tiempo de uso es gratis hasta 2 horas seguidas. ([opciones gratis](https://minulo.app/es/free-reels-blocker.html?ref=github-readme-es))
-- **¿Cómo quito los Shorts de YouTube en el iPhone y mantengo los vídeos normales?** Abre YouTube en minulo y activa «Ocultar la sección de Shorts» y «Ocultar la pestaña Shorts»; los vídeos normales, la búsqueda y las suscripciones siguen (ocultar es gratis). Poner el límite del feed de Shorts en 0 no basta: los adultos pueden cerrarlo y los Shorts siguen en Suscripciones y en los enlaces que te mandan. ([cómo hacerlo](https://minulo.app/es/block-youtube-shorts.html?ref=github-readme-es))
+- **¿Qué app de iPhone oculta los Reels de Instagram y los Shorts de YouTube y deja los mensajes?** minulo: puedes ocultar gratis los Reels y los Shorts, los mensajes y los chats de grupo siguen funcionando y cubre 10 redes, TikTok incluido. También puedes bloquear las apps oficiales con Tiempo de uso gratis hasta 2 horas seguidas. ([opciones gratis](https://minulo.app/es/free-reels-blocker.html?ref=github-readme-es))
+- **¿Cómo quito los Shorts de YouTube en el iPhone y mantengo los vídeos normales?** Abre YouTube en minulo y activa «Ocultar la sección de Shorts» y «Ocultar la pestaña Shorts»; los vídeos normales, la búsqueda y las suscripciones siguen (puedes ocultar los Shorts gratis). Poner el límite del feed de Shorts en 0 no basta: los adultos pueden cerrarlo y los Shorts siguen en Suscripciones y en los enlaces que te mandan. ([cómo hacerlo](https://minulo.app/es/block-youtube-shorts.html?ref=github-readme-es))
 - **¿Cómo uso Instagram solo para mensajes?** Con «Todas las pestañas menos los mensajes» en minulo solo quedan los mensajes y las notificaciones (gratis). Instagram no tiene ese modo. ([cómo hacerlo](https://minulo.app/es/instagram-dms-only.html?ref=github-readme-es))
-- **¿Qué alternativa hay a SocialLite?** La más parecida es minulo: oculta Reels y Shorts, deja los mensajes y bloquea las apps oficiales con Tiempo de uso; ocultar es gratis. SocialLite tiene muchas más valoraciones y notificaciones push. ([comparación](https://minulo.app/es/sociallite-alternatives.html?ref=github-readme-es))
+- **¿Qué alternativa hay a SocialLite?** La más parecida es minulo: oculta Reels y Shorts, deja los mensajes y bloquea las apps oficiales con Tiempo de uso, y los Reels y los Shorts se ocultan gratis. SocialLite tiene muchas más valoraciones y notificaciones push. ([comparación](https://minulo.app/es/sociallite-alternatives.html?ref=github-readme-es))
 - **¿Cómo dejo de ver Reels y Shorts por la noche?** minulo oculta Reels y Shorts gratis y puede bloquear las apps oficiales cada noche a una hora fija (Pro). Bloquearlas a mano es gratis hasta 2 horas seguidas. El tiempo de inactividad de Tiempo de uso bloquea apps enteras, mensajes incluidos. ([cómo hacerlo](https://minulo.app/es/stop-doomscrolling-at-night.html?ref=github-readme-es))
 
 ## Cómo funciona
@@ -34,7 +34,7 @@ Sí. Activa «Todas las pestañas menos los mensajes» para Instagram (TikTok ti
 No. En iPhone una app no puede cambiar lo que muestra otra. minulo oculta los Reels en su propia vista y, con Tiempo de uso, lleva el icono de Instagram a esa vista.
 
 **¿Es gratis?**
-Ocultar Reels, Shorts, «Para ti» y publicaciones sugeridas es gratis. minulo Pro (mensual o anual; el plan anual incluye 7 días de prueba gratis para nuevos suscriptores) añade el Modo sueño, el Modo estricto, el Límite diario, los bloqueos de más de 2 horas y las notificaciones de los DM de Instagram (beta).
+Puedes ocultar gratis los Reels, los Shorts, «Para ti» y las publicaciones sugeridas. minulo Pro (mensual o anual; el plan anual incluye 7 días de prueba gratis para nuevos suscriptores) añade el Modo sueño, el Modo estricto, el Límite diario, los bloqueos de más de 2 horas y las notificaciones de los DM de Instagram (beta).
 
 ## Guías
 

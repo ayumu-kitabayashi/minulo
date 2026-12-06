@@ -22,7 +22,7 @@ Not completely. You can set it to 0 under You > Settings > Time management > Sho
 
 ### Can I keep Instagram DMs but get rid of Reels?
 
-Not inside the Instagram app, but you can with minulo. It opens Instagram with Reels, Explore and suggested posts hidden while your DMs keep working, and hiding them is free. It does the same for YouTube Shorts and TikTok's For You feed.
+Not inside the Instagram app, but you can with minulo. It opens Instagram with Reels, Explore and suggested posts hidden while your DMs keep working, and you can hide all three for free. It does the same for YouTube Shorts and TikTok's For You feed.
 
 ---
 

@@ -22,7 +22,7 @@ Consegue, com o minulo Pro: o Modo sono liga o bloqueio sozinho na sua hora de d
 
 ### Existe um jeito grátis de parar o TikTok à noite?
 
-Existe. O Repouso com Bloquear ao Repousar, o Foco Sono e o Horário de dormir do TikTok são grátis. No minulo, ocultar o Para você é grátis, e bloquear o app oficial é grátis por até 2 horas por bloqueio.
+Existe. O Repouso com Bloquear ao Repousar, o Foco Sono e o Horário de dormir do TikTok são grátis. No minulo, você pode ocultar o Para você de graça e bloquear o app oficial sem pagar, por até 2 horas por bloqueio.
 
 ---
 

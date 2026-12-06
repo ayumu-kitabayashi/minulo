@@ -22,7 +22,7 @@ Se a sua senha está salva, apagar o app ajuda mais que sair da conta, porque o 
 
 ### Como fico longe das redes sociais nas provas sem sair dos grupos?
 
-Fique com as conversas e tire os feeds infinitos. No iPhone, o minulo abre o Instagram só com as DMs e as notificações quando você liga Todas as abas menos mensagens, esconde os Shorts do YouTube e o feed Para Você do TikTok, e pode bloquear os apps oficiais nas sessões de estudo. Esconder é grátis.
+Fique com as conversas e tire os feeds infinitos. No iPhone, o minulo abre o Instagram só com as DMs e as notificações quando você liga Todas as abas menos mensagens, esconde os Shorts do YouTube e o feed Para Você do TikTok, e pode bloquear os apps oficiais nas sessões de estudo. Você pode esconder os Reels, os Shorts e o Para Você de graça.
 
 ---
 

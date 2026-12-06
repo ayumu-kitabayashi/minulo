@@ -22,7 +22,7 @@ Por sí solo no. Cuando llegas al límite, TikTok te avisa y puedes cerrar la ap
 
 ### ¿Cómo dejo de deslizar en TikTok sin perder los mensajes?
 
-Si limitas la app de TikTok con Tiempo de uso del iPhone, también se bloquean tus mensajes. Abre TikTok en una app que oculte Para ti y conserve los mensajes, como minulo. Ocultar es gratis, y minulo también puede bloquear la app oficial de TikTok gratis hasta 2 horas por bloqueo, así que al tocar su icono te lleva a minulo.
+Si limitas la app de TikTok con Tiempo de uso del iPhone, también se bloquean tus mensajes. Abre TikTok en una app que oculte Para ti y conserve los mensajes, como minulo. Puedes ocultar Para ti gratis, y minulo también puede bloquear la app oficial de TikTok gratis hasta 2 horas por bloqueo, así que al tocar su icono te lleva a minulo.
 
 ---
 

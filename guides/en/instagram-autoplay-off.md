@@ -22,7 +22,7 @@ Apple says the setting lets apps such as the App Store play video previews autom
 
 ### Will turning off autoplay remove Reels?
 
-No. Autoplay settings only change when videos start. Reels stay in both apps. To hide the Reels tab and Reels in the feed, open Instagram in minulo, where hiding is free and DMs keep working.
+No. Autoplay settings only change when videos start. Reels stay in both apps. To hide the Reels tab and Reels in the feed, open Instagram in minulo, where you can hide both for free and DMs keep working.
 
 ---
 

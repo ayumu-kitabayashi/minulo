@@ -6,7 +6,7 @@ Häufige Fragen zu minulo: Die App für iPhone und Android blendet nur Reels, Sh
 
 ### Kann ich Instagram-Reels ausblenden und Freunden weiter DMs schreiben?
 
-Ja. Wenn du Instagram in minulo öffnest, werden der Reels- und der Entdecken-Tab sowie vorgeschlagene Beiträge nicht angezeigt. DMs, die Beiträge deiner Freunde, deine eigenen Beiträge und Profile funktionieren weiter. Was ausgeblendet wird, wählst du einzeln, und das Ausblenden ist kostenlos.
+Ja. Wenn du Instagram in minulo öffnest, werden der Reels- und der Entdecken-Tab sowie vorgeschlagene Beiträge nicht angezeigt. DMs, die Beiträge deiner Freunde, deine eigenen Beiträge und Profile funktionieren weiter. Was ausgeblendet wird, wählst du einzeln, und all das kannst du kostenlos ausblenden.
 
 ### Kann ich Instagram nur für DMs und Gruppenchats nutzen?
 
@@ -14,7 +14,7 @@ Ja. Schalte für Instagram „Alle Tabs außer DMs“ ein (TikTok hat dieselbe E
 
 ### Kann ich YouTube Shorts ausblenden und normale Videos weiter schauen?
 
-Ja. Wenn du YouTube in minulo öffnest, werden das Shorts-Regal auf der Startseite und der Shorts-Tab nicht angezeigt. Suche, Abos und normale Videos funktionieren weiter. Das Ausblenden von Shorts ist kostenlos.
+Ja. Wenn du YouTube in minulo öffnest, werden das Shorts-Regal auf der Startseite und der Shorts-Tab nicht angezeigt. Suche, Abos und normale Videos funktionieren weiter. Shorts kannst du kostenlos ausblenden.
 
 ### Was passiert, wenn ich auf das normale Instagram- oder TikTok-Symbol tippe?
 
@@ -34,7 +34,7 @@ Wenn du ein per DM geschicktes Reel oder Short öffnest, hält minulo an, bevor 
 
 ### Ist das Ausblenden von Reels kostenlos? Was bietet Pro?
 
-Das Ausblenden von Reels, Shorts und vorgeschlagenen Beiträgen sowie das Blockieren der offiziellen Apps sind kostenlos. Eine kostenlose Blockierung dauert bis zu 2 Stunden, danach kannst du jederzeit eine neue starten. minulo Pro bietet den Schlafmodus, der die Apps jede Nacht zur selben Schlafens- und Aufstehzeit sperrt, Blockierungen über 2 Stunden, den Hardmodus, der das Ausschalten mühsam macht, und ein Tageslimit für Social Media. Die Preise zeigt der App Store in deiner Währung an. Beim Jahresabo können Neuabonnenten 7 Tage kostenlos testen.
+Du kannst Reels, Shorts und vorgeschlagene Beiträge kostenlos ausblenden und die offiziellen Apps kostenlos blockieren. Eine kostenlose Blockierung dauert bis zu 2 Stunden, danach kannst du jederzeit eine neue starten. minulo Pro bietet den Schlafmodus, der die Apps jede Nacht zur selben Schlafens- und Aufstehzeit sperrt, Blockierungen über 2 Stunden, den Hardmodus, der das Ausschalten mühsam macht, und ein Tageslimit für Social Media. Die Preise zeigt der App Store in deiner Währung an. Beim Jahresabo können Neuabonnenten 7 Tage kostenlos testen.
 
 ### Ich poste beruflich auf Instagram. Kann ich minulo trotzdem nutzen?
 
@@ -46,7 +46,7 @@ Ja, es ist dieselbe App. FeedMinus wurde im September 2026 in minulo umbenannt. 
 
 ### In welchen Sprachen gibt es minulo? Gibt es eine Android-Version?
 
-minulo ist eine iPhone-App in 13 Sprachen: Deutsch, Englisch, Japanisch, Koreanisch, traditionelles Chinesisch, Französisch, Spanisch, Portugiesisch, Italienisch, Indonesisch, Thailändisch, Vietnamesisch und Russisch. Die Sprache wählst du in der App unter Profil > Einstellungen > Sprache. Seit dem 23. November 2026 gibt es minulo auch für Android bei [Google Play](https://play.google.com/store/apps/details?id=app.feedminus). Eine Mac-Version für Safari und Chrome gibt es ebenfalls.
+Die iPhone-App von minulo gibt es auf Deutsch, Englisch, Japanisch, Koreanisch, traditionelles Chinesisch, Französisch, Spanisch, Portugiesisch, Italienisch, Indonesisch, Thailändisch, Vietnamesisch und Russisch. Die Sprache wählst du in der App unter Profil > Einstellungen > Sprache. Seit dem 23. November 2026 gibt es minulo auch für Android bei [Google Play](https://play.google.com/store/apps/details?id=app.feedminus). Eine Mac-Version für Safari und Chrome gibt es ebenfalls.
 
 ### Was ist der Unterschied zwischen minulo und SocialLite?
 

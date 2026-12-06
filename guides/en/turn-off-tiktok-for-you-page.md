@@ -22,7 +22,7 @@ Not by itself. When you reach the limit, TikTok notifies you and you can close t
 
 ### How do I stop scrolling TikTok but keep my DMs?
 
-Limiting the TikTok app with iPhone Screen Time blocks your messages too. Instead, open TikTok in an app that hides For You and keeps messages, such as minulo. Hiding is free, and minulo can also lock the official TikTok app for up to 2 hours per block for free, so tapping its icon sends you to minulo.
+Limiting the TikTok app with iPhone Screen Time blocks your messages too. Instead, open TikTok in an app that hides For You and keeps messages, such as minulo. You can hide For You for free, and minulo can also lock the official TikTok app for up to 2 hours per block for free, so tapping its icon sends you to minulo.
 
 ---
 

@@ -18,7 +18,7 @@ Yes. Turn Comments off in the gear menu next to YouTube. You can change what is 
 
 ### Can I hide Shorts at the same time?
 
-Yes. Shorts, Home recommendations and Everything on home but search are switches in the same menu, and hiding them is free too.
+Yes. Shorts, Home recommendations and Everything on home but search are switches in the same menu, and you can hide those for free too.
 
 ### Does it hide comments in the official YouTube app?
 
@@ -26,7 +26,7 @@ No. minulo can't change the official app. If you want to stay out of it, lock it
 
 ### Is it free?
 
-Yes. Hiding comments, Shorts and Home recommendations is free with no time limit. Sleep mode, longer blocks, Hard Mode and a daily limit are in minulo Pro.
+Yes. You can hide comments, Shorts and Home recommendations for free. Sleep mode, longer blocks, Hard Mode and a daily limit are in minulo Pro.
 
 ---
 

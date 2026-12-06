@@ -18,7 +18,7 @@ Suivi(e)s affiche les publications de tous les comptes que vous suivez. Favoris 
 
 ### Le fil Suivi(e)s supprime-t-il les Reels et Explorer ?
 
-Non. Suivi(e)s ne change que votre fil. L’onglet Reels et Explorer affichent toujours des recommandations de comptes que vous ne suivez pas. Pour les masquer, ouvrez Instagram dans une app qui masque les Reels et Explorer, comme minulo, où c’est gratuit.
+Non. Suivi(e)s ne change que votre fil. L’onglet Reels et Explorer affichent toujours des recommandations de comptes que vous ne suivez pas. Pour les masquer, ouvrez Instagram dans une app qui masque les Reels et Explorer, comme minulo, où vous pouvez les masquer gratuitement.
 
 ### Comment utiliser Instagram sans l’algorithme ?
 

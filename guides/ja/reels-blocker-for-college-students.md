@@ -18,7 +18,7 @@ iPhone では、ほかのアプリの表示を別のアプリが変えること�
 
 ### 無料でできる？
 
-できます。DM を残してリールを隠すのは minulo・UNDOOMED・Stillfeed で無料です。minulo のメッセージだけの設定も無料です。instagram.com と youtube.com 用の Safari 拡張 Nope は、すべて無料としています。
+できます。minulo・UNDOOMED・Stillfeed なら、DM を残してリールを無料で隠せます。minulo のメッセージだけの設定も無料です。instagram.com と youtube.com 用の Safari 拡張 Nope は、すべて無料としています。
 
 ### YouTube のショートや TikTok にも使える？
 

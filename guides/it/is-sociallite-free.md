@@ -22,7 +22,7 @@ In minulo sì, se non blocchi l'app ufficiale: le notifiche arrivano come sempre
 
 ### Cosa aggiunge minulo Pro?
 
-La Modalità sonno (un orario di sonno e di sveglia, uguale ogni notte), i blocchi più lunghi di 2 ore, la Modalità rigida e il Limite giornaliero. Nascondere Reels, Shorts e post suggeriti è gratis e senza limiti di tempo.
+La Modalità sonno (un orario di sonno e di sveglia, uguale ogni notte), i blocchi più lunghi di 2 ore, la Modalità rigida e il Limite giornaliero. Puoi nascondere Reels, Shorts e post suggeriti gratis.
 
 ---
 

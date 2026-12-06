@@ -18,7 +18,7 @@ Normalmente por causa de intervalos curtos: esperar uma resposta, uma tela carre
 
 ### Como usar o Instagram no trabalho sem me distrair?
 
-Use sem o feed. No iPhone, o minulo abre o Instagram com os Reels, o Explorar e os posts sugeridos escondidos, enquanto postar, comentar e as DMs continuam funcionando. Esconder é grátis. Stories e ligações ainda precisam do app oficial.
+Use sem o feed. No iPhone, o minulo abre o Instagram com os Reels, o Explorar e os posts sugeridos escondidos, enquanto postar, comentar e as DMs continuam funcionando. Dá para escondê-los de graça. Stories e ligações ainda precisam do app oficial.
 
 ### Dá para bloquear as redes sociais só no horário de trabalho?
 

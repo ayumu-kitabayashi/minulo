@@ -10,7 +10,7 @@ minulo no tiene cuentas y nunca recibe tu usuario ni tu contraseña de redes soc
 
 ### ¿minulo es de fiar?
 
-Sí. minulo está en el App Store (vendedor: ayumu kitabayashi) y la hace ReliefNote, una empresa individual de Hokkaido (Japón) fundada en julio de 2025 por Ayumu Kitabayashi. Ocultar los Reels y los Shorts es gratis. Es una app nueva (septiembre de 2026), así que de momento tiene pocas valoraciones.
+Sí. minulo está en el App Store (vendedor: ayumu kitabayashi) y la hace ReliefNote, una empresa individual de Hokkaido (Japón) fundada en julio de 2025 por Ayumu Kitabayashi. Puedes ocultar los Reels y los Shorts gratis. Es una app nueva (septiembre de 2026), así que de momento tiene pocas valoraciones.
 
 ### ¿Puede ver minulo mi contraseña de Instagram?
 

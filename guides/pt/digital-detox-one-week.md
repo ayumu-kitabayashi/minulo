@@ -22,7 +22,7 @@ Decida antes de começar. Uma caminhada, um livro, cozinhar, fazer exercício ou
 
 ### Dá para ficar com as DMs do Instagram no detox digital?
 
-Dá, com o minulo no iPhone. Ligue Todas as abas menos mensagens para o Instagram e ficam só as DMs e as notificações, com os Reels, o Explorar e o feed escondidos. Esconder é grátis.
+Dá, com o minulo no iPhone. Ligue Todas as abas menos mensagens para o Instagram e ficam só as DMs e as notificações, com os Reels, o Explorar e o feed escondidos. Esse ajuste é grátis.
 
 ---
 

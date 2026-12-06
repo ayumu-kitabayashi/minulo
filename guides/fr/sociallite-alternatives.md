@@ -18,11 +18,11 @@ Les deux masquent les Reels et les Shorts, gardent les DM et peuvent verrouiller
 
 ### Existe-t-il une alternative gratuite à SocialLite ?
 
-Nope est entièrement gratuit, sans achats intégrés, mais ne fonctionne que dans Safari sur instagram.com et youtube.com. Dans minulo, masquer les Reels, les Shorts et les publications suggérées est gratuit ; Pro ajoute le Mode sommeil, le Mode strict et la Limite quotidienne. SocialLite est lui-même gratuit au téléchargement, avec des achats intégrés.
+Nope est entièrement gratuit, sans achats intégrés, mais ne fonctionne que dans Safari sur instagram.com et youtube.com. Dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées ; Pro ajoute le Mode sommeil, le Mode strict et la Limite quotidienne. SocialLite est lui-même gratuit au téléchargement, avec des achats intégrés.
 
 ### SocialLite : quel prix ?
 
-SocialLite se télécharge gratuitement. Sur l’App Store américain (vérifié le 26/10/2026), l’abonnement Pro coûte de 6,99 à 17,99 $ par mois ou de 19,99 à 47,90 $ par an selon l’offre affichée, et l’offre Famille 12,99 $ par mois. À titre de comparaison, minulo Pro coûte 9,99 $ par mois ou 39,99 $ par an aux États-Unis, et masquer les Reels, les Shorts et les publications suggérées est gratuit dans minulo.
+SocialLite se télécharge gratuitement. Sur l’App Store américain (vérifié le 26/10/2026), l’abonnement Pro coûte de 6,99 à 17,99 $ par mois ou de 19,99 à 47,90 $ par an selon l’offre affichée, et l’offre Famille 12,99 $ par mois. À titre de comparaison, minulo Pro coûte 9,99 $ par mois ou 39,99 $ par an aux États-Unis, et dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées.
 
 ### SocialLite : quels avis ?
 

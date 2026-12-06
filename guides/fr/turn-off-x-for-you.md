@@ -22,7 +22,7 @@ Les mots masqués s’appliquent au fil d’actualités et aux notifications : 
 
 ### Peut-on utiliser X seulement pour les messages ?
 
-X n’a pas de réglage pour cela, et Temps d’écran bloque toute l’app, messages compris. Dans minulo, X s’ouvre sur Messages avec l’onglet Pour vous masqué, et Rechercher, Vidéo et Grok peuvent aussi être masqués. Le masquage est gratuit.
+X n’a pas de réglage pour cela, et Temps d’écran bloque toute l’app, messages compris. Dans minulo, X s’ouvre sur Messages avec l’onglet Pour vous masqué, et Rechercher, Vidéo et Grok peuvent aussi être masqués. Vous pouvez masquer ces onglets gratuitement.
 
 ---
 

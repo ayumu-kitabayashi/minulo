@@ -18,7 +18,7 @@ Screen Time blocks the whole Instagram app, so your group chats are blocked toge
 
 ### Is there a free option?
 
-Yes. Hiding Reels while keeping DMs is free in minulo, UNDOOMED and Stillfeed, and minulo's messages-only setting is free too. Nope, a Safari extension for instagram.com and youtube.com, says it is fully free.
+Yes. In minulo, UNDOOMED and Stillfeed, you can hide Reels and keep your DMs for free, and minulo's messages-only setting is free too. Nope, a Safari extension for instagram.com and youtube.com, says it is fully free.
 
 ### Does it work for YouTube Shorts and TikTok too?
 

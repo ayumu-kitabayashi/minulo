@@ -22,7 +22,7 @@ Muted words apply to your Home timeline and notifications, so posts containing t
 
 ### Can I use X just for DMs?
 
-X has no setting for that. Screen Time blocks the whole app, messages included. In minulo, X opens to Messages with the For you tab hidden, and Search, Video and Grok can be hidden too. Hiding is free.
+X has no setting for that. Screen Time blocks the whole app, messages included. In minulo, X opens to Messages with the For you tab hidden, and Search, Video and Grok can be hidden too, all for free.
 
 ---
 

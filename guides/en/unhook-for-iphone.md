@@ -6,7 +6,7 @@ Unhook is a browser extension for Chrome, Firefox and Edge, and its listing does
 
 ### Is there an Unhook app for iPhone?
 
-The Unhook extension's website offers it for Chrome, Firefox and Edge, and its Chrome Web Store listing doesn't mention Safari or iPhone. An App Store app named "Unhook:" from Be Timeful Inc exists, but we couldn't confirm it comes from the same developer. minulo hides YouTube Shorts, Home recommendations and comments on iPhone, and hiding is free.
+The Unhook extension's website offers it for Chrome, Firefox and Edge, and its Chrome Web Store listing doesn't mention Safari or iPhone. An App Store app named "Unhook:" from Be Timeful Inc exists, but we couldn't confirm it comes from the same developer. minulo hides YouTube Shorts, Home recommendations and comments on iPhone for free.
 
 ### Does Unhook work in Safari on iPhone?
 
@@ -26,7 +26,7 @@ No. Shorts and recommendations are hidden only when you open YouTube inside minu
 
 ### Is minulo free?
 
-Hiding Shorts, Home recommendations and comments is free with no time limit. Sleep mode, blocks longer than 2 hours, Hard Mode and a daily limit are in minulo Pro.
+You can hide Shorts, Home recommendations and comments for free. Sleep mode, blocks longer than 2 hours, Hard Mode and a daily limit are in minulo Pro.
 
 ---
 

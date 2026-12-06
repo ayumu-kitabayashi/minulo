@@ -22,7 +22,7 @@ Aucune étude n’a fixé un nombre de minutes sans risque. La recherche compare
 
 ### Peut-on bloquer les Reels et les Shorts mais garder Instagram et YouTube ?
 
-Oui. Sur iPhone, minulo ouvre Instagram et YouTube avec les Reels et les Shorts masqués, tandis que les messages, la recherche et les vidéos normales continuent de fonctionner. Les masquer est gratuit.
+Oui. Sur iPhone, minulo ouvre Instagram et YouTube avec les Reels et les Shorts masqués, tandis que les messages, la recherche et les vidéos normales continuent de fonctionner. Vous pouvez masquer gratuitement les Reels et les Shorts.
 
 ---
 

@@ -22,7 +22,7 @@ Leg es fest, bevor du anfängst. Ein Spaziergang, ein Buch, Kochen, Sport oder F
 
 ### Kann ich beim Digital Detox meine Instagram-DMs behalten?
 
-Ja, mit minulo auf dem iPhone. Schalte für Instagram „Alle Tabs außer DMs“ ein, dann bleiben nur DMs und Benachrichtigungen, während Reels, Entdecken und der Feed ausgeblendet sind. Das Ausblenden ist kostenlos.
+Ja, mit minulo auf dem iPhone. Schalte für Instagram „Alle Tabs außer DMs“ ein, dann bleiben nur DMs und Benachrichtigungen, während Reels, Entdecken und der Feed ausgeblendet sind. Reels, Entdecken und den Feed kannst du kostenlos ausblenden.
 
 ---
 

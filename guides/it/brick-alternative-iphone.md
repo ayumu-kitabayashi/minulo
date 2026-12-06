@@ -22,7 +22,7 @@ Opal dice che la sua modalità Deep Focus, una volta avviata, non si può aggira
 
 ### E se voglio fermare solo Reels e Shorts, senza bloccare Instagram?
 
-Brick, Opal e Tempo di utilizzo bloccano l'app intera, quindi si bloccano anche i DM. minulo apre Instagram, YouTube, TikTok e altri 7 servizi con Reels, Shorts e post suggeriti nascosti, e i DM continuano a funzionare. Nascondere è gratis.
+Brick, Opal e Tempo di utilizzo bloccano l'app intera, quindi si bloccano anche i DM. minulo apre Instagram, YouTube, TikTok e altri 7 servizi con Reels, Shorts e post suggeriti nascosti, e i DM continuano a funzionare. Puoi nascondere Reels, Shorts e post suggeriti gratis.
 
 ---
 

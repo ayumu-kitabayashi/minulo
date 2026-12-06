@@ -18,7 +18,7 @@ Temps d’écran bloque toute l’app Instagram : vos groupes de discussion sont
 
 ### Existe-t-il une option gratuite ?
 
-Oui. Masquer les Reels en gardant les messages est gratuit dans minulo, UNDOOMED et Stillfeed, et le réglage messages seulement de minulo est gratuit aussi. Nope, une extension Safari pour instagram.com et youtube.com, se dit entièrement gratuite.
+Oui. Dans minulo, UNDOOMED et Stillfeed, vous pouvez masquer gratuitement les Reels en gardant les messages, et le réglage messages seulement de minulo ne coûte rien non plus. Nope, une extension Safari pour instagram.com et youtube.com, se dit entièrement gratuite.
 
 ### Cela marche-t-il aussi pour les Shorts YouTube et TikTok ?
 

@@ -14,7 +14,7 @@ Nope est entièrement gratuit, sans achat intégré, mais ne fonctionne que dans
 
 ### Faut-il minulo Pro pour masquer les Reels ?
 
-Non. Masquer les Reels, les Shorts et les publications suggérées est gratuit, sans limite de temps. Pro sert au Mode sommeil, aux blocages de plus de 2 heures, au Mode strict et à la Limite quotidienne.
+Non. Vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées. Pro sert au Mode sommeil, aux blocages de plus de 2 heures, au Mode strict et à la Limite quotidienne.
 
 ### Combien coûte minulo Pro ?
 

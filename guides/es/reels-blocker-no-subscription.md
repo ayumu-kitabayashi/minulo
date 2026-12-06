@@ -14,7 +14,7 @@ Nope es totalmente gratis, sin compras dentro de la app, pero solo funciona en S
 
 ### ¿Necesito minulo Pro para ocultar los Reels?
 
-No. Ocultar los Reels, los Shorts y las publicaciones sugeridas es gratis y sin límite de tiempo. Pro es para el Modo sueño, los bloqueos de más de 2 horas, el Modo estricto y el límite diario.
+No. Puedes ocultar gratis los Reels, los Shorts y las publicaciones sugeridas. Pro es para el Modo sueño, los bloqueos de más de 2 horas, el Modo estricto y el límite diario.
 
 ### ¿Cuánto cuesta minulo Pro?
 

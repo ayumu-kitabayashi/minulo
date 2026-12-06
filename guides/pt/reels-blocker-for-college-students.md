@@ -18,7 +18,7 @@ O Tempo de Uso bloqueia o app do Instagram inteiro, então os seus grupos ficam 
 
 ### Tem opção grátis?
 
-Sim. Esconder os Reels mantendo as DMs é grátis no minulo, no UNDOOMED e no Stillfeed, e a opção só de mensagens do minulo também é grátis. O Nope, uma extensão do Safari para o instagram.com e o youtube.com, diz que é totalmente grátis.
+Sim. No minulo, no UNDOOMED e no Stillfeed, você pode esconder os Reels de graça e manter as DMs. A opção só de mensagens do minulo também é grátis. O Nope, uma extensão do Safari para o instagram.com e o youtube.com, diz que é totalmente grátis.
 
 ### Funciona com os Shorts do YouTube e com o TikTok também?
 

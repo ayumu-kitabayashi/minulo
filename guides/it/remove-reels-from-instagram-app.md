@@ -10,7 +10,7 @@ No. In minulo i DM, la ricerca, i tuoi post e i post delle persone che segui con
 
 ### È gratis?
 
-In minulo nascondere Reels, Shorts, il feed Per te di TikTok e i post suggeriti è gratis. Pro è facoltativo.
+In minulo puoi nascondere Reels, Shorts, il feed Per te di TikTok e i post suggeriti gratis. Pro è facoltativo.
 
 ### minulo funziona anche su Android?
 

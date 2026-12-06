@@ -18,7 +18,7 @@ Tiempo de uso bloquea toda la app de Instagram, así que tus grupos quedan bloqu
 
 ### ¿Hay alguna opción gratis?
 
-Sí. Ocultar los Reels y conservar los mensajes es gratis en minulo, UNDOOMED y Stillfeed, y la opción solo de mensajes de minulo también es gratis. Nope, una extensión de Safari para instagram.com y youtube.com, dice que es totalmente gratis.
+Sí. En minulo, UNDOOMED y Stillfeed puedes ocultar los Reels gratis y conservar los mensajes. La opción solo de mensajes de minulo también es gratis. Nope, una extensión de Safari para instagram.com y youtube.com, dice que es totalmente gratis.
 
 ### ¿Sirve también para los Shorts de YouTube y TikTok?
 

@@ -14,7 +14,7 @@ Nope ist komplett kostenlos, ohne In-App-Käufe, funktioniert aber nur in Safari
 
 ### Brauche ich minulo Pro, um Reels auszublenden?
 
-Nein. Das Ausblenden von Reels, Shorts und vorgeschlagenen Beiträgen ist kostenlos und hat kein Zeitlimit. Pro ist für den Schlafmodus, Sperren über 2 Stunden, den Hardmodus und das Tageslimit.
+Nein. Reels, Shorts und vorgeschlagene Beiträge kannst du kostenlos ausblenden. Pro ist für den Schlafmodus, Sperren über 2 Stunden, den Hardmodus und das Tageslimit.
 
 ### Was kostet minulo Pro?
 

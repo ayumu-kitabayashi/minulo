@@ -10,7 +10,7 @@ minulo에는 계정이 없고 SNS 아이디나 비밀번호를 받지 않아요.
 
 ### minulo 믿을 만한 앱인가요?
 
-네. App Store에 올라온 앱이고(판매자: ayumu kitabayashi), 일본 홋카이도의 개인사업자 ReliefNote(2025년 7월 설립, 대표 Ayumu Kitabayashi)가 만들어요. 릴스와 쇼츠 숨기기는 무료예요. 2026년 9월에 나온 새 앱이라 평가 수는 아직 적어요.
+네. App Store에 올라온 앱이고(판매자: ayumu kitabayashi), 일본 홋카이도의 개인사업자 ReliefNote(2025년 7월 설립, 대표 Ayumu Kitabayashi)가 만들어요. 릴스와 쇼츠는 무료로 숨길 수 있어요. 2026년 9월에 나온 새 앱이라 평가 수는 아직 적어요.
 
 ### minulo가 인스타 비밀번호를 볼 수 있나요?
 

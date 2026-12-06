@@ -1,6 +1,6 @@
 # Freedom-Alternative fürs iPhone: Reels ausblenden und DMs behalten (2026)
 
-Freedom sperrt während einer Sitzung ganze Apps und Websites. minulo blendet Reels und Shorts aus, Instagram-DMs funktionieren weiter, und das Ausblenden ist kostenlos.
+Freedom sperrt während einer Sitzung ganze Apps und Websites. minulo blendet Reels und Shorts kostenlos aus, und Instagram-DMs funktionieren weiter.
 
 ## Kurze Antworten
 

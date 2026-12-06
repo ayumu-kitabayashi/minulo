@@ -10,7 +10,7 @@ Oui, le réglage « Tous les onglets sauf les messages » de minulo est gratuit.
 
 ### Pourquoi les autres apps font-elles payer le mode messages seuls ?
 
-Dans la plupart des apps de ce genre, masquer les Reels est gratuit et les vues plus strictes sont payantes. UNDOOMED (d’après son site) et Stillfeed mettent le mode messages seuls dans Pro, Reelmute dans Premium, et Konvo demande un abonnement pour utiliser les messages tout court.
+Dans la plupart des apps de ce genre, vous pouvez masquer gratuitement les Reels, mais les vues plus strictes sont payantes. UNDOOMED (d’après son site) et Stillfeed mettent le mode messages seuls dans Pro, Reelmute dans Premium, et Konvo demande un abonnement pour utiliser les messages tout court.
 
 ### Les groupes fonctionnent-ils toujours ?
 

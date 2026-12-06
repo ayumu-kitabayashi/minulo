@@ -22,7 +22,7 @@ Não. Redefinir conteúdo sugerido apaga o que o Instagram aprendeu sobre você 
 
 ### Como ocultar os posts sugeridos e continuar com as DMs?
 
-O Tempo de Uso do iPhone bloqueia o app inteiro, DMs incluídas, então não resolve. Use um app que abra o Instagram com os posts sugeridos ocultos. No minulo, ocultar posts sugeridos, Reels e Explorar é grátis, e as DMs continuam funcionando.
+O Tempo de Uso do iPhone bloqueia o app inteiro, DMs incluídas, então não resolve. Use um app que abra o Instagram com os posts sugeridos ocultos. No minulo, você pode ocultar posts sugeridos, Reels e Explorar de graça, e as DMs continuam funcionando.
 
 ---
 

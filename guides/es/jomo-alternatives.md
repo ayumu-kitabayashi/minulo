@@ -1,6 +1,6 @@
 # Alternativas a Jomo que ocultan los Reels y los Shorts pero conservan tus DMs (2026)
 
-Jomo bloquea apps, sitios web y categorías enteras. minulo oculta los Reels y los Shorts mientras los DMs de Instagram siguen funcionando, y ocultar es gratis.
+Jomo bloquea apps, sitios web y categorías enteras. Con minulo puedes ocultar gratis los Reels y los Shorts mientras los DMs de Instagram siguen funcionando.
 
 ## Respuestas cortas
 

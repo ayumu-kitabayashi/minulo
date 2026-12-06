@@ -6,7 +6,7 @@ ScrollGuard alternatives for iPhone: minulo, SocialLite and UNDOOMED hide Reels 
 
 ### What is a good ScrollGuard alternative on iPhone?
 
-If you like ScrollGuard because it hides Reels but keeps DMs, the closest alternatives are apps that do the same in their own view: minulo, SocialLite and UNDOOMED. If you want to stay in Safari, Nope is a free extension for Instagram and YouTube. minulo covers 10 networks, including Threads, Pinterest and Snapchat, and hiding is free.
+If you like ScrollGuard because it hides Reels but keeps DMs, the closest alternatives are apps that do the same in their own view: minulo, SocialLite and UNDOOMED. If you want to stay in Safari, Nope is a free extension for Instagram and YouTube. minulo covers 10 networks, including Threads, Pinterest and Snapchat, and you can hide Reels and Shorts for free.
 
 ### Does ScrollGuard work inside the official Instagram app on iPhone?
 
@@ -14,7 +14,7 @@ Not according to its own website. ScrollGuard says its Android version runs on t
 
 ### Is ScrollGuard free?
 
-Yes. ScrollGuard is a free download, and its website says the core blocking works without paying. On the App Store, Premium adds unlimited custom filters. In minulo, hiding Reels, Shorts and suggested posts is free on all 10 networks; Pro adds Sleep mode, Hard Mode, a daily limit and longer blocks.
+Yes. ScrollGuard is a free download, and its website says the core blocking works without paying. On the App Store, Premium adds unlimited custom filters. In minulo, you can hide Reels, Shorts and suggested posts for free on all 10 networks; Pro adds Sleep mode, Hard Mode, a daily limit and longer blocks.
 
 ### What does ScrollGuard do better, and where is minulo different?
 

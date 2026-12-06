@@ -14,7 +14,7 @@ No. At 0 minutes a reminder appears in the Shorts feed, and YouTube's help says 
 
 ### Can I turn off Shorts but keep normal YouTube videos?
 
-Not in the YouTube app itself. Open YouTube in minulo with Hide the Shorts shelf and Hide the Shorts tab turned on; normal videos, subscriptions, Watch later and search keep working. Hiding is free.
+Not in the YouTube app itself. Open YouTube in minulo with Hide the Shorts shelf and Hide the Shorts tab turned on; normal videos, subscriptions, Watch later and search keep working. You can hide Shorts for free.
 
 ### Does turning off watch history turn off Shorts?
 

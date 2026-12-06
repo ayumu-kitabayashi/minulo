@@ -22,7 +22,7 @@ Decidilo prima di iniziare. Una passeggiata, un libro, cucinare, fare sport o ve
 
 ### Posso tenere i DM di Instagram durante un digital detox?
 
-Sì, con minulo su iPhone. Attiva «Tutte le schede tranne i DM» per Instagram: restano solo i DM e le notifiche, mentre Reels, Esplora e il feed vengono nascosti. Nascondere è gratis.
+Sì, con minulo su iPhone. Attiva «Tutte le schede tranne i DM» per Instagram: restano solo i DM e le notifiche, mentre Reels, Esplora e il feed vengono nascosti. Puoi nascondere Reels, Esplora e il feed gratis.
 
 ---
 

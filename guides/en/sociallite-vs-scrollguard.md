@@ -6,7 +6,7 @@ SocialLite is an app of its own that can block the official apps; ScrollGuard is
 
 ### Which is better, SocialLite or ScrollGuard?
 
-It depends on where you want to scroll. SocialLite is an app of its own that can block the official apps and has push notifications for Instagram and Snapchat. ScrollGuard stays in Safari, lists TikTok and has an Android version. minulo is an app of its own that also lists TikTok, and hiding is free.
+It depends on where you want to scroll. SocialLite is an app of its own that can block the official apps and has push notifications for Instagram and Snapchat. ScrollGuard stays in Safari, lists TikTok and has an Android version. minulo is an app of its own that also lists TikTok, and you can hide Reels and Shorts in it for free.
 
 ### Is ScrollGuard safe?
 
@@ -22,7 +22,7 @@ ScrollGuard's website lists TikTok for iPhone. SocialLite's App Store page doesn
 
 ### Which one is cheaper?
 
-Both are free to download. SocialLite's Pro costs $6.99 to $17.99 a month or $19.99 to $47.90 a year depending on the offer. ScrollGuard Pro is listed at $3.99 to $59.99 without a breakdown. In minulo, hiding is free and Pro is $9.99 a month or $39.99 a year (US App Store).
+Both are free to download. SocialLite's Pro costs $6.99 to $17.99 a month or $19.99 to $47.90 a year depending on the offer. ScrollGuard Pro is listed at $3.99 to $59.99 without a breakdown. In minulo, you can hide Reels and Shorts for free, and Pro is $9.99 a month or $39.99 a year (US App Store).
 
 ### Can either one remove Reels from the official Instagram app?
 

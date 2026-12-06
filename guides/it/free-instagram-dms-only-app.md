@@ -10,7 +10,7 @@ Sì, in minulo l'impostazione Tutte le schede tranne i DM è gratis. Nasconde Re
 
 ### Perché le altre app fanno pagare la modalità solo DM?
 
-Nella maggior parte delle app di questo tipo nascondere i Reels è gratis e le viste più rigide sono a pagamento. UNDOOMED (secondo il suo sito) e Stillfeed mettono la vista solo messaggi in Pro, Reelmute in Premium, e Konvo richiede un abbonamento per usare i DM in generale.
+Nella maggior parte delle app di questo tipo puoi nascondere i Reels gratis, mentre le viste più rigide sono a pagamento. UNDOOMED (secondo il suo sito) e Stillfeed mettono la vista solo messaggi in Pro, Reelmute in Premium, e Konvo richiede un abbonamento per usare i DM in generale.
 
 ### Le chat di gruppo funzionano ancora?
 

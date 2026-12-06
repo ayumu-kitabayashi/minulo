@@ -1,6 +1,6 @@
 # Jomo alternatives that hide Reels and Shorts but keep your DMs (2026)
 
-Jomo blocks apps, websites and categories with locks and Strict Mode. minulo hides Reels and Shorts so Instagram DMs still work. Hiding is free.
+Jomo blocks apps, websites and categories with locks and Strict Mode. minulo hides Reels and Shorts for free, and Instagram DMs still work.
 
 ## Short answers
 

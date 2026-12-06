@@ -14,7 +14,7 @@ Não. Em 0 minuto aparece um lembrete no Feed dos Shorts, e a ajuda do YouTube d
 
 ### Dá para desativar os Shorts e manter os vídeos normais do YouTube?
 
-No próprio app do YouTube, não. Abra o YouTube no minulo com Ocultar a seção de Shorts e Ocultar a aba Shorts ativados; os vídeos normais, as inscrições, o Assistir mais tarde e a busca continuam funcionando. Ocultar é grátis.
+No próprio app do YouTube, não. Abra o YouTube no minulo com Ocultar a seção de Shorts e Ocultar a aba Shorts ativados; os vídeos normais, as inscrições, o Assistir mais tarde e a busca continuam funcionando. Você pode ocultar os Shorts de graça.
 
 ### Desativar o histórico de exibição desativa os Shorts?
 

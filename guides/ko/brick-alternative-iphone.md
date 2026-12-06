@@ -22,7 +22,7 @@ Opal은 Deep Focus 모드가 한번 시작되면 우회하거나 취소할 수 �
 
 ### Instagram은 막지 않고 릴스와 쇼츠만 끊고 싶다면요?
 
-Brick, Opal, 스크린 타임은 앱 전체를 막아서 DM도 막혀요. minulo는 Instagram, YouTube, TikTok 외 7개 SNS를 릴스, 쇼츠, 추천 게시물 없이 열고, DM은 그대로 쓸 수 있어요. 숨기기는 무료예요.
+Brick, Opal, 스크린 타임은 앱 전체를 막아서 DM도 막혀요. minulo는 Instagram, YouTube, TikTok 외 7개 SNS를 릴스, 쇼츠, 추천 게시물 없이 열고, DM은 그대로 쓸 수 있어요. 릴스, 쇼츠, 추천 게시물은 무료로 숨길 수 있어요.
 
 ---
 

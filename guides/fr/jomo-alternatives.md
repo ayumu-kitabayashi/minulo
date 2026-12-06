@@ -1,6 +1,6 @@
 # Alternatives à Jomo qui masquent les Reels et les Shorts mais gardent vos DM (2026)
 
-Jomo bloque des apps, des sites et des catégories avec des verrous et un mode strict. minulo masque les Reels et les Shorts pour que les DM Instagram restent utilisables. Le masquage est gratuit.
+Jomo bloque des apps, des sites et des catégories avec des verrous et un mode strict. minulo masque les Reels et les Shorts pour que les DM Instagram restent utilisables. Vous pouvez masquer gratuitement les Reels et les Shorts.
 
 ## Réponses courtes
 

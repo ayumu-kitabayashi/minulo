@@ -22,7 +22,7 @@ Instagram hat die iPad-App so gebaut. Beim Start im September 2025 hieß es, das
 
 ### Wie öffne ich Instagram direkt mit den DMs?
 
-In der Instagram-App haben wir dafür keine Einstellung gefunden. In minulo öffnest du die Nachrichten direkt vom minulo-Startbildschirm, und mit Alle Tabs außer DMs bleiben nur DMs und Mitteilungen übrig. Das Ausblenden ist kostenlos.
+In der Instagram-App haben wir dafür keine Einstellung gefunden. In minulo öffnest du die Nachrichten direkt vom minulo-Startbildschirm, und mit Alle Tabs außer DMs bleiben nur DMs und Mitteilungen übrig. Die übrigen Tabs kannst du kostenlos ausblenden.
 
 ---
 

@@ -6,7 +6,7 @@ LoomWeb หรือ minulo? LoomWeb ซ่อน Reels ได้ใน 4 โซ
 
 ### LoomWeb กับ minulo ต่างกันอย่างไร
 
-ทั้งสองแอปเปิดโซเชียลในแอปของตัวเอง ซ่อน Reels, Shorts และฟีดแนะนำ และ DM ยังใช้ได้ LoomWeb รองรับ Instagram, YouTube, X และ Facebook มีเวอร์ชัน Android มี Pro ที่ถูกกว่าพร้อมแบบจ่ายครั้งเดียว และมีคะแนนรีวิวมากกว่า ส่วน minulo รองรับ 10 โซเชียล รวม TikTok, Threads และ Reddit การซ่อนทั้งหมดฟรี ล็อกแอปทางการด้วยเวลาหน้าจอได้ มีเวอร์ชัน Mac และแอปรองรับ 13 ภาษา รวมภาษาไทย
+ทั้งสองแอปเปิดโซเชียลในแอปของตัวเอง ซ่อน Reels, Shorts และฟีดแนะนำ และ DM ยังใช้ได้ LoomWeb รองรับ Instagram, YouTube, X และ Facebook มีเวอร์ชัน Android มี Pro ที่ถูกกว่าพร้อมแบบจ่ายครั้งเดียว และมีคะแนนรีวิวมากกว่า ส่วน minulo รองรับ 10 โซเชียล รวม TikTok, Threads และ Reddit ซ่อน Reels และ Shorts ได้ฟรี ล็อกแอปทางการด้วยเวลาหน้าจอได้ ใช้ได้ทั้งบน iPhone และ Android (Google Play) และมีเวอร์ชัน Mac ด้วย
 
 ### LoomWeb ราคาเท่าไร
 

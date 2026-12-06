@@ -22,7 +22,7 @@ Instagram designed its iPad app that way. When it launched in September 2025, In
 
 ### How do I open Instagram straight to DMs?
 
-We found no setting in the Instagram app for this. In minulo, Messages opens straight from the minulo home screen, and you can turn on Every tab but DMs so only DMs and notifications are left. Hiding is free.
+We found no setting in the Instagram app for this. In minulo, Messages opens straight from the minulo home screen, and you can turn on Every tab but DMs so only DMs and notifications are left. This setting is free.
 
 ---
 

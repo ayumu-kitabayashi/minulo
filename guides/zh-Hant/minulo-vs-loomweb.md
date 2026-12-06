@@ -6,7 +6,7 @@ LoomWeb 還是 minulo？LoomWeb 在 4 個社群隱藏 Reels，有 Android 版，
 
 ### LoomWeb 和 minulo 有什麼不同？
 
-兩者都在自己的 App 裡開啟社群，隱藏 Reels、Shorts 和推薦動態，也都保留私訊。LoomWeb 支援 Instagram、YouTube、X 和 Facebook，有 Android 版，Pro 比較便宜還能買斷，在美國的評分也比較多。minulo 支援包括 TikTok、Threads 和 Reddit 在內的 10 個社群，隱藏功能全部免費，能用「螢幕使用時間」鎖定官方 App，有 Mac 版，App 支援包含繁體中文在內的 13 種語言。
+兩者都在自己的 App 裡開啟社群，隱藏 Reels、Shorts 和推薦動態，也都保留私訊。LoomWeb 支援 Instagram、YouTube、X 和 Facebook，有 Android 版，Pro 比較便宜還能買斷，在美國的評分也比較多。minulo 支援包括 TikTok、Threads 和 Reddit 在內的 10 個社群，可以免費隱藏 Reels 和 Shorts，能用「螢幕使用時間」鎖定官方 App，iPhone 和 Android（Google Play）都能用，另外還有 Mac 版。
 
 ### LoomWeb 要多少錢？
 

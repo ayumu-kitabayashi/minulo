@@ -22,7 +22,7 @@ D’après Apple, ce réglage permet aux apps comme l’App Store de lire automa
 
 ### Désactiver la lecture automatique fait-il disparaître les Reels ?
 
-Non. Les réglages de lecture automatique changent seulement le moment où les vidéos démarrent. Les Reels restent dans les deux apps. Pour masquer l’onglet Reels et les Reels du fil, ouvrez Instagram dans minulo, où le masquage est gratuit et où les messages fonctionnent toujours.
+Non. Les réglages de lecture automatique changent seulement le moment où les vidéos démarrent. Les Reels restent dans les deux apps. Pour masquer l’onglet Reels et les Reels du fil, ouvrez Instagram dans minulo, où vous pouvez les masquer gratuitement et où les messages fonctionnent toujours.
 
 ---
 

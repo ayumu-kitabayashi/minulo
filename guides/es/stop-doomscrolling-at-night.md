@@ -6,7 +6,7 @@ Para no quedarte con el móvil en la cama: tiempo de inactividad, modo Descanso,
 
 ### ¿Cómo dejo de deslizar Reels y Shorts por la noche en el iPhone?
 
-Abre Instagram y YouTube en minulo, donde los Reels y los Shorts se ocultan gratis y los mensajes y los vídeos normales siguen funcionando, y bloquea las apps oficiales de Instagram y YouTube a la hora de dormir en la pestaña Bloquear de minulo. Bloquear es gratis hasta 2 horas cada vez, y el horario automático de cada noche es de Pro. Así, si tocas el icono de Instagram en la cama, te ofrece minulo, donde no hay Reels que deslizar. Si no te importa bloquear también los mensajes, programa el tiempo de inactividad en Ajustes > Tiempo de uso y activa Bloquear durante la inactividad. El modo de concentración Descanso por sí solo no impide abrir las apps.
+Abre Instagram y YouTube en minulo, donde los Reels y los Shorts se ocultan gratis y los mensajes y los vídeos normales siguen funcionando, y bloquea las apps oficiales de Instagram y YouTube a la hora de dormir en la pestaña Bloquear de minulo. Puedes bloquearlas gratis hasta 2 horas cada vez, y el horario automático de cada noche es de Pro. Así, si tocas el icono de Instagram en la cama, te ofrece minulo, donde no hay Reels que deslizar. Si no te importa bloquear también los mensajes, programa el tiempo de inactividad en Ajustes > Tiempo de uso y activa Bloquear durante la inactividad. El modo de concentración Descanso por sí solo no impide abrir las apps.
 
 ### ¿Cómo dejo de ver Reels y Shorts en la cama?
 
@@ -30,7 +30,7 @@ Solo con Tiempo de uso no, porque bloquea toda la app, mensajes incluidos. Con m
 
 ### ¿Hay alguna forma gratis de dejar de deslizar antes de dormir?
 
-Sí. El tiempo de inactividad, el modo Descanso del iPhone, la escala de grises, el límite del feed de Shorts de YouTube y el modo Descanso de Instagram son gratis. En minulo, ocultar los Reels y los Shorts es gratis, y bloquear las apps oficiales también, hasta 2 horas por bloqueo. Los horarios automáticos cada noche son de Pro.
+Sí. El tiempo de inactividad, el modo Descanso del iPhone, la escala de grises, el límite del feed de Shorts de YouTube y el modo Descanso de Instagram son gratis. En minulo puedes ocultar los Reels y los Shorts gratis, y también bloquear las apps oficiales gratis hasta 2 horas por bloqueo. Los horarios automáticos cada noche son de Pro.
 
 ---
 

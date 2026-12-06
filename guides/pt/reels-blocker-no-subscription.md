@@ -14,7 +14,7 @@ O Nope é totalmente grátis, sem compras no app, mas só funciona no Safari, no
 
 ### Preciso do minulo Pro para ocultar os Reels?
 
-Não. Ocultar Reels, Shorts e posts sugeridos é grátis e sem limite de tempo. O Pro é para o Modo sono, bloqueios de mais de 2 horas, o Modo Rígido e o limite diário.
+Não. Dá para ocultar Reels, Shorts e posts sugeridos de graça. O Pro é para o Modo sono, bloqueios de mais de 2 horas, o Modo Rígido e o limite diário.
 
 ### Quanto custa o minulo Pro?
 

@@ -22,7 +22,7 @@ O Instagram fez o app para iPad assim. No lançamento, em setembro de 2025, o In
 
 ### Como abro o Instagram direto nas DMs?
 
-Não encontramos nenhuma configuração para isso no app do Instagram. No minulo, as Mensagens abrem direto do início do minulo, e você pode ativar Todas as abas menos mensagens para ficar só com as DMs e as notificações. Ocultar é grátis.
+Não encontramos nenhuma configuração para isso no app do Instagram. No minulo, as Mensagens abrem direto do início do minulo, e você pode ativar Todas as abas menos mensagens para ficar só com as DMs e as notificações. Você pode ocultar as outras abas de graça.
 
 ---
 

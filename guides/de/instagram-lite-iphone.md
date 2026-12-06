@@ -6,7 +6,7 @@ Instagram Lite gibt es bei Google Play für Android, im App Store fürs iPhone h
 
 ### Gibt es Instagram Lite auf dem iPhone?
 
-Bei unserer Suche im App Store in den USA, Japan, Korea und Indien am 2026-11-01 haben wir kein Instagram Lite gefunden. Google Play führt es für Android. Auf dem iPhone öffnet minulo Instagram mit ausgeblendeten Reels und Entdecken, die DMs funktionieren weiter, und das Ausblenden ist kostenlos.
+Bei unserer Suche im App Store in den USA, Japan, Korea und Indien am 2026-11-01 haben wir kein Instagram Lite gefunden. Google Play führt es für Android. Auf dem iPhone öffnet minulo Instagram mit ausgeblendeten Reels und Entdecken, und die DMs funktionieren weiter. Reels und Entdecken kannst du kostenlos ausblenden.
 
 ### Wie nutze ich Instagram auf dem iPhone am einfachsten?
 

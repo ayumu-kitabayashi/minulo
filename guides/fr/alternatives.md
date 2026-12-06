@@ -22,7 +22,7 @@ Seule WallHabit indique pouvoir bloquer des parties d'applications comme les Ree
 
 ### Quelle option est entièrement gratuite ?
 
-Nope se dit entièrement gratuit, sans abonnement ni achats intégrés, et couvre Instagram et YouTube dans Safari. Dans minulo, masquer les Reels, les Shorts et les publications suggérées est gratuit sur les 10 réseaux ; seuls le Mode sommeil, le Mode strict, la Limite quotidienne et les blocages de plus de 2 heures sont payants.
+Nope se dit entièrement gratuit, sans abonnement ni achats intégrés, et couvre Instagram et YouTube dans Safari. Dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées sur les 10 réseaux ; seuls le Mode sommeil, le Mode strict, la Limite quotidienne et les blocages de plus de 2 heures sont payants.
 
 ### Quelle bonne alternative à SocialLite ?
 

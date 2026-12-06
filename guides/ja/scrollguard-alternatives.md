@@ -6,7 +6,7 @@ iPhone で ScrollGuard の代わりになるアプリ。minulo・SocialLite・UN
 
 ### iPhone で ScrollGuard の代わりになるアプリは？
 
-リールは消えて DM は使える、という点で ScrollGuard を気に入っているなら、いちばん近いのは同じことを自前の画面でするアプリ、minulo・SocialLite・UNDOOMED です。Safari のままがよければ、Nope が Instagram と YouTube 向けの無料の機能拡張です。minulo は Threads・Pinterest・Snapchat を含む10のSNSに対応し、消す機能は無料です。
+リールは消えて DM は使える、という点で ScrollGuard を気に入っているなら、いちばん近いのは同じことを自前の画面でするアプリ、minulo・SocialLite・UNDOOMED です。Safari のままがよければ、Nope が Instagram と YouTube 向けの無料の機能拡張です。minulo は Threads・Pinterest・Snapchat を含む10のSNSに対応し、リールやショートは無料で消せます。
 
 ### ScrollGuard は iPhone の公式 Instagram アプリの中でも効く？
 

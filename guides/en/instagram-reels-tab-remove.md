@@ -6,7 +6,7 @@ Instagram has no setting that removes the Reels tab from the bottom bar. What In
 
 ### Can you remove the Reels tab from Instagram?
 
-Not in the Instagram app. Instagram has not announced a setting that removes or hides the Reels tab, and we found none as of October 2026. To use Instagram without it, open Instagram in an app that hides the tab, such as minulo, where hiding is free and DMs keep working.
+Not in the Instagram app. Instagram has not announced a setting that removes or hides the Reels tab, and we found none as of October 2026. To use Instagram without it, open Instagram in an app that hides the tab, such as minulo, where you can hide it for free and DMs keep working.
 
 ### Can I move the Reels tab or change the tab order on Instagram?
 
@@ -22,7 +22,7 @@ No. Screen Time limits whole apps or app categories, not tabs inside an app. Lim
 
 ### How do I use Instagram without the Reels tab?
 
-Open Instagram in minulo on iPhone. Hide the Reels tab and Hide Explore remove those tabs, and Every tab but DMs leaves only DMs and notifications. Hiding is free. The official Instagram app itself doesn't change.
+Open Instagram in minulo on iPhone. Hide the Reels tab and Hide Explore remove those tabs, and Every tab but DMs leaves only DMs and notifications. These settings are free. The official Instagram app itself doesn't change.
 
 ---
 

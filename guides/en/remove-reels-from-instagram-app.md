@@ -18,7 +18,7 @@ No. In minulo, DMs, search, your own posts and posts from people you follow keep
 
 ### Is it free?
 
-Hiding Reels, Shorts, TikTok For You and suggested posts in minulo is free. Pro is optional.
+In minulo, you can hide Reels, Shorts, TikTok For You and suggested posts for free. Pro is optional.
 
 ---
 

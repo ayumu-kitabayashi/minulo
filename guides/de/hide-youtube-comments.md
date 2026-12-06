@@ -18,7 +18,7 @@ Ja. Schalte „Kommentare“ im Zahnradmenü neben YouTube wieder aus. Was ausge
 
 ### Kann ich gleichzeitig Shorts ausblenden?
 
-Ja. „Shorts“, „Empfehlungen auf der Startseite“ und „Alles auf der Startseite außer der Suche“ sind Schalter im selben Menü, und auch ihr Ausblenden ist kostenlos.
+Ja. „Shorts“, „Empfehlungen auf der Startseite“ und „Alles auf der Startseite außer der Suche“ sind Schalter im selben Menü, und auch diese Bereiche kannst du kostenlos ausblenden.
 
 ### Werden die Kommentare auch in der offiziellen YouTube-App ausgeblendet?
 
@@ -26,7 +26,7 @@ Nein. minulo kann die offizielle App nicht verändern. Wenn du dich von ihr fern
 
 ### Ist das kostenlos?
 
-Ja. Das Ausblenden von Kommentaren, Shorts und Empfehlungen auf der Startseite ist kostenlos und ohne Zeitlimit. Der Schlafmodus, längere Sperren, der Hardmodus und das Tageslimit gehören zu minulo Pro.
+Ja. Kommentare, Shorts und Empfehlungen auf der Startseite kannst du kostenlos ausblenden. Der Schlafmodus, längere Sperren, der Hardmodus und das Tageslimit gehören zu minulo Pro.
 
 ---
 

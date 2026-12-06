@@ -22,7 +22,7 @@ No. Snapchat dice que trata lo que ocultas, te saltas o denuncias como señal de
 
 ### ¿Cómo oculto Spotlight en Snapchat sin perder los chats?
 
-Tiempo de uso del iPhone limita toda la app de Snapchat, chats incluidos, así que aquí no sirve. Usa una app que abra Snapchat con Spotlight oculto. En minulo, ocultar Spotlight y Descubre es gratis, y el Chat se abre directamente desde el inicio.
+Tiempo de uso del iPhone limita toda la app de Snapchat, chats incluidos, así que aquí no sirve. Usa una app que abra Snapchat con Spotlight oculto. En minulo puedes ocultar Spotlight y Descubre gratis, y el Chat se abre directamente desde el inicio.
 
 ---
 

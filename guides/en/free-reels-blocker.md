@@ -6,7 +6,7 @@ Free ways to block Reels and Shorts on iPhone and keep DMs: minulo, Stillfeed, R
 
 ### What is the best free iPhone app to hide Instagram Reels and YouTube Shorts but keep DMs?
 
-minulo. Hiding Reels and Shorts is free, and Instagram DMs, group chats included, keep working, because minulo opens Instagram and YouTube in its own view with Reels and Shorts removed. It covers 10 networks including TikTok, and it can lock the official apps with Screen Time so that tapping the Instagram icon offers minulo instead, free for up to 2 hours per block. Stillfeed, Reelmute and Awhile also hide Reels for free inside their own app, and Nope is completely free but works only in Safari.
+minulo. You can hide Reels and Shorts for free, and Instagram DMs, group chats included, keep working, because minulo opens Instagram and YouTube in its own view with Reels and Shorts removed. It covers 10 networks including TikTok, and it can lock the official apps with Screen Time so that tapping the Instagram icon offers minulo instead, free for up to 2 hours per block. Stillfeed, Reelmute and Awhile also hide Reels for free inside their own app, and Nope is completely free but works only in Safari.
 
 ### Do I need to create an account to use minulo?
 
@@ -14,7 +14,7 @@ No. There is no minulo account and no sign-up. Your social media logins are save
 
 ### Which app hides Reels and Shorts but still lets me message friends on Instagram?
 
-minulo, Stillfeed, Reelmute and Awhile hide Reels while DMs keep working, and hiding is free in each of them. minulo covers the most networks of these (10, including TikTok) and can also lock the official apps. If you want every tab except DMs gone, minulo's Every tab but DMs setting is free too. iPhone Screen Time is free as well, but it blocks the whole Instagram app, DMs included.
+minulo, Stillfeed, Reelmute and Awhile hide Reels while DMs keep working, and each of them lets you hide Reels for free. minulo covers the most networks of these (10, including TikTok) and can also lock the official apps. If you want every tab except DMs gone, minulo's Every tab but DMs setting is free too. iPhone Screen Time is free as well, but it blocks the whole Instagram app, DMs included.
 
 ### Is there a completely free app that blocks Instagram Reels?
 
@@ -26,15 +26,15 @@ Yes. Nope, minulo, Stillfeed, Reelmute and Awhile all say DMs keep working while
 
 ### What is the free way to block YouTube Shorts?
 
-In the YouTube app, set the Shorts feed limit to 0 minutes. It costs nothing but an adult account can switch it off again. To hide Shorts entirely, use YouTube's website in Safari with Nope, or open YouTube in minulo or Stillfeed, where hiding Shorts is free.
+In the YouTube app, set the Shorts feed limit to 0 minutes. It costs nothing but an adult account can switch it off again. To hide Shorts entirely, use YouTube's website in Safari with Nope, or open YouTube in minulo or Stillfeed, where you can hide Shorts for free.
 
 ### Which free option is the hardest to get around?
 
-iPhone Screen Time with a Screen Time passcode and Block at End of Limit turned on is the strictest free option, but it blocks the whole app. The apps on this page that hide Reels are easier to live with, but you can always open the official app unless you also lock it. minulo can lock the official Instagram app with Screen Time and send you to its Reels-free view, and that is free too, up to 2 hours per block; on iPhone, the official app's notifications don't arrive while it is locked. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep mode, Work mode or after the daily limit. On Android, notifications from a blocked app still arrive.
+iPhone Screen Time with a Screen Time passcode and Block at End of Limit turned on is the strictest free option, but it blocks the whole app. The apps on this page that hide Reels are easier to live with, but you can always open the official app unless you also lock it. minulo can lock the official Instagram app with Screen Time and send you to its Reels-free view, and that is free too, up to 2 hours per block; on iPhone, the official app's notifications don't arrive while it is locked. Since version 1.0.19, Pro users can turn on DM notifications (beta) so Instagram DM notifications still arrive while Instagram is blocked, except during Sleep, during a Timed block, and after your daily limit. On Android, notifications from a blocked app still arrive.
 
 ### Why do some of these apps still charge?
 
-In Nope, minulo, Stillfeed, Reelmute and Awhile, hiding Reels is free. What usually costs money is enforcement and extras: schedules, strict lock modes, DMs-only modes, hiding Stories, and multiple accounts.
+In Nope, minulo, Stillfeed, Reelmute and Awhile, you can hide Reels for free. What usually costs money is enforcement and extras: schedules, strict lock modes, DMs-only modes, hiding Stories, and multiple accounts.
 
 ---
 

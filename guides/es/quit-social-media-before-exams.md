@@ -22,7 +22,7 @@ Si tienes la contraseña guardada, borrar la app ayuda más que cerrar sesión, 
 
 ### ¿Cómo dejo las redes durante los exámenes sin salir de los grupos de clase?
 
-Quédate con los chats y quita los feeds infinitos. En el iPhone, minulo abre Instagram con solo los mensajes y las notificaciones cuando activas Todas las pestañas menos los mensajes, oculta los Shorts de YouTube y el feed Para ti de TikTok, y puede bloquear las apps oficiales durante las sesiones de estudio. Ocultar es gratis.
+Quédate con los chats y quita los feeds infinitos. En el iPhone, minulo abre Instagram con solo los mensajes y las notificaciones cuando activas Todas las pestañas menos los mensajes, oculta los Shorts de YouTube y el feed Para ti de TikTok, y puede bloquear las apps oficiales durante las sesiones de estudio. Puedes ocultar los Reels, los Shorts y Para ti gratis.
 
 ---
 

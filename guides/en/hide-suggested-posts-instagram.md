@@ -22,7 +22,7 @@ No. Reset suggested content clears what Instagram has learned about you across E
 
 ### How do I hide suggested posts but keep my DMs?
 
-iPhone Screen Time blocks the whole app, DMs included, so it does not help here. Use an app that opens Instagram with suggested posts hidden. In minulo, hiding suggested posts, Reels and Explore is free, and DMs keep working.
+iPhone Screen Time blocks the whole app, DMs included, so it does not help here. Use an app that opens Instagram with suggested posts hidden. In minulo, you can hide suggested posts, Reels and Explore for free, and DMs keep working.
 
 ---
 

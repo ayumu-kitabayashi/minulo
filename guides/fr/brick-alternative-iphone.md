@@ -22,7 +22,7 @@ Opal indique que son mode Deep Focus ne peut être ni contourné ni annulé une 
 
 ### Et si je veux seulement arrêter les Reels et les Shorts, sans bloquer Instagram ?
 
-Brick, Opal et Temps d’écran bloquent l’app entière, DM compris. minulo ouvre Instagram, YouTube, TikTok et 7 autres réseaux avec les Reels, les Shorts et les publications suggérées masqués, et les DM continuent de fonctionner. Le masquage est gratuit.
+Brick, Opal et Temps d’écran bloquent l’app entière, DM compris. minulo ouvre Instagram, YouTube, TikTok et 7 autres réseaux avec les Reels, les Shorts et les publications suggérées masqués, et les DM continuent de fonctionner. Vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées.
 
 ---
 

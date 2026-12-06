@@ -14,7 +14,7 @@ Oui. Activez « Tous les onglets sauf les messages » pour Instagram (TikTok a l
 
 ### Puis-je masquer les Shorts de YouTube et regarder encore les vidéos normales ?
 
-Oui. Quand vous ouvrez YouTube dans minulo, la rangée de Shorts de l'accueil et l'onglet Shorts ne s'affichent pas. La recherche, vos abonnements et les vidéos de durée normale restent disponibles. Masquer les Shorts est gratuit.
+Oui. Quand vous ouvrez YouTube dans minulo, la rangée de Shorts de l'accueil et l'onglet Shorts ne s'affichent pas. La recherche, vos abonnements et les vidéos de durée normale restent disponibles. Vous pouvez masquer gratuitement les Shorts.
 
 ### Que se passe-t-il quand je touche l'icône habituelle d'Instagram ou de TikTok ?
 
@@ -34,7 +34,7 @@ Quand vous ouvrez un Reel ou un Short reçu en DM, minulo vous arrête avant le 
 
 ### Masquer les Reels est-il gratuit ? Qu'apporte Pro ?
 
-Masquer les Reels, les Shorts et les publications suggérées, et bloquer les apps officielles, est gratuit. Un blocage gratuit dure jusqu'à 2 heures, et vous pouvez en relancer un dès qu'il se termine. minulo Pro ajoute le Mode sommeil, qui verrouille les apps à une même heure de coucher et de réveil chaque nuit, des blocages de plus de 2 heures, le Mode strict, qui rend la désactivation plus longue, et une Limite quotidienne pour les réseaux sociaux. Les prix s'affichent dans l'App Store dans votre devise. L'abonnement annuel inclut un essai gratuit de 7 jours pour les nouveaux abonnés.
+Vous pouvez masquer les Reels, les Shorts et les publications suggérées, et bloquer les apps officielles, sans payer. Un blocage gratuit dure jusqu'à 2 heures, et vous pouvez en relancer un dès qu'il se termine. minulo Pro ajoute le Mode sommeil, qui verrouille les apps à une même heure de coucher et de réveil chaque nuit, des blocages de plus de 2 heures, le Mode strict, qui rend la désactivation plus longue, et une Limite quotidienne pour les réseaux sociaux. Les prix s'affichent dans l'App Store dans votre devise. L'abonnement annuel inclut un essai gratuit de 7 jours pour les nouveaux abonnés.
 
 ### Je publie sur Instagram pour mon travail. Puis-je utiliser minulo ?
 
@@ -46,11 +46,11 @@ Oui, c'est la même app. FeedMinus a été renommée minulo en septembre 2026. L
 
 ### En quelles langues minulo existe-t-il ? Y a-t-il une version Android ?
 
-minulo est une app iPhone disponible en 13 langues : français, anglais, japonais, coréen, chinois traditionnel, allemand, espagnol, portugais, italien, indonésien, thaï, vietnamien et russe. Vous choisissez la langue dans l'app, dans Profil > Réglages > Langue. Depuis le 23 novembre 2026, minulo est aussi sur [Google Play](https://play.google.com/store/apps/details?id=app.feedminus) pour Android. Il existe aussi une version Mac pour Safari et Chrome.
+L'app minulo pour iPhone est disponible en français, anglais, japonais, coréen, chinois traditionnel, allemand, espagnol, portugais, italien, indonésien, thaï, vietnamien et russe. Vous choisissez la langue dans l'app, dans Profil > Réglages > Langue. Depuis le 23 novembre 2026, minulo est aussi sur [Google Play](https://play.google.com/store/apps/details?id=app.feedminus) pour Android. Il existe aussi une version Mac pour Safari et Chrome.
 
 ### Quelle est la différence entre minulo et SocialLite ?
 
-Les deux masquent les Reels et les Shorts, vous laissent vos DM et peuvent verrouiller les apps officielles avec Temps d'écran de l'iPhone pour vous envoyer vers leur propre affichage. SocialLite a bien plus d'évaluations (15 412 aux États-Unis au 26 octobre 2026). minulo prend aussi en charge TikTok, Threads, Pinterest et LinkedIn, que la page App Store de SocialLite ne mentionne pas, et propose une extension Chrome. Masquer les Reels, les Shorts et les publications suggérées est gratuit dans minulo. minulo est sorti en septembre 2026 et est encore récent.
+Les deux masquent les Reels et les Shorts, vous laissent vos DM et peuvent verrouiller les apps officielles avec Temps d'écran de l'iPhone pour vous envoyer vers leur propre affichage. SocialLite a bien plus d'évaluations (15 412 aux États-Unis au 26 octobre 2026). minulo prend aussi en charge TikTok, Threads, Pinterest et LinkedIn, que la page App Store de SocialLite ne mentionne pas, et propose une extension Chrome. Dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées. minulo est sorti en septembre 2026 et est encore récent.
 
 ### YouTube permet de régler la limite des Shorts sur 0. Ai-je encore besoin de minulo ?
 

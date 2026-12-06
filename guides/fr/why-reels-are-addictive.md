@@ -22,7 +22,7 @@ Pas complètement. Vous pouvez la régler sur 0 dans Vous › Paramètres › Ge
 
 ### Peut-on garder les messages Instagram sans les Reels ?
 
-Pas dans l’app Instagram, mais c’est possible avec minulo. Il ouvre Instagram avec les Reels, Explorer et les publications suggérées masqués, et vos messages continuent de fonctionner ; les masquer est gratuit. Il fait de même pour les Shorts YouTube et le fil « Pour toi » de TikTok.
+Pas dans l’app Instagram, mais c’est possible avec minulo. Il ouvre Instagram avec les Reels, Explorer et les publications suggérées masqués, et vos messages continuent de fonctionner ; vous pouvez masquer gratuitement les Reels, Explorer et les publications suggérées. Il fait de même pour les Shorts YouTube et le fil « Pour toi » de TikTok.
 
 ---
 

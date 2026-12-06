@@ -22,7 +22,7 @@ Avec minulo, oui, tant que vous ne bloquez pas l’app officielle : les notifica
 
 ### Qu’apporte minulo Pro ?
 
-Le Mode sommeil (une heure de coucher et de réveil, la même chaque nuit), les blocages de plus de 2 heures, le Mode strict et la Limite quotidienne. Masquer les Reels, les Shorts et les publications suggérées est gratuit, sans limite de temps.
+Le Mode sommeil (une heure de coucher et de réveil, la même chaque nuit), les blocages de plus de 2 heures, le Mode strict et la Limite quotidienne. Vous pouvez masquer gratuitement les Reels, les Shorts et les publications suggérées.
 
 ---
 

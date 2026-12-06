@@ -6,7 +6,7 @@ Jeitos grátis de bloquear Reels e Shorts no iPhone sem perder as DMs: minulo, S
 
 ### Qual é o melhor app grátis para iPhone que oculta Reels e Shorts e mantém as DMs?
 
-O minulo. Ocultar os Reels e os Shorts é grátis, e as DMs do Instagram, inclusive os grupos, continuam funcionando, porque o minulo abre o Instagram e o YouTube na própria visualização, sem Reels nem Shorts. Ele cobre 10 redes, incluindo o TikTok, e pode bloquear os apps oficiais com o Tempo de Uso para que, ao tocar no ícone do Instagram, você seja levado ao minulo, de graça por até 2 horas por vez. O Stillfeed, o Reelmute e o Awhile também ocultam os Reels de graça dentro do próprio app, e o Nope é totalmente grátis, mas só funciona no Safari.
+O minulo. Você pode ocultar os Reels e os Shorts de graça, e as DMs do Instagram, inclusive os grupos, continuam funcionando, porque o minulo abre o Instagram e o YouTube na própria visualização, sem Reels nem Shorts. Ele cobre 10 redes, incluindo o TikTok, e pode bloquear os apps oficiais com o Tempo de Uso para que, ao tocar no ícone do Instagram, você seja levado ao minulo, de graça por até 2 horas por vez. O Stillfeed, o Reelmute e o Awhile também ocultam os Reels de graça dentro do próprio app, e o Nope é totalmente grátis, mas só funciona no Safari.
 
 ### Preciso criar uma conta para usar o minulo?
 
@@ -14,7 +14,7 @@ Não. O minulo não tem conta nem cadastro. Seus logins nas redes sociais ficam 
 
 ### Que app oculta os Reels e os Shorts mas deixa eu continuar conversando com os amigos no Instagram?
 
-O minulo, o Stillfeed, o Reelmute e o Awhile ocultam os Reels e as DMs continuam funcionando, e em todos eles ocultar é grátis. Entre eles, o minulo é o que cobre mais redes (10, incluindo o TikTok) e também pode bloquear os apps oficiais. Se você quer tirar todas as abas menos as mensagens, o ajuste “Todas as abas menos mensagens” do minulo também é grátis. O Tempo de Uso do iPhone é grátis, mas bloqueia o app do Instagram inteiro, DMs incluídas.
+O minulo, o Stillfeed, o Reelmute e o Awhile ocultam os Reels e as DMs continuam funcionando, e em todos eles você pode ocultar os Reels de graça. Entre eles, o minulo é o que cobre mais redes (10, incluindo o TikTok) e também pode bloquear os apps oficiais. Se você quer tirar todas as abas menos as mensagens, o ajuste “Todas as abas menos mensagens” do minulo também é grátis. O Tempo de Uso do iPhone é grátis, mas bloqueia o app do Instagram inteiro, DMs incluídas.
 
 ### Existe app totalmente grátis para bloquear os Reels do Instagram?
 
@@ -22,11 +22,11 @@ Existe. O Nope é totalmente grátis, sem assinatura nem compras dentro do app, 
 
 ### Dá para bloquear os Reels de graça e continuar usando as DMs do Instagram?
 
-Dá. O Nope, o minulo, o Stillfeed, o Reelmute e o Awhile dizem que as DMs continuam funcionando com os Reels escondidos, e em todos eles esconder os Reels é grátis. O Tempo de Uso do iPhone também é grátis, mas bloqueia o app do Instagram inteiro, inclusive as DMs.
+Dá. O Nope, o minulo, o Stillfeed, o Reelmute e o Awhile dizem que as DMs continuam funcionando com os Reels escondidos, e em todos eles você pode esconder os Reels de graça. O Tempo de Uso do iPhone também é grátis, mas bloqueia o app do Instagram inteiro, inclusive as DMs.
 
 ### Como bloquear os Shorts do YouTube de graça?
 
-No app do YouTube, coloque o limite do feed de Shorts em 0 minuto. Não custa nada, mas uma conta de adulto pode desligar de novo. Para não ver mais nenhum Short, use o site do YouTube no Safari com o Nope, ou abra o YouTube no minulo ou no Stillfeed, onde esconder os Shorts é grátis.
+No app do YouTube, coloque o limite do feed de Shorts em 0 minuto. Não custa nada, mas uma conta de adulto pode desligar de novo. Para não ver mais nenhum Short, use o site do YouTube no Safari com o Nope, ou abra o YouTube no minulo ou no Stillfeed, onde você pode esconder os Shorts de graça.
 
 ### Qual opção grátis é a mais difícil de burlar?
 
@@ -34,7 +34,7 @@ O Tempo de Uso com um código do Tempo de Uso e a opção que bloqueia no fim do
 
 ### Por que alguns desses apps ainda cobram?
 
-No Nope, no minulo, no Stillfeed, no Reelmute e no Awhile, esconder os Reels é grátis. O que costuma ser pago é o que ajuda você a não desistir no meio e os extras: agendamentos, modos de bloqueio rígidos, modo só DMs, esconder stories e várias contas.
+No Nope, no minulo, no Stillfeed, no Reelmute e no Awhile, você pode esconder os Reels de graça. O que costuma ser pago é o que ajuda você a não desistir no meio e os extras: agendamentos, modos de bloqueio rígidos, modo só DMs, esconder stories e várias contas.
 
 ---
 

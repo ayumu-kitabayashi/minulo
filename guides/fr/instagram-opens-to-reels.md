@@ -22,7 +22,7 @@ Instagram a conçu son app iPad ainsi. À son lancement, en septembre 2025, Inst
 
 ### Comment ouvrir Instagram directement sur les messages ?
 
-Nous n’avons trouvé aucun réglage pour cela dans l’app Instagram. Dans minulo, Messages s’ouvre directement depuis l’accueil de minulo, et vous pouvez activer Tous les onglets sauf les messages pour ne garder que les messages et les notifications. Le masquage est gratuit.
+Nous n’avons trouvé aucun réglage pour cela dans l’app Instagram. Dans minulo, Messages s’ouvre directement depuis l’accueil de minulo, et vous pouvez activer Tous les onglets sauf les messages pour ne garder que les messages et les notifications. Vous pouvez masquer gratuitement les autres onglets.
 
 ---
 

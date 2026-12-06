@@ -18,7 +18,7 @@ O Manual do Usuário do iPhone não indica um dia. Ele diz que o relatório apar
 
 ### O Tempo de Uso mostra quanto tempo passei nos Reels ou nos Shorts?
 
-Não. O relatório mostra o tempo por app e por site, então Reels, DMs e postagens contam todos como tempo de Instagram. Para usar o Instagram sem Reels, abra o Instagram em um app que esconde os Reels, como o minulo, onde esconder é grátis.
+Não. O relatório mostra o tempo por app e por site, então Reels, DMs e postagens contam todos como tempo de Instagram. Para usar o Instagram sem Reels, abra o Instagram em um app que esconde os Reels, como o minulo, onde você pode escondê-los de graça.
 
 ### O relatório semanal inclui o meu iPad e o meu Mac?
 

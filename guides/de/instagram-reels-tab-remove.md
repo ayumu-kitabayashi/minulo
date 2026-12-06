@@ -22,7 +22,7 @@ Nein. Die Bildschirmzeit begrenzt ganze Apps oder App-Kategorien, keine Tabs inn
 
 ### Wie nutze ich Instagram ohne den Reels-Tab?
 
-Öffne Instagram auf dem iPhone in minulo. „Reels-Tab ausblenden“ und „Entdecken ausblenden“ entfernen diese Tabs, und „Alle Tabs außer DMs“ lässt nur DMs und Benachrichtigungen übrig. Das Ausblenden ist kostenlos. Die offizielle Instagram-App selbst ändert sich nicht.
+Öffne Instagram auf dem iPhone in minulo. „Reels-Tab ausblenden“ und „Entdecken ausblenden“ entfernen diese Tabs, und „Alle Tabs außer DMs“ lässt nur DMs und Benachrichtigungen übrig. Diese Tabs kannst du kostenlos ausblenden. Die offizielle Instagram-App selbst ändert sich nicht.
 
 ---
 

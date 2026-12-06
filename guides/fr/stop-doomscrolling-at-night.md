@@ -30,7 +30,7 @@ Pas avec Temps d’écran seul, qui bloque toute l’app, messages compris. Avec
 
 ### Existe-t-il un moyen gratuit d’arrêter de scroller avant de dormir ?
 
-Oui. Le temps d’arrêt, le mode de concentration Repos, les nuances de gris, la limite du flux Shorts de YouTube et le mode Sommeil d’Instagram sont tous gratuits. Dans minulo, masquer les Reels et les Shorts est gratuit, et verrouiller les apps officielles est gratuit jusqu’à 2 heures par blocage ; les plannings automatiques chaque nuit font partie de Pro.
+Oui. Le temps d’arrêt, le mode de concentration Repos, les nuances de gris, la limite du flux Shorts de YouTube et le mode Sommeil d’Instagram sont tous gratuits. Dans minulo, vous pouvez masquer gratuitement les Reels et les Shorts, et verrouiller gratuitement les apps officielles jusqu’à 2 heures par blocage ; les plannings automatiques chaque nuit font partie de Pro.
 
 ---
 

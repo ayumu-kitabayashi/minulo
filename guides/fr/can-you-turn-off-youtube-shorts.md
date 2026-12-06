@@ -14,7 +14,7 @@ Non. À 0 minute, un rappel apparaît dans le flux Shorts, et l’aide YouTube i
 
 ### Peut-on désactiver les Shorts tout en gardant les vidéos YouTube normales ?
 
-Pas dans l’app YouTube elle-même. Ouvrez YouTube dans minulo avec Masquer la section Shorts et Masquer l’onglet Shorts activés ; les vidéos normales, les abonnements, À regarder plus tard et la recherche continuent de fonctionner. Le masquage est gratuit.
+Pas dans l’app YouTube elle-même. Ouvrez YouTube dans minulo avec Masquer la section Shorts et Masquer l’onglet Shorts activés ; les vidéos normales, les abonnements, À regarder plus tard et la recherche continuent de fonctionner. Vous pouvez masquer gratuitement les Shorts.
 
 ### Désactiver l’historique des vidéos regardées supprime-t-il les Shorts ?
 

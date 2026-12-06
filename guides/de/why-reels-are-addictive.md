@@ -22,7 +22,7 @@ Nicht ganz. Du kannst es unter Mein YouTube › Einstellungen › Zeitmanagement
 
 ### Kann ich die Instagram-DMs behalten und Reels loswerden?
 
-In der Instagram-App nicht, mit minulo schon. minulo öffnet Instagram ohne Reels, Entdecken und vorgeschlagene Beiträge, während deine DMs weiter funktionieren, und das Ausblenden ist kostenlos. Dasselbe macht minulo mit YouTube Shorts und dem Feed „Für dich“ von TikTok.
+In der Instagram-App nicht, mit minulo schon. minulo öffnet Instagram ohne Reels, Entdecken und vorgeschlagene Beiträge, während deine DMs weiter funktionieren. Reels, Entdecken und vorgeschlagene Beiträge kannst du kostenlos ausblenden. Dasselbe macht minulo mit YouTube Shorts und dem Feed „Für dich“ von TikTok.
 
 ---
 

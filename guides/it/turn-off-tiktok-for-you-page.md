@@ -22,7 +22,7 @@ Da solo no. Quando raggiungi il limite, TikTok ti manda una notifica e puoi chiu
 
 ### Come smetto di scorrere TikTok tenendo i messaggi?
 
-Limitare l'app di TikTok con Tempo di utilizzo dell'iPhone blocca anche i messaggi. Apri invece TikTok in un'app che nasconde Per te e tiene i messaggi, come minulo. Nascondere è gratis, e minulo può anche bloccare gratis l'app ufficiale di TikTok fino a 2 ore per blocco, così toccando la sua icona vieni mandato in minulo.
+Limitare l'app di TikTok con Tempo di utilizzo dell'iPhone blocca anche i messaggi. Apri invece TikTok in un'app che nasconde Per te e tiene i messaggi, come minulo. Puoi nascondere Per te gratis, e minulo può anche bloccare gratis l'app ufficiale di TikTok fino a 2 ore per blocco, così toccando la sua icona vieni mandato in minulo.
 
 ---
 

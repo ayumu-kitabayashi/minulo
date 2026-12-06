@@ -10,7 +10,7 @@ Opal is free to download, but most features sit behind a subscription. On the US
 
 ### What are free alternatives to Opal?
 
-iPhone Screen Time is built in and free, but it limits whole apps. ScreenZen's only in-app purchases are optional tips, so its features are free to use. one sec is free for one app; one sec pro is $6.99 a month or $19.99 a year in the US. In minulo, hiding Reels, Shorts and suggested posts is free on all 10 networks, and only Sleep mode, Hard Mode, a daily limit and blocks longer than 2 hours are paid.
+iPhone Screen Time is built in and free, but it limits whole apps. ScreenZen's only in-app purchases are optional tips, so its features are free to use. one sec is free for one app; one sec pro is $6.99 a month or $19.99 a year in the US. In minulo, you can hide Reels, Shorts and suggested posts for free on all 10 networks, and only Sleep mode, Hard Mode, a daily limit and blocks longer than 2 hours are paid.
 
 ### Opal, one sec or ScreenZen: which should I pick?
 
@@ -18,7 +18,7 @@ Pick by what you want to happen when you reach for the app. Opal and Brick block
 
 ### What is a good Opal alternative if I still need Instagram DMs?
 
-Apps that hide only Reels and Shorts leave DMs working. minulo shows Instagram and 9 other networks with Reels, Shorts and suggested posts hidden, and it can lock the official Instagram app so you open minulo instead. Hiding is free.
+Apps that hide only Reels and Shorts leave DMs working. minulo shows Instagram and 9 other networks with Reels, Shorts and suggested posts hidden, and it can lock the official Instagram app so you open minulo instead. You can hide Reels, Shorts and suggested posts for free.
 
 ### Does Opal block Instagram DMs?
 

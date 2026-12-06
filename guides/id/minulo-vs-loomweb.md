@@ -6,7 +6,7 @@ LoomWeb atau minulo? LoomWeb menyembunyikan Reels di 4 media sosial, ada versi A
 
 ### Apa bedanya LoomWeb dan minulo?
 
-Keduanya membuka media sosial di dalam aplikasinya sendiri, menyembunyikan Reels, Shorts, dan feed rekomendasi, dan DM tetap bisa dipakai. LoomWeb mencakup Instagram, YouTube, X, dan Facebook, punya versi Android, paket Pro yang lebih murah dengan pilihan seumur hidup, dan rating lebih banyak. minulo mencakup 10 media sosial, termasuk TikTok, Threads, dan Reddit, semua fitur menyembunyikan gratis, bisa mengunci aplikasi resmi lewat Durasi Layar, dan punya versi Mac serta aplikasi dalam 13 bahasa, termasuk Bahasa Indonesia.
+Keduanya membuka media sosial di dalam aplikasinya sendiri, menyembunyikan Reels, Shorts, dan feed rekomendasi, dan DM tetap bisa dipakai. LoomWeb mencakup Instagram, YouTube, X, dan Facebook, punya versi Android, paket Pro yang lebih murah dengan pilihan seumur hidup, dan rating lebih banyak. minulo mencakup 10 media sosial, termasuk TikTok, Threads, dan Reddit, bisa menyembunyikan Reels dan Shorts secara gratis, bisa mengunci aplikasi resmi lewat Durasi Layar, dan tersedia di iPhone dan Android (Google Play), juga ada versi Mac.
 
 ### Berapa harga LoomWeb?
 

@@ -1,12 +1,12 @@
 # News Feed Eradicator existe-t-il sur iPhone ? Masquer les fils des réseaux sociaux et garder les messages (2026)
 
-News Feed Eradicator est une extension Chrome. Sur iPhone, minulo masque les fils de Facebook, LinkedIn, Instagram et YouTube tandis que les messages continuent de fonctionner, et masquer est gratuit.
+News Feed Eradicator est une extension Chrome. Sur iPhone, vous pouvez masquer gratuitement avec minulo les fils de Facebook, LinkedIn, Instagram et YouTube, tandis que les messages continuent de fonctionner.
 
 ## Réponses courtes
 
 ### News Feed Eradicator est-il disponible sur iPhone ?
 
-Sa fiche sur le Chrome Web Store décrit une extension Chrome et ne mentionne ni l’iPhone ni Safari. Sur iPhone, minulo masque le fil d’accueil de Facebook, le fil d’actualité de LinkedIn et tous les onglets d’Instagram sauf les messages, et masquer est gratuit.
+Sa fiche sur le Chrome Web Store décrit une extension Chrome et ne mentionne ni l’iPhone ni Safari. Sur iPhone, vous pouvez masquer gratuitement avec minulo le fil d’accueil de Facebook, le fil d’actualité de LinkedIn et tous les onglets d’Instagram sauf les messages.
 
 ### Peut-on masquer le fil de Facebook sur iPhone et garder les messages ?
 
@@ -26,7 +26,7 @@ Non. Les éléments masqués ne le sont que dans minulo. Pour vous empêcher d�
 
 ### minulo est-il gratuit ?
 
-Masquer est gratuit sur les 10 réseaux, sans limite de durée. Le Mode sommeil, les blocages plus longs, le Mode strict et la Limite quotidienne font partie de minulo Pro.
+Sur les 10 réseaux, vous pouvez masquer gratuitement ce que vous choisissez. Le Mode sommeil, les blocages plus longs, le Mode strict et la Limite quotidienne font partie de minulo Pro.
 
 ---
 

@@ -6,7 +6,7 @@ Alternativas a ScrollGuard: minulo, SocialLite y UNDOOMED ocultan Reels y Shorts
 
 ### ¿Qué buena alternativa a ScrollGuard hay para iPhone?
 
-Si te gusta ScrollGuard porque oculta los Reels pero deja los DMs, las alternativas más parecidas son apps que hacen lo mismo en su propia vista: minulo, SocialLite y UNDOOMED. Si prefieres quedarte en Safari, Nope es una extensión gratuita para Instagram y YouTube. minulo cubre 10 redes, entre ellas Threads, Pinterest y Snapchat, y ocultar es gratis.
+Si te gusta ScrollGuard porque oculta los Reels pero deja los DMs, las alternativas más parecidas son apps que hacen lo mismo en su propia vista: minulo, SocialLite y UNDOOMED. Si prefieres quedarte en Safari, Nope es una extensión gratuita para Instagram y YouTube. minulo cubre 10 redes, entre ellas Threads, Pinterest y Snapchat, y en todas puedes ocultar los Reels y los Shorts gratis.
 
 ### ¿ScrollGuard funciona dentro de la app oficial de Instagram en el iPhone?
 
@@ -14,7 +14,7 @@ Según su propia web, no. ScrollGuard dice que su versión de Android funciona s
 
 ### ¿ScrollGuard es gratis?
 
-Sí. ScrollGuard se descarga gratis y su web dice que el bloqueo básico funciona sin pagar. Según el App Store, Premium añade filtros personalizados ilimitados. En minulo, ocultar Reels, Shorts y publicaciones sugeridas es gratis en las 10 redes; Pro añade el Modo sueño, el Modo estricto, un límite diario y bloqueos más largos.
+Sí. ScrollGuard se descarga gratis y su web dice que el bloqueo básico funciona sin pagar. Según el App Store, Premium añade filtros personalizados ilimitados. En minulo puedes ocultar gratis los Reels, los Shorts y las publicaciones sugeridas en las 10 redes; Pro añade el Modo sueño, el Modo estricto, un límite diario y bloqueos más largos.
 
 ### ¿Qué hace mejor ScrollGuard y en qué se diferencia minulo?
 

@@ -6,11 +6,11 @@ Alternativas a SocialLite que ocultan los Reels y los Shorts y mantienen los men
 
 ### ¿Cuál es la mejor alternativa a SocialLite para iPhone?
 
-La más parecida es minulo: como SocialLite, oculta los Reels y los Shorts mientras los mensajes siguen funcionando, y ocultar es gratis. Por lo demás, depende de lo que necesites. Si buscas lo mismo, una app que muestre las redes sociales con los Reels y los Shorts ocultos y los mensajes funcionando, mira minulo, UNDOOMED, Awhile y LoomWeb. De ellas, minulo es la que cubre más redes (10, entre ellas TikTok, Threads, Pinterest y LinkedIn) y puede bloquear las apps oficiales; Awhile es solo para Instagram. Si solo navegas en Safari, ScrollGuard y Nope son extensiones.
+La más parecida es minulo: como SocialLite, oculta los Reels y los Shorts mientras los mensajes siguen funcionando, y en minulo puedes ocultar ambos gratis. Por lo demás, depende de lo que necesites. Si buscas lo mismo, una app que muestre las redes sociales con los Reels y los Shorts ocultos y los mensajes funcionando, mira minulo, UNDOOMED, Awhile y LoomWeb. De ellas, minulo es la que cubre más redes (10, entre ellas TikTok, Threads, Pinterest y LinkedIn) y puede bloquear las apps oficiales; Awhile es solo para Instagram. Si solo navegas en Safari, ScrollGuard y Nope son extensiones.
 
 ### ¿A qué app me cambio si dejo SocialLite?
 
-La más parecida es minulo: oculta los Reels y los Shorts mientras los mensajes siguen funcionando, bloquea las apps oficiales con Tiempo de uso y te lleva a su propia vista, y ocultar es gratis. También cubre TikTok, Threads, Pinterest y LinkedIn, y tiene app para Mac y extensión para Chrome. SocialLite tiene muchas más valoraciones (15.412 en la App Store de EE. UU., 4,7 estrellas, consultado el 2026-10-26) y notificaciones push de Instagram y Snapchat, que minulo no tiene (desde la versión 1.0.19, los usuarios de Pro de minulo pueden activar en el iPhone las notificaciones de DM (beta) para que las notificaciones de los DM de la app oficial de Instagram sigan llegando aunque esté bloqueada). SocialLite se descarga gratis; Pro cuesta entre 6,99 $ y 17,99 $ al mes o entre 19,99 $ y 47,90 $ al año, según la oferta que aparezca, y el plan familiar cuesta 12,99 $ al mes. minulo Pro cuesta 9,99 $ al mes o 39,99 $ al año en EE. UU. Si dependes de las notificaciones de Instagram, quédate con SocialLite.
+La más parecida es minulo: oculta los Reels y los Shorts mientras los mensajes siguen funcionando, bloquea las apps oficiales con Tiempo de uso y te lleva a su propia vista. Los Reels y los Shorts se ocultan gratis. También cubre TikTok, Threads, Pinterest y LinkedIn, y tiene app para Mac y extensión para Chrome. SocialLite tiene muchas más valoraciones (15.412 en la App Store de EE. UU., 4,7 estrellas, consultado el 2026-10-26) y notificaciones push de Instagram y Snapchat, que minulo no tiene (desde la versión 1.0.19, los usuarios de Pro de minulo pueden activar en el iPhone las notificaciones de DM (beta) para que las notificaciones de los DM de la app oficial de Instagram sigan llegando aunque esté bloqueada). SocialLite se descarga gratis; Pro cuesta entre 6,99 $ y 17,99 $ al mes o entre 19,99 $ y 47,90 $ al año, según la oferta que aparezca, y el plan familiar cuesta 12,99 $ al mes. minulo Pro cuesta 9,99 $ al mes o 39,99 $ al año en EE. UU. Si dependes de las notificaciones de Instagram, quédate con SocialLite.
 
 ### ¿En qué se diferencia minulo de SocialLite?
 
@@ -18,11 +18,11 @@ Las dos ocultan los Reels y los Shorts, mantienen los mensajes directos y pueden
 
 ### ¿Hay alguna alternativa gratis a SocialLite?
 
-Nope es totalmente gratis y no tiene compras dentro de la app, pero solo funciona en Safari, en instagram.com y youtube.com. En minulo, ocultar los Reels, los Shorts y las publicaciones sugeridas es gratis; Pro añade el Modo sueño, el Modo estricto y un límite diario. SocialLite también se descarga gratis y tiene compras dentro de la app.
+Nope es totalmente gratis y no tiene compras dentro de la app, pero solo funciona en Safari, en instagram.com y youtube.com. En minulo puedes ocultar gratis los Reels, los Shorts y las publicaciones sugeridas; Pro añade el Modo sueño, el Modo estricto y un límite diario. SocialLite también se descarga gratis y tiene compras dentro de la app.
 
 ### ¿Cuánto cuesta SocialLite?
 
-SocialLite se descarga gratis. En la App Store de EE. UU. (consultado el 26-10-2026), Pro cuesta entre 6,99 $ y 17,99 $ al mes o entre 19,99 $ y 47,90 $ al año, según la oferta que aparezca, y el plan familiar cuesta 12,99 $ al mes. Como referencia, minulo Pro cuesta 9,99 $ al mes o 39,99 $ al año en EE. UU., y ocultar los Reels, los Shorts y las publicaciones sugeridas en minulo es gratis.
+SocialLite se descarga gratis. En la App Store de EE. UU. (consultado el 26-10-2026), Pro cuesta entre 6,99 $ y 17,99 $ al mes o entre 19,99 $ y 47,90 $ al año, según la oferta que aparezca, y el plan familiar cuesta 12,99 $ al mes. Como referencia, minulo Pro cuesta 9,99 $ al mes o 39,99 $ al año en EE. UU., y en minulo puedes ocultar gratis los Reels, los Shorts y las publicaciones sugeridas.
 
 ### ¿SocialLite es buena? ¿Qué opiniones tiene?
 

@@ -6,7 +6,7 @@ Nope, ScrollGuard, #blockit와 유튜브 전용 쇼츠 차단 확장 프로그�
 
 ### 아이폰에서 릴스와 쇼츠를 숨기는 Safari 확장 프로그램은 뭐가 있어요?
 
-minulo는 Safari가 아니라 자기 앱 안에서 릴스와 쇼츠를 숨기는 무료 아이폰 앱이에요. Safari 확장 프로그램 중에서는 2026-10-26 App Store 페이지 기준으로 Nope가 instagram.com과 youtube.com용 무료, ScrollGuard가 Pro 결제가 있고 iOS 18 이상, #blockit이 7일 무료 체험 뒤 구독으로 6개 사이트를 지원해요.
+minulo는 Safari가 아니라 자기 앱 안에서 릴스와 쇼츠를 숨기는 앱이에요. Safari 확장 프로그램 중에서는 2026-10-26 App Store 페이지 기준으로 Nope가 instagram.com과 youtube.com용 무료, ScrollGuard가 Pro 결제가 있고 iOS 18 이상, #blockit이 7일 무료 체험 뒤 구독으로 6개 사이트를 지원해요.
 
 ### 인스타 릴스를 숨기는 무료 Safari 확장 프로그램이 있어요?
 

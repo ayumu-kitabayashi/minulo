@@ -22,7 +22,7 @@ Sozinho, não. Quando você chega ao limite, o TikTok avisa e você pode fechar 
 
 ### Como parar de rolar o TikTok e manter as mensagens?
 
-Limitar o app do TikTok com o Tempo de Uso do iPhone bloqueia as suas mensagens também. Em vez disso, abra o TikTok num app que esconda o Para você e mantenha as mensagens, como o minulo. Esconder é grátis, e o minulo também pode bloquear o app oficial do TikTok de graça por até 2 horas a cada bloqueio, e aí tocar no ícone te leva para o minulo.
+Limitar o app do TikTok com o Tempo de Uso do iPhone bloqueia as suas mensagens também. Em vez disso, abra o TikTok num app que esconda o Para você e mantenha as mensagens, como o minulo. Você pode esconder o Para você de graça, e o minulo também pode bloquear o app oficial do TikTok de graça por até 2 horas a cada bloqueio, e aí tocar no ícone te leva para o minulo.
 
 ---
 

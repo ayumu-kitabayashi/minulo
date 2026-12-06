@@ -1,6 +1,6 @@
 # Alternativa ao Freedom para iPhone que oculta os Reels e mantém as suas DMs (2026)
 
-O Freedom bloqueia apps e sites inteiros durante uma sessão. O minulo oculta os Reels e os Shorts para as DMs do Instagram continuarem funcionando, e ocultar é grátis.
+O Freedom bloqueia apps e sites inteiros durante uma sessão. Com o minulo, você pode ocultar os Reels e os Shorts de graça, e as DMs do Instagram continuam funcionando.
 
 ## Respostas curtas
 

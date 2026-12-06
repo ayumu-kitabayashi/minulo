@@ -18,7 +18,7 @@ Non. Dans minulo, les messages, la recherche, vos publications et celles des com
 
 ### C'est gratuit ?
 
-Masquer Reels, Shorts, « Pour toi » de TikTok et les publications suggérées est gratuit dans minulo. Pro est facultatif.
+Dans minulo, vous pouvez masquer gratuitement les Reels, les Shorts, « Pour toi » de TikTok et les publications suggérées. Pro est facultatif.
 
 ---
 

@@ -1,12 +1,12 @@
 # Existe Unhook para iPhone? Como ocultar as recomendações, os Shorts e os comentários do YouTube (2026)
 
-O Unhook é uma extensão de navegador para Chrome, Firefox e Edge, e a página dele não menciona Safari nem iPhone. O minulo oculta os Shorts, as recomendações e os comentários do YouTube no iPhone, e ocultar é grátis.
+O Unhook é uma extensão de navegador para Chrome, Firefox e Edge, e a página dele não menciona Safari nem iPhone. Com o minulo, você pode ocultar de graça os Shorts, as recomendações e os comentários do YouTube no iPhone.
 
 ## Respostas curtas
 
 ### Existe app do Unhook para iPhone?
 
-O site da extensão Unhook a oferece para Chrome, Firefox e Edge, e a página dela na Chrome Web Store não menciona Safari nem iPhone. Existe na App Store um app chamado "Unhook:", da Be Timeful Inc, mas não conseguimos confirmar que ele é do mesmo desenvolvedor. O minulo oculta os Shorts, as recomendações do início e os comentários do YouTube no iPhone, e ocultar é grátis.
+O site da extensão Unhook a oferece para Chrome, Firefox e Edge, e a página dela na Chrome Web Store não menciona Safari nem iPhone. Existe na App Store um app chamado "Unhook:", da Be Timeful Inc, mas não conseguimos confirmar que ele é do mesmo desenvolvedor. Com o minulo, você pode ocultar de graça os Shorts, as recomendações do início e os comentários do YouTube no iPhone.
 
 ### O Unhook funciona no Safari do iPhone?
 
@@ -26,7 +26,7 @@ Não. Os Shorts e as recomendações só ficam ocultos quando você abre o YouTu
 
 ### O minulo é grátis?
 
-Ocultar os Shorts, as recomendações do início e os comentários é grátis, sem limite de tempo. O Modo sono, bloqueios de mais de 2 horas, o Modo Rígido e o limite diário fazem parte do minulo Pro.
+Dá para ocultar os Shorts, as recomendações do início e os comentários de graça. O Modo sono, bloqueios de mais de 2 horas, o Modo Rígido e o limite diário fazem parte do minulo Pro.
 
 ---
 

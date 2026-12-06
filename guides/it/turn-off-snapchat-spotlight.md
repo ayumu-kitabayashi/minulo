@@ -22,7 +22,7 @@ No. Snapchat dice che considera il fatto di nascondere, saltare o segnalare un c
 
 ### Come nascondo Spotlight su Snapchat tenendo le chat?
 
-Tempo di utilizzo dell'iPhone limita l'intera app di Snapchat, chat comprese, quindi qui non aiuta. Usa un'app che apre Snapchat con Spotlight nascosto. In minulo nascondere Spotlight e Scopri è gratis, e la chat si apre direttamente dalla Home.
+Tempo di utilizzo dell'iPhone limita l'intera app di Snapchat, chat comprese, quindi qui non aiuta. Usa un'app che apre Snapchat con Spotlight nascosto. In minulo puoi nascondere Spotlight e Scopri gratis, e la chat si apre direttamente dalla Home.
 
 ---
 

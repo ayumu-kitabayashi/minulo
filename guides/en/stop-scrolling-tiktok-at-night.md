@@ -22,7 +22,7 @@ Yes, with minulo Pro: Sleep mode turns the block on by itself at your bedtime ev
 
 ### Is there a free way to stop TikTok at night?
 
-Yes. Downtime with Block at Downtime, Sleep Focus and TikTok's Sleep hours are free. In minulo, hiding For You is free, and locking the official app is free for up to 2 hours per block.
+Yes. Downtime with Block at Downtime, Sleep Focus and TikTok's Sleep hours are free. In minulo, you can hide For You for free and lock the official app for up to 2 hours per block at no cost.
 
 ---
 

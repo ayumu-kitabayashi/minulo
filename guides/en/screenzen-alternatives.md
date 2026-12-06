@@ -6,7 +6,7 @@ ScreenZen alternatives: ScreenZen, one sec and Opal delay or block whole apps. m
 
 ### What is a good ScreenZen alternative if I only want to stop Reels and Shorts?
 
-Use an app that hides those parts instead of slowing down the whole app. minulo, SocialLite and UNDOOMED show social networks in their own view with Reels and Shorts hidden, and ScrollGuard does the same in Safari. In minulo, hiding is free on 10 networks, and it can lock the official Instagram and TikTok apps so you land in minulo instead.
+Use an app that hides those parts instead of slowing down the whole app. minulo, SocialLite and UNDOOMED show social networks in their own view with Reels and Shorts hidden, and ScrollGuard does the same in Safari. In minulo, you can hide Reels and Shorts for free on 10 networks, and it can lock the official Instagram and TikTok apps so you land in minulo instead.
 
 ### Does ScreenZen block Instagram Reels?
 

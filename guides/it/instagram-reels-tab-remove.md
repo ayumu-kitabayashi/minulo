@@ -6,7 +6,7 @@ Instagram non ha un'impostazione che tolga la scheda Reels dalla barra in basso.
 
 ### Si può togliere la scheda Reels da Instagram?
 
-Non nell'app di Instagram. Instagram non ha annunciato un'impostazione che tolga o nasconda la scheda Reels, e a ottobre 2026 non ne abbiamo trovate. Per usare Instagram senza, aprilo in un'app che nasconde la scheda, come minulo, dove nascondere è gratis e i DM continuano a funzionare.
+Non nell'app di Instagram. Instagram non ha annunciato un'impostazione che tolga o nasconda la scheda Reels, e a ottobre 2026 non ne abbiamo trovate. Per usare Instagram senza, aprilo in un'app che nasconde la scheda, come minulo, dove puoi nascondere la scheda Reels gratis e i DM continuano a funzionare.
 
 ### Posso spostare la scheda Reels o cambiare l'ordine delle schede su Instagram?
 
@@ -22,7 +22,7 @@ No. Tempo di utilizzo limita app intere o categorie di app, non le schede dentro
 
 ### Come si usa Instagram senza la scheda Reels?
 
-Apri Instagram in minulo su iPhone. Nascondi la scheda Reels e Nascondi Esplora tolgono quelle schede, e Tutte le schede tranne i DM lascia solo DM e notifiche. Nascondere è gratis. L'app ufficiale di Instagram non cambia.
+Apri Instagram in minulo su iPhone. Nascondi la scheda Reels e Nascondi Esplora tolgono quelle schede, e Tutte le schede tranne i DM lascia solo DM e notifiche. Puoi nascondere queste schede gratis. L'app ufficiale di Instagram non cambia.
 
 ---
 

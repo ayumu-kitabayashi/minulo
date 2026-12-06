@@ -10,7 +10,7 @@ Opal si scarica gratis, ma la maggior parte delle funzioni richiede un abbonamen
 
 ### Quali sono le alternative gratuite a Opal?
 
-Tempo di utilizzo è già incluso nell'iPhone ed è gratis, ma limita app intere. Gli unici acquisti in-app di ScreenZen sono mance facoltative, quindi le sue funzioni si usano gratis. one sec è gratis per un'app; one sec pro costa 6,99 $ al mese o 19,99 $ all'anno negli Stati Uniti. In minulo nascondere Reels, Shorts e post suggeriti è gratis su tutti e 10 i servizi; a pagamento ci sono solo la Modalità sonno, la Modalità rigida, il Limite giornaliero e i blocchi più lunghi di 2 ore.
+Tempo di utilizzo è già incluso nell'iPhone ed è gratis, ma limita app intere. Gli unici acquisti in-app di ScreenZen sono mance facoltative, quindi le sue funzioni si usano gratis. one sec è gratis per un'app; one sec pro costa 6,99 $ al mese o 19,99 $ all'anno negli Stati Uniti. In minulo puoi nascondere Reels, Shorts e post suggeriti gratis su tutti e 10 i servizi; a pagamento ci sono solo la Modalità sonno, la Modalità rigida, il Limite giornaliero e i blocchi più lunghi di 2 ore.
 
 ### Opal, one sec o ScreenZen: quale scegliere?
 
@@ -18,7 +18,7 @@ Dipende da cosa vuoi che succeda quando stai per aprire l'app. Opal e Brick la b
 
 ### Qual è una buona alternativa a Opal se mi servono ancora i DM di Instagram?
 
-Le app che nascondono solo Reels e Shorts lasciano funzionare i DM. minulo mostra Instagram e altri 9 servizi con Reels, Shorts e post suggeriti nascosti, e può bloccare l'app ufficiale di Instagram così apri minulo al suo posto. Nascondere è gratis.
+Le app che nascondono solo Reels e Shorts lasciano funzionare i DM. minulo mostra Instagram e altri 9 servizi con Reels, Shorts e post suggeriti nascosti, e può bloccare l'app ufficiale di Instagram così apri minulo al suo posto. Puoi nascondere Reels, Shorts e post suggeriti gratis.
 
 ### Opal blocca i DM di Instagram?
 

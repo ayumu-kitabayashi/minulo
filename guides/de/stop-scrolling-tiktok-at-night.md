@@ -22,7 +22,7 @@ Ja, mit minulo Pro: Der Schlafmodus schaltet die Sperre jede Nacht zu deiner Sch
 
 ### Gibt es einen kostenlosen Weg, TikTok nachts zu stoppen?
 
-Ja. Die Auszeit mit „Zur Auszeit blockieren“, der Fokus „Schlafen“ und die Schlafenszeit von TikTok sind kostenlos. In minulo ist das Ausblenden von „Für dich“ kostenlos, und das Sperren der offiziellen App ist kostenlos für bis zu 2 Stunden pro Sperre.
+Ja. Die Auszeit mit „Zur Auszeit blockieren“, der Fokus „Schlafen“ und die Schlafenszeit von TikTok sind kostenlos. In minulo kannst du „Für dich“ kostenlos ausblenden und die offizielle App kostenlos für bis zu 2 Stunden pro Sperre sperren.
 
 ---
 

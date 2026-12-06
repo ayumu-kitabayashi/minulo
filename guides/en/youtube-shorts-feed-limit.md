@@ -10,7 +10,7 @@ In the YouTube app, tap the You tab, then Settings, then Time management, then S
 
 ### If I set the Shorts limit to 0, do all Shorts disappear?
 
-No. YouTube's help only names the "Shorts feed" as what the limit covers, and when you reach it you get a reminder with "an option to dismiss or ignore your set limit." News reports from April 2026 say that at 0, Shorts still show in the Subscriptions feed, can turn up in search, and a single Short opened from a link still plays. Engadget quotes the app's own message: "Scrolling is paused but you may still see individual Shorts." minulo opens YouTube inside minulo, and its settings Hide the Shorts shelf, Hide the Shorts tab and Send Shorts links to the normal player remove the Shorts shelf and the Shorts tab themselves. Hiding Shorts is free.
+No. YouTube's help only names the "Shorts feed" as what the limit covers, and when you reach it you get a reminder with "an option to dismiss or ignore your set limit." News reports from April 2026 say that at 0, Shorts still show in the Subscriptions feed, can turn up in search, and a single Short opened from a link still plays. Engadget quotes the app's own message: "Scrolling is paused but you may still see individual Shorts." minulo opens YouTube inside minulo, and its settings Hide the Shorts shelf, Hide the Shorts tab and Send Shorts links to the normal player remove the Shorts shelf and the Shorts tab themselves. You can hide Shorts for free.
 
 ### Can you set the YouTube Shorts limit to 0?
 

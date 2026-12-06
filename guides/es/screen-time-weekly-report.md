@@ -18,7 +18,7 @@ El Manual de uso del iPhone no da un día. Dice que el informe aparece como noti
 
 ### ¿Puede Tiempo de uso mostrar cuánto tiempo pasé en Reels o Shorts?
 
-No. El informe muestra el tiempo por app y sitio web, así que los Reels, los mensajes y las publicaciones cuentan todos como tiempo de Instagram. Para usar Instagram sin Reels, ábrelo en una app que los oculte, como minulo, donde ocultar es gratis.
+No. El informe muestra el tiempo por app y sitio web, así que los Reels, los mensajes y las publicaciones cuentan todos como tiempo de Instagram. Para usar Instagram sin Reels, ábrelo en una app que los oculte, como minulo, donde puedes ocultarlos gratis.
 
 ### ¿El informe semanal incluye mi iPad y mi Mac?
 

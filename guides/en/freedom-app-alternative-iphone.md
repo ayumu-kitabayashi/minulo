@@ -1,6 +1,6 @@
 # Freedom app alternative for iPhone that hides Reels but keeps your DMs (2026)
 
-Freedom blocks whole apps and websites during a session. minulo hides Reels and Shorts so Instagram DMs still work, and hiding is free.
+Freedom blocks whole apps and websites during a session. minulo hides Reels and Shorts for free, and Instagram DMs still work.
 
 ## Short answers
 

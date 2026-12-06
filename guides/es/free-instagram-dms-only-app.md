@@ -10,7 +10,7 @@ Sí, el ajuste Todas las pestañas menos los mensajes de minulo es gratis. Ocult
 
 ### ¿Por qué otras apps cobran por el modo solo DMs?
 
-En la mayoría de las apps de este tipo, ocultar los Reels es gratis y las vistas más estrictas son de pago. UNDOOMED (según su web) y Stillfeed ponen la vista solo de mensajes en Pro, Reelmute en Premium, y Konvo necesita una suscripción incluso para usar los DMs.
+En la mayoría de las apps de este tipo puedes ocultar los Reels gratis, y las vistas más estrictas son de pago. UNDOOMED (según su web) y Stillfeed ponen la vista solo de mensajes en Pro, Reelmute en Premium, y Konvo necesita una suscripción incluso para usar los DMs.
 
 ### ¿Los chats de grupo siguen funcionando?
 

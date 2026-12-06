@@ -6,7 +6,7 @@ Snapchat n’a pas de mode Chat et Stories seulement. Regardez les Stories de vo
 
 ### Peut-on utiliser Snapchat seulement pour le Chat et les Stories de ses amis ?
 
-Pas avec un réglage Snapchat. Vous pouvez regarder les Stories de vos amis depuis les cercles de l’écran du Chat, et ainsi ouvrir rarement les Stories ou Spotlight. Pour masquer Spotlight et Découvrir, ouvrez Snapchat dans minulo, où c’est gratuit.
+Pas avec un réglage Snapchat. Vous pouvez regarder les Stories de vos amis depuis les cercles de l’écran du Chat, et ainsi ouvrir rarement les Stories ou Spotlight. Vous pouvez masquer gratuitement Spotlight et Découvrir en ouvrant Snapchat dans minulo.
 
 ### Peut-on désactiver Découvrir sur Snapchat ?
 

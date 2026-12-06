@@ -22,7 +22,7 @@ A Apple diz que esse ajuste permite que apps como a App Store reproduzam prévia
 
 ### Desativar a reprodução automática tira os Reels?
 
-Não. Os ajustes de reprodução automática só mudam quando os vídeos começam. Os Reels continuam nos dois apps. Para ocultar a aba Reels e os Reels do feed, abra o Instagram no minulo, onde ocultar é grátis e as mensagens continuam funcionando.
+Não. Os ajustes de reprodução automática só mudam quando os vídeos começam. Os Reels continuam nos dois apps. Para ocultar a aba Reels e os Reels do feed, abra o Instagram no minulo, onde você pode ocultá-los de graça e as mensagens continuam funcionando.
 
 ---
 

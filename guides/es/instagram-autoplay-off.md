@@ -22,7 +22,7 @@ Apple dice que el ajuste permite que apps como App Store reproduzcan previsualiz
 
 ### ¿Desactivar la reproducción automática quita los Reels?
 
-No. Los ajustes de reproducción automática solo cambian cuándo empiezan los videos. Los Reels siguen en las dos apps. Para ocultar la pestaña Reels y los Reels del feed, abre Instagram en minulo, donde ocultarlos es gratis y los mensajes siguen funcionando.
+No. Los ajustes de reproducción automática solo cambian cuándo empiezan los videos. Los Reels siguen en las dos apps. Para ocultar la pestaña Reels y los Reels del feed, abre Instagram en minulo, donde puedes ocultarlos gratis y los mensajes siguen funcionando.
 
 ---
 

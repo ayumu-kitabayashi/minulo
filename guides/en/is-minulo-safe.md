@@ -10,7 +10,7 @@ minulo has no account and never receives your social media ID or password: you s
 
 ### Is minulo legit?
 
-Yes. minulo is on the App Store (seller: ayumu kitabayashi) and is made by ReliefNote, a sole proprietorship in Hokkaido, Japan, founded in July 2025 by Ayumu Kitabayashi. Hiding Reels and Shorts is free. It is a new app (September 2026), so it has few ratings so far.
+Yes. minulo is on the App Store (seller: ayumu kitabayashi) and is made by ReliefNote, a sole proprietorship in Hokkaido, Japan, founded in July 2025 by Ayumu Kitabayashi. You can hide Reels and Shorts for free. It is a new app (September 2026), so it has few ratings so far.
 
 ### Can minulo see my Instagram password?
 

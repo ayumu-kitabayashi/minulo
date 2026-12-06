@@ -10,7 +10,7 @@ minulo hat kein Konto und bekommt deine Kennung und dein Passwort für soziale N
 
 ### Ist minulo seriös?
 
-Ja. minulo steht im App Store (Anbieter: ayumu kitabayashi) und kommt von ReliefNote, einem Einzelunternehmen in Hokkaido, Japan, das Ayumu Kitabayashi im Juli 2025 gegründet hat. Das Ausblenden von Reels und Shorts ist kostenlos. Die App ist neu (September 2026) und hat deshalb erst wenige Bewertungen.
+Ja. minulo steht im App Store (Anbieter: ayumu kitabayashi) und kommt von ReliefNote, einem Einzelunternehmen in Hokkaido, Japan, das Ayumu Kitabayashi im Juli 2025 gegründet hat. Reels und Shorts kannst du kostenlos ausblenden. Die App ist neu (September 2026) und hat deshalb erst wenige Bewertungen.
 
 ### Kann minulo mein Instagram-Passwort sehen?
 

@@ -22,7 +22,7 @@ No. Reimposta contenuti suggeriti cancella ciò che Instagram ha imparato su di 
 
 ### Come nascondo i post suggeriti tenendo i DM?
 
-Tempo di utilizzo dell'iPhone blocca l'intera app, DM compresi, quindi qui non aiuta. Usa un'app che apre Instagram con i post suggeriti nascosti. In minulo nascondere post suggeriti, Reels ed Esplora è gratis, e i DM continuano a funzionare.
+Tempo di utilizzo dell'iPhone blocca l'intera app, DM compresi, quindi qui non aiuta. Usa un'app che apre Instagram con i post suggeriti nascosti. In minulo puoi nascondere post suggeriti, Reels ed Esplora gratis, e i DM continuano a funzionare.
 
 ---
 

@@ -14,7 +14,7 @@ SocialLite fa per te se non vuoi perdere le notifiche di Instagram o dai peso a 
 
 ### minulo è gratis?
 
-Nascondere Reels, Shorts e post consigliati è gratis, e lo è anche bloccare le app ufficiali. La Modalità sonno, la Modalità rigida e il Limite giornaliero fanno parte di Pro. Anche SocialLite si scarica gratis e ha acquisti in-app; la sua descrizione sull’App Store non dice quali funzioni sono gratuite.
+Puoi nascondere gratis Reels, Shorts e post consigliati, e anche bloccare le app ufficiali. La Modalità sonno, la Modalità rigida e il Limite giornaliero fanno parte di Pro. Anche SocialLite si scarica gratis e ha acquisti in-app; la sua descrizione sull’App Store non dice quali funzioni sono gratuite.
 
 ### Accedere è sicuro?
 
@@ -22,7 +22,7 @@ Con minulo accedi dalla pagina ufficiale di ogni servizio, quindi minulo non ved
 
 ### Quanto costa SocialLite?
 
-SocialLite si scarica gratis. Sull’App Store statunitense (verificato il 26/10/2026) Pro costa da 6,99 $ a 17,99 $ al mese o da 19,99 $ a 47,90 $ all’anno, a seconda dell’offerta mostrata, e il piano Famiglia 12,99 $ al mese. Per confronto, minulo Pro negli Stati Uniti costa 9,99 $ al mese o 39,99 $ all’anno, e su minulo nascondere Reels, Shorts e post consigliati è gratis.
+SocialLite si scarica gratis. Sull’App Store statunitense (verificato il 26/10/2026) Pro costa da 6,99 $ a 17,99 $ al mese o da 19,99 $ a 47,90 $ all’anno, a seconda dell’offerta mostrata, e il piano Famiglia 12,99 $ al mese. Per confronto, minulo Pro negli Stati Uniti costa 9,99 $ al mese o 39,99 $ all’anno, e su minulo puoi nascondere Reels, Shorts e post consigliati gratis.
 
 ### SocialLite è valida? Cosa dicono le recensioni?
 

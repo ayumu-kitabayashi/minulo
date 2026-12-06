@@ -22,7 +22,7 @@ Las palabras silenciadas se aplican a la cronología de inicio y a las notificac
 
 ### ¿Puedo usar X solo para los mensajes?
 
-X no tiene un ajuste para eso, y Tiempo de uso bloquea toda la app, mensajes incluidos. En minulo, X se abre en Mensajes con la pestaña Para ti oculta, y también puedes ocultar Buscar, Video y Grok. Ocultar es gratis.
+X no tiene un ajuste para eso, y Tiempo de uso bloquea toda la app, mensajes incluidos. En minulo, X se abre en Mensajes con la pestaña Para ti oculta, y también puedes ocultar Buscar, Video y Grok. Puedes ocultar estas pestañas gratis.
 
 ---
 

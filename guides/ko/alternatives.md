@@ -6,7 +6,7 @@
 
 ### 어떤 앱이 가장 좋나요?
 
-무엇이 필요한지에 따라 달라요. SocialLite는 한국 평가 수가 266개로 가장 많고 푸시 알림도 보내요. 인스타그램만 쓴다면 Awhile이 간단하고, Nope은 Safari에서 완전 무료예요. 여러 SNS를 쓴다면 가장 많이 지원하는 건 minulo예요(틱톡과 스냅챗을 포함해 10개). UNDOOMED와 Stillfeed는 7개예요. minulo는 숨기기가 무료예요.
+무엇이 필요한지에 따라 달라요. SocialLite는 한국 평가 수가 266개로 가장 많고 푸시 알림도 보내요. 인스타그램만 쓴다면 Awhile이 간단하고, Nope은 Safari에서 완전 무료예요. 여러 SNS를 쓴다면 가장 많이 지원하는 건 minulo예요(틱톡과 스냅챗을 포함해 10개). UNDOOMED와 Stillfeed는 7개예요. minulo에서는 릴스와 쇼츠를 무료로 숨길 수 있어요.
 
 ### 후기나 평가는 어떤가요?
 
@@ -22,7 +22,7 @@ minulo, SocialLite, UNDOOMED, Stillfeed, Awhile, LoomWeb, Nope 모두 릴스를 
 
 ### 완전히 무료인 앱은?
 
-Nope은 구독이나 인앱 결제가 없다고 설명하고, Safari에서 인스타그램과 유튜브에 쓸 수 있어요. Stillfeed는 숨기기가 무료지만 유료 Pro도 있어요. minulo는 릴스·쇼츠·추천 게시물 숨기기가 10개 SNS 모두 무료이고, 하드 모드 같은 일부 기능만 유료(Pro)예요.
+Nope은 구독이나 인앱 결제가 없다고 설명하고, Safari에서 인스타그램과 유튜브에 쓸 수 있어요. Stillfeed에서도 릴스는 무료로 숨길 수 있지만 유료 Pro도 있어요. minulo로는 10개 SNS 모두에서 릴스·쇼츠·추천 게시물을 무료로 숨길 수 있고, 하드 모드 같은 일부 기능만 유료(Pro)예요.
 
 ### SocialLite 대신 쓸 만한 앱은?
 

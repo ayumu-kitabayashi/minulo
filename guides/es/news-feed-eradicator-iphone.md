@@ -26,7 +26,7 @@ No. Lo que ocultas solo se oculta dentro de minulo. Para no abrir las apps ofici
 
 ### ¿minulo es gratis?
 
-Ocultar es gratis en las 10 redes y sin límite de tiempo. El Modo sueño, los bloqueos más largos, el Modo estricto y el límite diario son parte de minulo Pro.
+En las 10 redes puedes ocultar gratis lo que elijas. El Modo sueño, los bloqueos más largos, el Modo estricto y el límite diario son parte de minulo Pro.
 
 ---
 

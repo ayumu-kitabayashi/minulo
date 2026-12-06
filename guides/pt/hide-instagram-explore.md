@@ -6,7 +6,7 @@ O Instagram não tem uma configuração que tire a aba Explorar. Como mudar o qu
 
 ### Dá para remover o Explorar do Instagram?
 
-Não com uma configuração. Em outubro de 2026 não encontramos nenhuma na ajuda do Instagram. Dá para mudar o que o Explorar mostra, mas a aba continua. Para ocultar, abra o Instagram num app que oculte o Explorar, como o minulo, onde isso é grátis e as DMs continuam funcionando.
+Não com uma configuração. Em outubro de 2026 não encontramos nenhuma na ajuda do Instagram. Dá para mudar o que o Explorar mostra, mas a aba continua. Para ocultar, abra o Instagram num app que oculte o Explorar, como o minulo, onde você pode ocultar o Explorar de graça e as DMs continuam funcionando.
 
 ### Como limpar o meu Explorar do Instagram?
 

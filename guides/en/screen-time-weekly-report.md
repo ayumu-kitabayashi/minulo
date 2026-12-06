@@ -18,7 +18,7 @@ Apple's iPhone User Guide doesn't give a day. It says the report appears as a no
 
 ### Can Screen Time show how long I spent on Reels or Shorts?
 
-No. The report shows time per app and website, so Reels, DMs and posting all count as Instagram time. To use Instagram without Reels, open it in an app that hides them, such as minulo, where hiding is free.
+No. The report shows time per app and website, so Reels, DMs and posting all count as Instagram time. To use Instagram without Reels, open it in an app that hides them for free, such as minulo.
 
 ### Does the weekly report include my iPad and Mac?
 

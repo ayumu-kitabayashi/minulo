@@ -22,7 +22,7 @@ Opal says its Deep Focus mode can't be bypassed or cancelled once it starts. Scr
 
 ### What if I only want to stop Reels and Shorts, not block Instagram?
 
-Brick, Opal and Screen Time block the whole app, so DMs are blocked too. minulo opens Instagram, YouTube, TikTok and 7 other networks with Reels, Shorts and suggested posts hidden, and DMs keep working. Hiding is free.
+Brick, Opal and Screen Time block the whole app, so DMs are blocked too. minulo opens Instagram, YouTube, TikTok and 7 other networks with Reels, Shorts and suggested posts hidden, and DMs keep working. You can hide all three for free.
 
 ---
 

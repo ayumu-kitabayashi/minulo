@@ -18,7 +18,7 @@ Il Manuale utente di iPhone non indica un giorno. Dice che il resoconto compare 
 
 ### Tempo di utilizzo può mostrare quanto tempo ho passato sui Reels o sugli Shorts?
 
-No. Il resoconto mostra il tempo per app e sito web, quindi Reels, DM e pubblicazioni contano tutti come tempo su Instagram. Per usare Instagram senza Reels, aprilo in un'app che li nasconde, come minulo, dove nascondere è gratis.
+No. Il resoconto mostra il tempo per app e sito web, quindi Reels, DM e pubblicazioni contano tutti come tempo su Instagram. Per usare Instagram senza Reels, aprilo in un'app che li nasconde, come minulo, dove puoi nascondere i Reels gratis.
 
 ### Il resoconto settimanale comprende iPad e Mac?
 

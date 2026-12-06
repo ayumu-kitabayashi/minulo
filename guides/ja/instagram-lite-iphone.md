@@ -6,7 +6,7 @@ Instagram Lite は Google Play の Android アプリで、iPhone の App Store �
 
 ### インスタライトは iPhone で使える？
 
-2026-11-01 に米国・日本・韓国・インドの App Store で検索しましたが、Instagram Lite は見つかりませんでした。Google Play には Android 向けにあります。iPhone では minulo でリールと発見を消したインスタを開けて、DM はそのまま使え、消すのは無料です。
+2026-11-01 に米国・日本・韓国・インドの App Store で検索しましたが、Instagram Lite は見つかりませんでした。Google Play には Android 向けにあります。iPhone では minulo でリールと発見を消したインスタを開けて、DM はそのまま使えます。リールと発見は無料で消せます。
 
 ### iPhone でいちばんシンプルにインスタを使うには？
 

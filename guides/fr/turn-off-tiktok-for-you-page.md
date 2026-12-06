@@ -22,7 +22,7 @@ Pas à elle seule. Quand vous atteignez la limite, TikTok vous prévient et vous
 
 ### Comment arrêter de faire défiler TikTok tout en gardant ses messages ?
 
-Limiter l’app TikTok avec Temps d’écran sur l’iPhone bloque aussi vos messages. Ouvrez plutôt TikTok dans une app qui masque « Pour toi » et garde les messages, comme minulo. Le masquage est gratuit, et minulo peut aussi verrouiller gratuitement l’app TikTok officielle jusqu’à 2 heures par blocage : toucher son icône vous envoie alors vers minulo.
+Limiter l’app TikTok avec Temps d’écran sur l’iPhone bloque aussi vos messages. Ouvrez plutôt TikTok dans une app qui masque « Pour toi » et garde les messages, comme minulo. Vous pouvez masquer gratuitement « Pour toi », et minulo peut aussi verrouiller gratuitement l’app TikTok officielle jusqu’à 2 heures par blocage : toucher son icône vous envoie alors vers minulo.
 
 ---
 

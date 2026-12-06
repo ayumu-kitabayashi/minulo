@@ -22,7 +22,7 @@ Das Zurücksetzen leert, was die App vorschlägt, aber der Feed füllt sich beim
 
 ### Ist minulo kostenlos?
 
-Das Laden von minulo und das Ausblenden von Reels und Shorts sind kostenlos. Das Sperren der offiziellen Apps ist kostenlos für bis zu 2 Stunden pro Sperre. minulo Pro bietet längere Sperren, den Schlafmodus, den Hardmodus und das Tageslimit.
+Du kannst minulo kostenlos laden und Reels und Shorts kostenlos ausblenden. Die offiziellen Apps kannst du kostenlos für bis zu 2 Stunden pro Sperre sperren. minulo Pro bietet längere Sperren, den Schlafmodus, den Hardmodus und das Tageslimit.
 
 ---
 
