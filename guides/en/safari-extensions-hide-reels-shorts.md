@@ -6,7 +6,7 @@ Nope, ScrollGuard, #blockit and YouTube-only Shorts blockers for Safari on iPhon
 
 ### Which Safari extension hides Reels and Shorts on iPhone?
 
-minulo is a free iPhone app that hides Reels and Shorts inside its own app rather than in Safari. Among Safari extensions, per their App Store pages on 2026-10-26, Nope is free for instagram.com and youtube.com, ScrollGuard has Pro purchases and needs iOS 18, and #blockit covers six sites with a subscription after a 7-day free trial.
+minulo is an app for iPhone and Android that hides Reels and Shorts inside its own app rather than in Safari, and you can hide them for free. Among Safari extensions, per their App Store pages on 2026-10-26, Nope is free for instagram.com and youtube.com, ScrollGuard has Pro purchases and needs iOS 18, and #blockit covers six sites with a subscription after a 7-day free trial.
 
 ### Is there a free Safari extension that hides Instagram Reels?
 

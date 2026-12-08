@@ -1,6 +1,6 @@
 # When homework turns into an hour of Reels: minulo for teachers, schools and student support (iPhone)
 
-Phone out for homework, an hour of Reels later. minulo is a free iPhone app that hides only Reels, Shorts and TikTok For You. For teachers and schools.
+Phone out for homework, an hour of Reels later. minulo is an app for iPhone and Android that hides only Reels, Shorts and TikTok For You, and you can hide them for free. For teachers and schools.
 
 ## Short answers
 

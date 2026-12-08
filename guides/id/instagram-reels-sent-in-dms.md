@@ -14,7 +14,7 @@ Aplikasi Instagram tidak mengizinkan akun dewasa menyembunyikan tab Reels, dan R
 
 ### Apakah saya harus berhenti memakai grup chat?
 
-Tidak. DM dan grup chat tetap berfungsi di minulo. Di iPhone, kalau Anda memblokir aplikasi resmi, notifikasinya tidak masuk selama diblokir. Sejak versi 1.0.19, pengguna Pro bisa menyalakan notifikasi DM (beta) agar notifikasi DM Instagram tetap masuk saat Instagram diblokir, kecuali saat Mode tidur, mode Jam kerja, atau setelah batas harian tercapai. Di Android, notifikasi dari aplikasi yang diblokir tetap masuk.
+Tidak. DM dan grup chat tetap berfungsi di minulo. Di iPhone, kalau Anda memblokir aplikasi resmi, notifikasinya tidak masuk selama diblokir. Sejak versi 1.0.19, pengguna Pro bisa menyalakan notifikasi DM (beta) agar notifikasi DM Instagram tetap masuk saat Instagram diblokir, kecuali saat Mode tidur, selama kunci otomatis per hari dan jam, atau setelah batas harian tercapai. Di Android, notifikasi dari aplikasi yang diblokir tetap masuk.
 
 ---
 

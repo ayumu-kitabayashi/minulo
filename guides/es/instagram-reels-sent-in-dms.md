@@ -14,7 +14,7 @@ La app de Instagram no deja a las cuentas de adultos ocultar la pestaña de Reel
 
 ### ¿Tengo que renunciar a los chats de grupo?
 
-No. Los DMs y los chats de grupo siguen funcionando en minulo. En el iPhone, si bloqueas la app oficial, sus notificaciones no llegan mientras está bloqueada. Desde la versión 1.0.19, los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, en Horario de trabajo o tras llegar al Límite diario. En Android, las notificaciones de una app bloqueada siguen llegando.
+No. Los DMs y los chats de grupo siguen funcionando en minulo. En el iPhone, si bloqueas la app oficial, sus notificaciones no llegan mientras está bloqueada. Desde la versión 1.0.19, los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, durante los bloqueos automáticos por día y hora o tras llegar al Límite diario. En Android, las notificaciones de una app bloqueada siguen llegando.
 
 ---
 
