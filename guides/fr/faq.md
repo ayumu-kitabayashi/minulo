@@ -30,7 +30,7 @@ minulo ne reçoit jamais votre identifiant ni votre mot de passe. Vous vous conn
 
 ### Puis-je encore regarder un Reel qu'un ami m'envoie en DM ?
 
-Quand vous ouvrez un Reel ou un Short reçu en DM, minulo vous arrête avant le flux sans fin de vidéos verticales. Si vous voulez vraiment le voir, touchez « Ouvrir 5 min » pour le regarder cinq minutes. Au bout de cinq minutes, le blocage se réactive automatiquement.
+Oui. Sur iPhone, depuis la version 1.0.26, un Reel reçu en DM s’ouvre directement : seul ce Reel est lu, et le fil des Reels reste masqué.
 
 ### Masquer les Reels est-il gratuit ? Qu'apporte Pro ?
 

@@ -26,7 +26,7 @@ minulo tidak pernah menerima ID atau kata sandimu. Kamu masuk langsung di halama
 
 ### Apakah Reels yang dikirim teman lewat DM masih bisa ditonton?
 
-Saat kamu membuka Reel atau Short yang dikirim lewat DM, minulo berhenti dulu sebelum feed video vertikal tanpa ujung dimulai. Kalau memang ingin menontonnya, ketuk "Buka 5 menit" untuk menonton selama lima menit. Setelah lima menit, blokir otomatis aktif lagi.
+Bisa. Di iPhone, Reel yang dikirim lewat DM langsung terbuka di minulo. Hanya Reel itu yang diputar, dan feed Reels tetap tersembunyi.
 
 ### Apakah menyembunyikan Reels gratis? Apa tambahan di Pro?
 

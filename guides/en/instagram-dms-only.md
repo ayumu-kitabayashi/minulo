@@ -26,7 +26,7 @@ No. minulo can lock the official app with Screen Time and open its own DMs-only 
 
 ### What happens when I open a Reel a friend sent in DMs?
 
-Inside minulo, a Reel you open from a DM pauses before the vertical video feed starts. Tap Open for 5 min if you want to watch it; after five minutes, blocking turns back on by itself. In the Instagram app, a Reel opened from a chat plays in the Reels viewer, and one swipe takes you to the next one. So when you open a Reel to reply to a friend, the next one is not already playing. YouTube Shorts sent in a DM pause the same way.
+On iPhone, a Reel someone sends you in an Instagram DM opens right away inside minulo. Only that one Reel plays, and the Reels feed stays hidden. In the Instagram app, a Reel opened from a chat plays in the Reels viewer, and one swipe takes you to the next one.
 
 ### What if one group chat sends too many notifications?
 

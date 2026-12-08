@@ -1,24 +1,16 @@
 # Ein Reel von Freunden ansehen, ohne in den Reels zu versinken (iPhone, 2026)
 
-Ein Reel aus dem Chat führt direkt in den Reels-Feed. So siehst du, was Freunde schicken, ohne weiterzuscrollen: minulo hält an, und du schaust 5 Minuten.
+Ein Reel aus dem Chat führt direkt in den Reels-Feed. So siehst du, was Freunde schicken, ohne weiterzuscrollen: Auf dem iPhone spielt minulo nur dieses eine Reel ab, der Reels-Feed bleibt ausgeblendet.
 
 ## Kurze Antworten
 
 ### Kann ich Reels von Freunden ohne den Reels-Tab ansehen?
 
-Ja, in minulo, kostenlos. Die Reels- und Entdecken-Tabs sind ausgeblendet, und ein Reel aus einer DM stoppt, bevor der Feed beginnt. Tippe auf „Für 5 Min. öffnen“, um es anzusehen.
+Ja, in minulo, kostenlos. Die Reels- und Entdecken-Tabs sind ausgeblendet. Auf dem iPhone öffnet sich ein Reel, das dir jemand per DM geschickt hat, direkt. Nur dieses eine Reel wird abgespielt, der Reels-Feed bleibt ausgeblendet.
 
 ### Wie verhindere ich, dass Instagram das nächste Reel abspielt?
 
-In der Instagram-App können Erwachsenen-Konten den Reels-Tab nicht ausblenden, und ein Reel aus einem Chat geht in den Feed über. Wenn du Instagram in minulo öffnest, kommt vor diesem Feed ein Stopp. SocialLite gibt an, dass du das eine Video ansehen, aber nicht zum nächsten wischen kannst.
-
-### Was passiert nach den 5 Minuten?
-
-Die Sperre schaltet sich automatisch wieder ein, und der Reels-Feed ist wieder außer Reichweite, bis du erneut „Für 5 Min. öffnen“ wählst.
-
-### Funktioniert das auch mit YouTube Shorts aus DMs?
-
-Ja. minulo stoppt Reels und Shorts, die dir per DM geschickt wurden, bevor der Feed mit Hochkant-Videos beginnt.
+In der Instagram-App können Erwachsenen-Konten den Reels-Tab nicht ausblenden, und ein Reel aus einem Chat geht in den Feed über. Öffnest du Instagram in minulo, wird auf dem iPhone nur das Reel abgespielt, das dir geschickt wurde, und der Reels-Feed bleibt ausgeblendet. SocialLite gibt an, dass du das eine Video ansehen, aber nicht zum nächsten wischen kannst.
 
 ### Muss ich auf Gruppenchats verzichten?
 

@@ -26,7 +26,7 @@ minulo không bao giờ nhận ID hay mật khẩu của bạn. Bạn đăng nh�
 
 ### Reels bạn bè gửi qua tin nhắn có còn xem được không?
 
-Khi bạn mở một Reel hay Short được gửi qua tin nhắn, minulo sẽ dừng lại trước khi bảng tin video dọc bất tận bắt đầu. Nếu thật sự muốn xem, hãy nhấn "Mở trong 5 phút" để xem trong năm phút. Hết năm phút, chặn sẽ tự động bật lại.
+Được. Trên iPhone, Reel được gửi qua tin nhắn sẽ mở ngay trong minulo. Chỉ Reel đó được phát, còn bảng tin Reels vẫn bị ẩn.
 
 ### Ẩn Reels có miễn phí không? Pro có thêm gì?
 

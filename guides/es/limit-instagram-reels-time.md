@@ -18,7 +18,7 @@ Toca el logo de Instagram y elige «Following» para ver solo las publicaciones 
 
 ### ¿Puedo seguir viendo los Reels que me mandan mis amigos por mensaje?
 
-En minulo, sí. Un Reel recibido por mensaje se detiene antes del feed infinito, y con «Abrir 5 min» puedes verlo durante cinco minutos.
+En minulo, sí. En el iPhone, un Reel recibido por mensaje se abre al momento: solo se reproduce ese Reel y el feed de Reels sigue oculto.
 
 ---
 

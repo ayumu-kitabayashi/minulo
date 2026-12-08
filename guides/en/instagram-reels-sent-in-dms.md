@@ -1,24 +1,20 @@
 # How to watch a Reel a friend sent without getting pulled into Reels (iPhone, 2026)
 
-A Reel opened from a chat drops you into the Reels feed. How to see what friends send without scrolling on: minulo pauses it and lets you watch 5 minutes.
+A Reel opened from a chat drops you into the Reels feed. How to see what friends send without scrolling on: on iPhone, minulo plays just that one Reel and keeps the Reels feed hidden.
 
 ## Short answers
 
 ### Can I watch Reels friends send me without the Reels tab?
 
-Yes, in minulo. The Reels and Explore tabs are hidden, and a Reel opened from a DM pauses before the feed starts. Tap Open for 5 min to watch it.
+Yes, in minulo. The Reels and Explore tabs are hidden, and on iPhone a Reel someone sends you in an Instagram DM opens right away. Only that one Reel plays, and the Reels feed stays hidden.
 
 ### How do I stop Instagram from playing the next Reel?
 
-The Instagram app doesn't let adult accounts hide the Reels tab, and a Reel opened from a chat continues into the feed. Opening Instagram in minulo puts a stop before that feed. SocialLite says you can watch the one video but can't scroll to the next.
+The Instagram app doesn't let adult accounts hide the Reels tab, and a Reel opened from a chat continues into the feed. In minulo on iPhone, only the Reel that was sent to you plays, and the Reels feed stays hidden. SocialLite says you can watch the one video but can't scroll to the next.
 
-### What happens after the 5 minutes?
+### Can I swipe on to the next Reel?
 
-Blocking turns back on automatically, so the Reels feed is out of reach again until you choose Open for 5 min another time.
-
-### Does this work for YouTube Shorts sent in DMs?
-
-Yes. minulo pauses both Reels and Shorts that were sent to you in a DM before the vertical video feed begins.
+No. Only the Reel that was sent to you plays, and the Reels feed stays hidden.
 
 ### Do I have to give up group chats?
 

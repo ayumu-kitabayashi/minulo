@@ -18,7 +18,7 @@ Chạm vào logo Instagram và chọn Đang theo dõi để chỉ xem bài viế
 
 ### Tôi vẫn xem được Reels bạn bè gửi trong tin nhắn chứ?
 
-Trong minulo thì được. Reels được gửi trong tin nhắn sẽ dừng trước khi vào bảng tin vô tận, và “Mở trong 5 phút” cho bạn xem trong năm phút.
+Trong minulo thì được. Trên iPhone, Reel được gửi qua tin nhắn sẽ mở ngay. Chỉ Reel đó được phát, còn bảng tin Reels vẫn bị ẩn.
 
 ---
 

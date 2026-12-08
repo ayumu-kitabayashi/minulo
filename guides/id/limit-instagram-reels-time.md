@@ -18,7 +18,7 @@ Ketuk logo Instagram dan pilih Mengikuti untuk melihat postingan dari akun yang 
 
 ### Apakah saya masih bisa menonton Reels yang dikirim teman lewat DM?
 
-Di minulo, bisa. Reels yang dikirim lewat DM berhenti sebelum masuk ke feed tanpa akhir, dan “Buka 5 menit” membiarkan Anda menonton selama lima menit.
+Di minulo, bisa. Di iPhone, Reel yang dikirim lewat DM langsung terbuka. Hanya Reel itu yang diputar, dan feed Reels tetap tersembunyi.
 
 ---
 

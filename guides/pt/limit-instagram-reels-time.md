@@ -18,7 +18,7 @@ Toque no logo do Instagram e escolha “Following” para ver só os posts das c
 
 ### Ainda consigo ver os Reels que meus amigos mandam por DM?
 
-No minulo, sim. Um Reel recebido por DM para antes do feed infinito, e com “Abrir por 5 min” você assiste por cinco minutos.
+No minulo, sim. No iPhone, um Reel recebido por DM abre na hora: só esse Reel é reproduzido, e o feed de Reels continua oculto.
 
 ---
 

@@ -18,7 +18,7 @@ Tippe auf das Instagram-Logo und wähle „Following“. Dann siehst du nur Beit
 
 ### Kann ich Reels, die mir Freunde per DM schicken, noch ansehen?
 
-In minulo ja. Ein Reel aus einer DM stoppt vor dem endlosen Feed, und mit „Für 5 Min. öffnen“ kannst du es fünf Minuten lang ansehen.
+In minulo ja. Auf dem iPhone öffnet sich ein Reel aus einer DM direkt. Nur dieses eine Reel wird abgespielt, der Reels-Feed bleibt ausgeblendet.
 
 ---
 

@@ -1,24 +1,16 @@
 # Cara menonton Reel kiriman teman tanpa terseret ke Reels (iPhone, 2026)
 
-Reel yang dibuka dari chat membawa Anda ke feed Reels. Cara melihat kiriman teman tanpa terus scroll: minulo menahannya dan Anda bisa menonton selama 5 menit.
+Reel yang dibuka dari chat membawa Anda ke feed Reels. Cara melihat kiriman teman tanpa terus scroll: di iPhone, minulo hanya memutar Reel itu, dan feed Reels tetap tersembunyi.
 
 ## Jawaban singkat
 
 ### Bisakah saya menonton Reels kiriman teman tanpa tab Reels?
 
-Bisa, di minulo, secara gratis. Tab Reels dan Jelajahi disembunyikan, dan Reel yang dibuka dari DM berhenti sebelum feed dimulai. Ketuk Buka 5 menit untuk menontonnya.
+Bisa, di minulo, secara gratis. Tab Reels dan Jelajahi disembunyikan. Di iPhone, Reel yang dikirim lewat DM langsung terbuka. Hanya Reel itu yang diputar, dan feed Reels tetap tersembunyi.
 
 ### Bagaimana supaya Instagram tidak memutar Reel berikutnya?
 
-Aplikasi Instagram tidak mengizinkan akun dewasa menyembunyikan tab Reels, dan Reel yang dibuka dari chat berlanjut ke feed. Membuka Instagram di minulo memberi jeda sebelum feed itu. SocialLite menyatakan video itu bisa ditonton, tetapi tidak bisa scroll ke video berikutnya.
-
-### Apa yang terjadi setelah 5 menit?
-
-Blokir otomatis aktif lagi, jadi feed Reels tidak bisa dijangkau sampai Anda memilih Buka 5 menit lagi.
-
-### Apakah ini juga berlaku untuk YouTube Shorts yang dikirim lewat DM?
-
-Ya. minulo menahan Reels maupun Shorts yang dikirim kepada Anda lewat DM sebelum feed video vertikal dimulai.
+Aplikasi Instagram tidak mengizinkan akun dewasa menyembunyikan tab Reels, dan Reel yang dibuka dari chat berlanjut ke feed. Jika Anda membuka Instagram di minulo di iPhone, hanya Reel yang dikirim kepada Anda yang diputar, dan feed Reels tetap tersembunyi. SocialLite menyatakan video itu bisa ditonton, tetapi tidak bisa scroll ke video berikutnya.
 
 ### Apakah saya harus berhenti memakai grup chat?
 

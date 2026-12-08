@@ -18,7 +18,7 @@ Touchez le logo Instagram et choisissez « Following » pour ne voir que les pub
 
 ### Puis-je encore voir les Reels que mes amis m'envoient en message ?
 
-Dans minulo, oui. Un Reel reçu en message s'arrête avant le fil sans fin, et « Ouvrir 5 min » vous permet de le regarder cinq minutes.
+Dans minulo, oui. Sur iPhone, un Reel reçu en message s'ouvre directement : seul ce Reel est lu, et le fil des Reels reste masqué.
 
 ---
 

@@ -1,24 +1,16 @@
 # Como ver um Reel que um amigo mandou sem ser puxado para os Reels (iPhone, 2026)
 
-Um Reel aberto pelo chat joga você no feed de Reels. Como ver o que os amigos mandam sem continuar rolando: o minulo pausa e deixa você assistir 5 minutos.
+Um Reel aberto pelo chat joga você no feed de Reels. Como ver o que os amigos mandam sem continuar rolando: no minulo para iPhone, esse Reel abre na hora e o feed de Reels continua oculto.
 
 ## Respostas curtas
 
 ### Dá para ver os Reels que os amigos mandam sem a aba de Reels?
 
-Dá, no minulo, de graça. As abas Reels e Explorar ficam ocultas, e um Reel aberto por DM para antes de o feed começar. Toque em Abrir por 5 min para assistir.
+Dá, no minulo, de graça. As abas Reels e Explorar ficam ocultas. No iPhone, um Reel que alguém manda por DM abre na hora: só esse Reel é reproduzido, e o feed de Reels continua oculto.
 
 ### Como faço o Instagram parar de tocar o próximo Reel?
 
-O app do Instagram não deixa contas de adultos ocultarem a aba de Reels, e um Reel aberto pelo chat segue para o feed. Abrir o Instagram no minulo coloca uma parada antes desse feed. O SocialLite diz que dá para ver o vídeo, mas não passar para o próximo.
-
-### O que acontece depois dos 5 minutos?
-
-O bloqueio volta automaticamente, então o feed de Reels fica fora de alcance de novo até você escolher Abrir por 5 min outra vez.
-
-### Funciona com Shorts do YouTube enviados por DM?
-
-Funciona. O minulo pausa tanto os Reels quanto os Shorts enviados para você por DM antes de o feed de vídeos verticais começar.
+O app do Instagram não deixa contas de adultos ocultarem a aba de Reels, e um Reel aberto pelo chat segue para o feed. Se você abre o Instagram no minulo, no iPhone, só o Reel que mandaram é reproduzido, e o feed de Reels continua oculto. O SocialLite diz que dá para ver o vídeo, mas não passar para o próximo.
 
 ### Preciso abrir mão dos grupos?
 

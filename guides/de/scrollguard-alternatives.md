@@ -18,7 +18,7 @@ Ja. ScrollGuard ist kostenlos zu laden, und laut Website funktioniert das grundl
 
 ### Was macht ScrollGuard besser, und worin unterscheidet sich minulo?
 
-ScrollGuard hat einen Strict Mode, der die Einstellungen mit einem Passwort sperrt, das du jemand anderem geben kannst, und einen Filter für Inhalte für Erwachsene. Im deutschen App Store hat es 24 Bewertungen, minulo noch keine. minulo ist eine eigenständige App statt einer Safari-Erweiterung, nennt Threads, Pinterest und Snapchat, die ScrollGuard fürs iPhone nicht aufführt, und kann die offiziellen Apps sperren. Öffnest du ein Reel, das dir jemand per DM geschickt hat, stoppt minulo, bevor der endlose Video-Feed startet, und bietet an, 5 Minuten lang zu schauen. minulo gibt es auch für Android ([Google Play](https://play.google.com/store/apps/details?id=app.feedminus)).
+ScrollGuard hat einen Strict Mode, der die Einstellungen mit einem Passwort sperrt, das du jemand anderem geben kannst, und einen Filter für Inhalte für Erwachsene. Im deutschen App Store hat es 24 Bewertungen, minulo noch keine. minulo ist eine eigenständige App statt einer Safari-Erweiterung, nennt Threads, Pinterest und Snapchat, die ScrollGuard fürs iPhone nicht aufführt, und kann die offiziellen Apps sperren. Auf dem iPhone öffnet sich in minulo ein Reel, das dir jemand per DM geschickt hat, direkt; nur dieses eine Reel wird abgespielt, der Reels-Feed bleibt ausgeblendet. minulo gibt es auch für Android ([Google Play](https://play.google.com/store/apps/details?id=app.feedminus)).
 
 ---
 

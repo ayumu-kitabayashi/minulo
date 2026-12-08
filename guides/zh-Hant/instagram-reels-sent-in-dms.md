@@ -1,24 +1,20 @@
 # 怎麼看朋友傳來的 Reels，又不被拉進 Reels 動態（iPhone，2026）
 
-從聊天室點開的 Reels 會把你帶進 Reels 動態。不想一直滑下去，又想看朋友傳的影片：minulo 會先停下，讓你看 5 分鐘。
+從聊天室點開的 Reels 會把你帶進 Reels 動態。不想一直滑下去，又想看朋友傳的影片：在 iPhone 上的 minulo，私訊傳來的 Reels 可以直接打開，只會播放那一則，Reels 動態仍然隱藏。
 
 ## 簡短回答
 
 ### 可以不用 Reels 分頁，只看朋友傳來的 Reels 嗎？
 
-可以，用 minulo，而且免費。Reels 與探索分頁會被隱藏，從私訊點開的 Reels 會在動態開始前停下。點「只開 5 分鐘」就能看。
+可以，用 minulo，而且免費。Reels 與探索分頁會被隱藏；在 iPhone 上，別人用私訊傳來的 Reels 可以直接打開，只會播放那一則，Reels 動態仍然隱藏。
 
 ### 怎麼讓 Instagram 不要接著播下一支 Reels？
 
-Instagram App 不讓成人帳號隱藏 Reels 分頁，從聊天室點開的 Reels 會接著進入動態。在 minulo 裡打開 Instagram，就會在那個動態之前先停下。SocialLite 表示可以看那一支影片，但無法滑到下一支。
+Instagram App 不讓成人帳號隱藏 Reels 分頁，從聊天室點開的 Reels 會接著進入動態。在 minulo 裡打開 Instagram，在 iPhone 上只會播放傳來的那一則，Reels 動態仍然隱藏。SocialLite 表示可以看那一支影片，但無法滑到下一支。
 
-### 5 分鐘之後會怎樣？
+### 需要點「只開 5 分鐘」嗎？
 
-封鎖會自動恢復，Reels 動態又會打不開，直到你再次選擇「只開 5 分鐘」。
-
-### 私訊收到的 YouTube Shorts 也適用嗎？
-
-適用。私訊傳來的 Reels 和 Shorts，minulo 都會在直式影片動態開始前先停下。
+從 iPhone 的 1.0.26 版起不需要，私訊傳來的 Reels 可以直接打開。「只開 5 分鐘」是用來打開被封鎖的官方 App 的功能。
 
 ### 要放棄群組聊天嗎？
 

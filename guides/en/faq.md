@@ -34,7 +34,7 @@ minulo never receives your ID or password. You sign in directly on each service'
 
 ### Can I still watch a Reel a friend sends me in DMs?
 
-When you open a Reel or Short sent to you in a DM, minulo pauses before the endless vertical video feed begins. If you really want to watch it, tap "Open for 5 min" to watch for five minutes. After five minutes, blocking turns back on automatically.
+Yes. On iPhone, a Reel someone sends you in an Instagram DM opens right away in minulo. Only that one Reel plays, and the Reels feed stays hidden.
 
 ### Is hiding Reels free? What does Pro add?
 

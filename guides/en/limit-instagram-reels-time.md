@@ -18,7 +18,7 @@ Tap the Instagram logo and choose Following to see only posts from accounts you 
 
 ### Can I still watch Reels my friends send in DMs?
 
-In minulo, yes. A Reel sent in a DM pauses before the endless feed, and Open for 5 min lets you watch for five minutes.
+In minulo, yes. On iPhone, a Reel someone sends you in an Instagram DM opens right away. Only that one Reel plays, and the Reels feed stays hidden.
 
 ---
 
