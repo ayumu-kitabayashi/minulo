@@ -30,7 +30,7 @@ SocialLite es, con diferencia, la que tiene más valoraciones (15.412 en EE. UU.
 
 ### ¿Es seguro iniciar sesión con minulo?
 
-Inicias sesión en la página web oficial de cada red dentro de minulo. minulo no recibe ni guarda tu ID ni tu contraseña, y no tiene cuenta propia. Las estadísticas de uso son anónimas y no están vinculadas a ti.
+Inicias sesión en la página web oficial de cada red dentro de minulo. minulo no recibe ni guarda tu ID ni tu contraseña. Las estadísticas de uso son anónimas y no están vinculadas a ti.
 
 ---
 

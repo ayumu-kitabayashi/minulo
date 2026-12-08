@@ -1,12 +1,12 @@
 # O minulo é seguro? O que ele consegue ver, o que não consegue e os limites dele (2026)
 
-O minulo é seguro? Não tem conta, e a sua senha vai para o Instagram ou o YouTube, nunca para o minulo. O que ele envia, o que o Tempo de Uso deixa ver e os limites.
+O minulo é seguro? A sua senha vai para o Instagram ou o YouTube, nunca para o minulo. O que ele envia, o que o Tempo de Uso deixa ver e os limites.
 
 ## Respostas curtas
 
 ### O minulo é seguro?
 
-O minulo não tem conta e nunca recebe seu usuário nem sua senha das redes sociais: você faz login no site de cada rede dentro do app, e a conexão não passa por nenhum servidor do minulo. Ele envia só dados de uso anônimos e relatórios de erro para o PostHog, ligados a um ID aleatório, e não a você. Seus registros ficam no seu iPhone, e apagar o app apaga esses registros. Só continuam nas Chaves (Keychain) do iPhone o código de indicação do Convidar amigos, com a senha dele, e uma marcação para quem já usava o minulo de graça antes.
+O minulo nunca recebe seu usuário nem sua senha das redes sociais: você faz login no site de cada rede dentro do app, e a conexão não passa por nenhum servidor do minulo. Ele envia só dados de uso anônimos e relatórios de erro para o PostHog, ligados a um ID aleatório, e não a você. Seus registros ficam no seu iPhone, e apagar o app apaga esses registros. Só continuam nas Chaves (Keychain) do iPhone o código de indicação do Convidar amigos, com a senha dele, e uma marcação para quem já usava o minulo de graça antes.
 
 ### O minulo é confiável?
 

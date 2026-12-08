@@ -14,7 +14,7 @@ O minulo funciona no iPhone e no Android ([Google Play](https://play.google.com/
 
 ### Quais dados dos alunos são coletados?
 
-Não há conta, e nomes e endereços de e-mail não são coletados. As páginas vistas e o que é digitado não são enviados. Só são enviados dados de uso anônimos, para melhorar o app.
+Nomes e endereços de e-mail não são coletados. As páginas vistas e o que é digitado não são enviados. Só são enviados dados de uso anônimos, para melhorar o app.
 
 ### Uma turma ou grupo inteiro pode testar junto?
 

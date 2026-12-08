@@ -12,9 +12,9 @@ LoomWeb 還是 minulo？LoomWeb 在 4 個社群隱藏 Reels，有 Android 版，
 
 LoomWeb 可以免費下載，免費版包含第一個 Weave，可用於所有支援的網站。台灣 App Store 上（2026-10-27 確認），Pro 為每月 NT$90、每年 NT$690，或終身 NT$1,490；美國則是 2.99 美元、19.99 美元或 49.99 美元。相比之下，minulo Pro 在美國是每月 9.99 美元或每年 39.99 美元，而且在 minulo 隱藏 Reels、Shorts 和推薦貼文是免費的。
 
-### 需要帳號嗎？
+### 帳號和登入怎麼處理？
 
-LoomWeb 官網寫著「No sign up required」。minulo 同樣沒有帳號、不用註冊；你是在各社群自己的頁面登入，所以 minulo 不會看到你的密碼。
+LoomWeb 官網寫著「No sign up required」。在 minulo 裡，你是在各社群自己的官方登入頁面登入，所以密碼不會經過 minulo 的伺服器。
 
 ### 哪一個支援 TikTok？
 

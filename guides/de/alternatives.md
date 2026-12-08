@@ -30,7 +30,7 @@ SocialLite hat mit Abstand die meisten Bewertungen (15.412 in den USA). Wenn du 
 
 ### Ist das Einloggen über minulo sicher?
 
-Du meldest dich auf der offiziellen Webseite des jeweiligen Netzwerks innerhalb von minulo an. minulo erhält und speichert weder deine ID noch dein Passwort und hat kein eigenes Konto. Die Nutzungsanalysen sind anonym und nicht mit dir verknüpft.
+Du meldest dich auf der offiziellen Webseite des jeweiligen Netzwerks innerhalb von minulo an. minulo erhält und speichert weder deine ID noch dein Passwort. Die Nutzungsanalysen sind anonym und nicht mit dir verknüpft.
 
 ---
 

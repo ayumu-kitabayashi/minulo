@@ -14,7 +14,7 @@ minulo bisa dipakai di iPhone dan Android ([Google Play](https://play.google.com
 
 ### Data siswa apa yang dikumpulkan?
 
-Tidak ada akun, dan nama maupun alamat email tidak dikumpulkan. Halaman yang dilihat dan teks yang diketik tidak dikirim. Yang dikirim hanya data penggunaan anonim untuk memperbaiki aplikasi.
+Nama maupun alamat email tidak dikumpulkan. Halaman yang dilihat dan teks yang diketik tidak dikirim. Yang dikirim hanya data penggunaan anonim untuk memperbaiki aplikasi.
 
 ### Bisakah satu kelas atau organisasi mencobanya bersama?
 

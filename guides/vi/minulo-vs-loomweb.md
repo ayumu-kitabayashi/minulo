@@ -1,6 +1,6 @@
 # minulo và LoomWeb: hai ứng dụng ẩn Reels và Shorts (2026)
 
-LoomWeb hay minulo? LoomWeb ẩn Reels trên 4 mạng, có bản Android và gói Pro rẻ hơn. minulo hỗ trợ 10 mạng, ẩn miễn phí và không cần tài khoản.
+LoomWeb hay minulo? LoomWeb ẩn Reels trên 4 mạng, có bản Android và gói Pro rẻ hơn. minulo hỗ trợ 10 mạng và cho bạn ẩn Reels miễn phí.
 
 ## Trả lời ngắn
 
@@ -12,9 +12,9 @@ Cả hai đều mở mạng xã hội ngay trong ứng dụng, ẩn Reels, Short
 
 Tải về miễn phí, và gói miễn phí gồm Weave đầu tiên trên mọi trang được hỗ trợ. Trên App Store Việt Nam (kiểm tra ngày 27/10/2026), Pro có giá 99.000đ/tháng, 599.000đ/năm hoặc 1.499.000đ trọn đời. Ở Mỹ là 2,99 USD, 19,99 USD hoặc 49,99 USD. Để so sánh, minulo Pro ở Mỹ có giá 9,99 USD/tháng hoặc 39,99 USD/năm, còn ẩn Reels, Shorts và bài viết đề xuất trong minulo là miễn phí.
 
-### Có cần tài khoản không?
+### Tài khoản và đăng nhập
 
-Trang web của LoomWeb ghi “No sign up required”. minulo cũng không có tài khoản hay đăng ký. Bạn đăng nhập trên trang của chính mạng xã hội đó, nên minulo không bao giờ thấy mật khẩu của bạn.
+Trang web của LoomWeb ghi “No sign up required”. Với minulo, bạn đăng nhập trên trang của chính mạng xã hội đó, nên mật khẩu của bạn không đi qua minulo.
 
 ### Ứng dụng nào dùng được với TikTok?
 

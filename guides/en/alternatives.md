@@ -30,7 +30,7 @@ SocialLite has by far the most ratings (15,412 in the US). If you want another a
 
 ### Is minulo safe to log in with?
 
-You log in on each network's official web page inside minulo. minulo does not receive or store your ID or password, and it has no account of its own. Usage analytics are anonymous and not linked to you.
+You log in on each network's official web page inside minulo. minulo does not receive or store your ID or password. Usage analytics are anonymous and not linked to you.
 
 ---
 

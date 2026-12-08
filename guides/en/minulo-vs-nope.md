@@ -1,6 +1,6 @@
 # minulo vs Nope: Free Apps That Hide Reels and Shorts (2026)
 
-Nope vs minulo: Nope is fully free and works in Safari for Instagram and YouTube. minulo hides Reels on 10 networks for free, with no account.
+Nope vs minulo: Nope is fully free and works in Safari for Instagram and YouTube. minulo hides Reels on 10 networks for free.
 
 ## Short answers
 
@@ -12,9 +12,9 @@ Both hide Reels and Shorts and are free to use for that. Nope is a Safari extens
 
 Yes. Its App Store description says “No subscriptions, no in-app purchases, no ads”, and its website says an optional Pro plan may come later (checked 2026-10-27). minulo is also free for hiding Reels, Shorts and suggested posts; Sleep mode, Hard Mode and a daily limit are part of Pro ($9.99/month or $39.99/year in the US).
 
-### Do I need an account?
+### Where do I sign in?
 
-No, for either app. Nope says there is no Nope account and no Nope server. minulo has no account or sign-up either; you sign in on each network’s own page, so minulo never sees your password.
+Nope says there is no Nope account and no Nope server. In minulo, you sign in on each network’s own page, so your password doesn't go through minulo.
 
 ### Does Nope work inside the official Instagram app?
 

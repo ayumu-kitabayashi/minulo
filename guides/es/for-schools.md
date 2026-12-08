@@ -14,7 +14,7 @@ minulo funciona en iPhone y Android ([Google Play](https://play.google.com/store
 
 ### ¿Qué datos se recogen de los estudiantes?
 
-No hay cuenta y no se recogen nombres ni direcciones de correo. No se envían las páginas que se ven ni lo que se escribe. Solo se envían datos de uso anónimos, para mejorar la app.
+No se recogen nombres ni direcciones de correo. No se envían las páginas que se ven ni lo que se escribe. Solo se envían datos de uso anónimos, para mejorar la app.
 
 ### ¿Puede probarlo una clase o asociación entera?
 

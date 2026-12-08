@@ -30,7 +30,7 @@ SocialLite ha di gran lunga più valutazioni (15.412 negli Stati Uniti). Se cerc
 
 ### È sicuro fare il login con minulo?
 
-Accedi dalla pagina web ufficiale di ogni social, aperta dentro minulo. minulo non riceve né memorizza il tuo ID o la tua password e non ha un account proprio. Le statistiche di utilizzo sono anonime e non sono collegate a te.
+Accedi dalla pagina web ufficiale di ogni social, aperta dentro minulo. minulo non riceve né memorizza il tuo ID o la tua password. Le statistiche di utilizzo sono anonime e non sono collegate a te.
 
 ---
 

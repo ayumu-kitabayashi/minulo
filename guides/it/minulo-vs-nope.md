@@ -1,6 +1,6 @@
 # minulo o Nope: app gratis per nascondere Reels e Shorts (2026)
 
-Nope o minulo? Nope è del tutto gratis e funziona in Safari per Instagram e YouTube. minulo nasconde i Reels su 10 social, gratis e senza account.
+Nope o minulo? Nope è del tutto gratis e funziona in Safari per Instagram e YouTube. Con minulo puoi nascondere i Reels su 10 social, gratis.
 
 ## Risposte brevi
 
@@ -12,9 +12,9 @@ Tutte e due nascondono Reels e Shorts, e per questo nessuna delle due ti fa paga
 
 Sì. La sua descrizione sull’App Store dice “No subscriptions, no in-app purchases, no ads”, e anche l’App Store italiano non mostra acquisti in-app. Il sito dice che più avanti potrebbe arrivare un Pro facoltativo (verificato il 27/10/2026). Anche in minulo puoi nascondere Reels, Shorts e post suggeriti gratis; la Modalità sonno, la Modalità rigida e il Limite giornaliero fanno parte di Pro (negli Stati Uniti 9,99 $ al mese o 39,99 $ all’anno).
 
-### Serve un account?
+### Account e accesso
 
-No, per nessuna delle due. Nope dice che non esiste un account Nope né un server Nope. Anche minulo non ha account né registrazione: accedi dalla pagina di ogni social, quindi minulo non vede mai la tua password.
+Nope dice che non esiste un account Nope né un server Nope. In minulo accedi dalla pagina di ogni social, quindi la tua password non passa da minulo.
 
 ### Nope funziona dentro l’app ufficiale di Instagram?
 

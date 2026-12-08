@@ -1,6 +1,6 @@
 # minulo と LoomWeb の違い：リールとショートを消すアプリを比べる（2026年）
 
-LoomWeb の代わりに TikTok や Threads のおすすめも消したいなら minulo（無料で消せて、アカウントも要りません）。LoomWeb は4つの SNS に対応し、Android 版と安い Pro があります。
+LoomWeb の代わりに TikTok や Threads のおすすめも消したいなら minulo（無料で消せます）。LoomWeb は4つの SNS に対応し、Android 版と安い Pro があります。
 
 ## 短い答え
 
@@ -12,9 +12,9 @@ LoomWeb の代わりに TikTok や Threads のおすすめも消したいなら 
 
 ダウンロードは無料で、無料のままでも最初の Weave 1つを対応するすべてのサイトで使えます。日本の App Store（2026-10-27 確認）では、Pro が月500円・年3,000円・買い切り8,000円です。minulo の Pro は日本で月1,200円・年4,800円で、リール・ショート・おすすめ投稿は無料で消せます。
 
-### アカウント登録は必要？
+### アカウントやログインは？
 
-LoomWeb の公式サイトには「No sign up required」（登録不要）とあります。minulo にもアカウントも登録もなく、SNS には各 SNS の公式のページでログインするので、minulo がパスワードを見ることはありません。
+LoomWeb の公式サイトには「No sign up required」（登録不要）とあります。minulo では、SNS には各 SNS の公式のログイン画面でログインするので、パスワードは minulo のサーバーを通りません。
 
 ### TikTok に対応しているのはどっち？
 

@@ -14,7 +14,7 @@ minulo works on iPhone and Android ([Google Play](https://play.google.com/store/
 
 ### What data is collected about students?
 
-There is no account, and no names or email addresses are collected. The pages people view and what they type are not sent. Only anonymous usage data is sent, to improve the app.
+No names or email addresses are collected. The pages people view and what they type are not sent. Only anonymous usage data is sent, to improve the app.
 
 ### Can a whole class or group try it together?
 

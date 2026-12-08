@@ -1,6 +1,6 @@
 # minulo o LoomWeb: due app per nascondere Reels e Shorts (2026)
 
-LoomWeb o minulo? LoomWeb nasconde i Reels su 4 social, c’è anche per Android e ha un Pro più economico. minulo copre 10 social, gratis e senza account.
+LoomWeb o minulo? LoomWeb nasconde i Reels su 4 social, c’è anche per Android e ha un Pro più economico. minulo copre 10 social, e lì puoi nascondere i Reels gratis.
 
 ## Risposte brevi
 
@@ -12,9 +12,9 @@ Tutte e due aprono i social nella loro app, nascondono Reels, Shorts e feed cons
 
 Si scarica gratis, e il piano gratuito include il tuo primo Weave su tutti i siti supportati. Sull’App Store italiano (verificato il 27/10/2026) Pro costa 2,99 € al mese, 22,99 € all’anno o 59,99 € a vita; negli Stati Uniti 2,99 $, 19,99 $ o 49,99 $. Per confronto, minulo Pro negli Stati Uniti costa 9,99 $ al mese o 39,99 $ all’anno, e su minulo puoi nascondere Reels, Shorts e post suggeriti gratis.
 
-### Serve un account?
+### Account e accesso
 
-Il sito di LoomWeb dice “No sign up required”. Anche minulo non ha account né registrazione: accedi dalla pagina di ogni social, quindi minulo non vede mai la tua password.
+Il sito di LoomWeb dice “No sign up required”. In minulo accedi dalla pagina di ogni social, quindi la tua password non passa da minulo.
 
 ### Quale funziona con TikTok?
 

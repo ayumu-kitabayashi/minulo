@@ -30,7 +30,7 @@ O SocialLite tem, de longe, o maior número de avaliações (15.412 nos EUA). Se
 
 ### É seguro fazer login pelo minulo?
 
-Você faz login na página oficial de cada rede, aberta dentro do minulo. O minulo não recebe nem armazena seu ID ou sua senha, e não tem conta própria. As estatísticas de uso são anônimas e não ficam vinculadas a você.
+Você faz login na página oficial de cada rede, aberta dentro do minulo. O minulo não recebe nem armazena seu ID ou sua senha. As estatísticas de uso são anônimas e não ficam vinculadas a você.
 
 ---
 

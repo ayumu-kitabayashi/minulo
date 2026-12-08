@@ -14,7 +14,7 @@ minulo dùng được trên iPhone và Android ([Google Play](https://play.googl
 
 ### Dữ liệu nào của học sinh được thu thập?
 
-Không có tài khoản, và không thu thập tên hay địa chỉ email. Trang đang xem và nội dung đã gõ không được gửi. Chỉ gửi dữ liệu sử dụng ẩn danh để cải thiện ứng dụng.
+minulo không thu thập tên hay địa chỉ email. Trang đang xem và nội dung đã gõ không được gửi. Chỉ gửi dữ liệu sử dụng ẩn danh để cải thiện ứng dụng.
 
 ### Cả lớp hoặc cả nhóm muốn thử cùng lúc thì sao?
 

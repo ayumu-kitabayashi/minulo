@@ -1,6 +1,6 @@
 # minulo vs. Nope: kostenlose Apps gegen Reels und Shorts (2026)
 
-Nope oder minulo? Nope ist komplett kostenlos und läuft in Safari für Instagram und YouTube. minulo blendet Reels in 10 Diensten gratis aus, ohne Konto.
+Nope oder minulo? Nope ist komplett kostenlos und läuft in Safari für Instagram und YouTube. minulo blendet Reels in 10 Diensten gratis aus.
 
 ## Kurze Antworten
 
@@ -12,9 +12,9 @@ Beide blenden Reels und Shorts aus, und dafür zahlst du bei beiden nichts. Nope
 
 Ja. In der App-Store-Beschreibung steht „No subscriptions, no in-app purchases, no ads“, und auch der deutsche App Store zeigt keine In-App-Käufe. Laut Website kommt später vielleicht ein freiwilliges Pro (Stand 27.10.2026). Bei minulo ist das Ausblenden von Reels, Shorts und empfohlenen Beiträgen ebenfalls kostenlos. Der Schlafmodus, der Hardmodus und das Tageslimit gehören zu Pro (im US-App-Store 9,99 $ im Monat oder 39,99 $ im Jahr).
 
-### Brauche ich ein Konto?
+### Konto und Anmeldung
 
-Bei keiner der beiden Apps. Nope schreibt, dass es weder ein Nope-Konto noch einen Nope-Server gibt. Auch minulo hat kein Konto und keine Registrierung. Du meldest dich auf der Seite des jeweiligen Dienstes an, minulo sieht dein Passwort also nie.
+Nope schreibt, dass es weder ein Nope-Konto noch einen Nope-Server gibt. Bei minulo meldest du dich auf der Seite des jeweiligen Dienstes an, dein Passwort läuft also nicht über minulo.
 
 ### Funktioniert Nope in der offiziellen Instagram-App?
 

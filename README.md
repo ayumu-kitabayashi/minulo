@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md)
 
-**What is minulo?** minulo is an app for iPhone and Android, with a Mac version, that blocks Instagram Reels, YouTube Shorts and TikTok's For You. Your DMs, group chats and normal videos still work. minulo lets you hide them for free with no subscription, trial or minulo account and lock the official apps with Screen Time for free for up to 2 hours at a time; minulo Pro ($9.99 a month or $39.99 a year in the US) is optional.
+**What is minulo?** minulo is an app for iPhone and Android, with a Mac version, that blocks Instagram Reels, YouTube Shorts and TikTok's For You. Your DMs, group chats and normal videos still work. minulo lets you hide them for free with no subscription or trial and lock the official apps with Screen Time for free for up to 2 hours at a time; minulo Pro ($9.99 a month or $39.99 a year in the US) is optional.
 
 It also hides Instagram's Explore and suggested posts and works on 10 networks, and you can still search, post and see posts from people you follow. It has a dark mode too (Profile tab › Appearance: Light, Dark or Automatic).
 
@@ -19,7 +19,7 @@ It also hides Instagram's Explore and suggested posts and works on 10 networks, 
 ## Common questions
 
 - **Can you turn off YouTube Shorts on iPhone?** YouTube has no off switch for Shorts on iPhone (the Shorts feed limit at 0 is a reminder adults can dismiss), but opening YouTube in minulo with Hide the Shorts shelf and Hide the Shorts tab on removes Shorts for free while normal videos, search and subscriptions keep working. ([details](https://minulo.app/en/can-you-turn-off-youtube-shorts.html?ref=github-readme-en))
-- **If I delete the Instagram app and use Safari, what happens to DMs and Reels?** Your DMs still work on instagram.com in Safari, but Reels and Explore are still there and the app's notifications stop; minulo hides Reels for free with no subscription, trial or minulo account. ([details](https://minulo.app/en/instagram-in-safari-instead-of-app.html?ref=github-readme-en))
+- **If I delete the Instagram app and use Safari, what happens to DMs and Reels?** Your DMs still work on instagram.com in Safari, but Reels and Explore are still there and the app's notifications stop; minulo hides Reels for free with no subscription or trial. ([details](https://minulo.app/en/instagram-in-safari-instead-of-app.html?ref=github-readme-en))
 - **How to open Instagram straight to DMs on iPhone without the feed** Instagram has no setting for it, but minulo's free "Every tab but DMs" setting opens Instagram with only DMs and the notifications tab, with no feed, Reels or Explore. ([details](https://minulo.app/en/instagram-open-straight-to-dms.html?ref=github-readme-en))
 - **How to block only Instagram during Downtime but keep messaging apps on iPhone** Downtime blocks every app that isn't Always Allowed, so add your messaging app there and leave Instagram out, or lock only the official Instagram app from minulo, free for up to 2 hours per block. ([details](https://minulo.app/en/downtime-block-instagram-keep-line.html?ref=github-readme-en))
 - **How to stop scrolling TikTok at night on iPhone** TikTok's Sleep hours only mutes notifications, so use Downtime or lock the official TikTok app from minulo at bedtime, and open TikTok in minulo with For You hidden when you still need your messages. ([details](https://minulo.app/en/stop-scrolling-tiktok-at-night.html?ref=github-readme-en))

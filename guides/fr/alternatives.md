@@ -30,7 +30,7 @@ SocialLite a de loin le plus de notes (15 412 aux États-Unis). Si vous cherchez
 
 ### Est-ce sûr de se connecter via minulo ?
 
-Vous vous connectez sur la page web officielle de chaque réseau, dans minulo. minulo ne reçoit ni ne stocke votre identifiant ou votre mot de passe, et n'a pas de compte propre. Les statistiques d'utilisation sont anonymes et ne sont pas liées à vous.
+Vous vous connectez sur la page web officielle de chaque réseau, dans minulo. minulo ne reçoit ni ne stocke votre identifiant ou votre mot de passe. Les statistiques d'utilisation sont anonymes et ne sont pas liées à vous.
 
 ---
 

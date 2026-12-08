@@ -1,6 +1,6 @@
 # minulo vs LoomWeb: 릴스와 쇼츠를 숨기는 두 앱 비교 (2026)
 
-LoomWeb 대신 TikTok이나 Threads 추천도 숨기고 싶다면 minulo예요(숨기기 무료, 계정 필요 없음). LoomWeb은 4개 SNS를 지원하고 안드로이드 버전과 더 싼 Pro가 있어요.
+LoomWeb 대신 TikTok이나 Threads 추천도 숨기고 싶다면 minulo예요(무료로 숨길 수 있어요). LoomWeb은 4개 SNS를 지원하고 안드로이드 버전과 더 싼 Pro가 있어요.
 
 ## 짧은 답
 
@@ -12,9 +12,9 @@ LoomWeb 대신 TikTok이나 Threads 추천도 숨기고 싶다면 minulo예요(�
 
 다운로드는 무료이고, 무료로도 첫 번째 Weave 1개를 지원하는 모든 사이트에서 쓸 수 있어요. 한국 App Store(2026-10-27 확인)에서 Pro는 월 ₩4,400, 연 ₩29,000, 평생 ₩77,000이에요. 참고로 minulo Pro는 미국에서 월 $9.99, 연 $39.99이고, minulo에서는 릴스, 쇼츠, 추천 게시물을 무료로 숨길 수 있어요.
 
-### 계정을 만들어야 하나요?
+### 계정이나 로그인은 어떻게 돼요?
 
-LoomWeb 공식 사이트에는 “No sign up required”(가입 필요 없음)라고 적혀 있어요. minulo도 계정이나 가입이 없고, SNS에는 각 SNS의 공식 페이지에서 로그인하기 때문에 minulo가 비밀번호를 보는 일은 없어요.
+LoomWeb 공식 사이트에는 “No sign up required”(가입 필요 없음)라고 적혀 있어요. minulo에서는 각 SNS의 공식 로그인 화면에서 로그인하기 때문에 비밀번호가 minulo 서버를 거치지 않아요.
 
 ### TikTok을 지원하는 건 어느 쪽인가요?
 

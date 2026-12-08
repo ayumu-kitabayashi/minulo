@@ -1,12 +1,12 @@
 # minulo è sicura? Cosa può vedere, cosa no, e i suoi limiti (2026)
 
-minulo è sicura? Non c'è un account, e la password dei social va a Instagram o YouTube, mai a minulo. Cosa invia, cosa le lascia vedere Tempo di utilizzo e quali sono i suoi limiti.
+minulo è sicura? La password dei social va a Instagram o YouTube, mai a minulo. Cosa invia, cosa le lascia vedere Tempo di utilizzo e quali sono i suoi limiti.
 
 ## Risposte brevi
 
 ### minulo è sicura?
 
-minulo non ha un account e non riceve mai ID o password dei tuoi social: accedi sul sito di ciascun social dentro l'app, e la connessione non passa da un server di minulo. Invia solo dati di utilizzo anonimi e segnalazioni di errore a PostHog, legati a un ID casuale e non a te. Il tuo registro resta sull'iPhone, ed eliminando l'app viene cancellato. Le uniche eccezioni sono il codice invito di «Invita amici» con la sua frase segreta e un contrassegno per chi usava già minulo gratis, che restano nel Portachiavi dell'iPhone.
+minulo non riceve mai ID o password dei tuoi social: accedi sul sito di ciascun social dentro l'app, e la connessione non passa da un server di minulo. Invia solo dati di utilizzo anonimi e segnalazioni di errore a PostHog, legati a un ID casuale e non a te. Il tuo registro resta sull'iPhone, ed eliminando l'app viene cancellato. Le uniche eccezioni sono il codice invito di «Invita amici» con la sua frase segreta e un contrassegno per chi usava già minulo gratis, che restano nel Portachiavi dell'iPhone.
 
 ### minulo è affidabile?
 

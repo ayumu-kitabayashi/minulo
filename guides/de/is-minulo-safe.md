@@ -1,12 +1,12 @@
 # Ist minulo sicher? Was die App sieht, was nicht, und ihre Grenzen (2026)
 
-Ist minulo sicher? Es gibt kein Konto, und dein Passwort geht an Instagram oder YouTube, nie an minulo. Was die App sendet, was sie über die Bildschirmzeit sehen kann und wo ihre Grenzen liegen.
+Ist minulo sicher? Dein Passwort geht an Instagram oder YouTube, nie an minulo. Was die App sendet, was sie über die Bildschirmzeit sehen kann und wo ihre Grenzen liegen.
 
 ## Kurze Antworten
 
 ### Ist minulo sicher?
 
-minulo hat kein Konto und bekommt deine Kennung und dein Passwort für soziale Netzwerke nie. Du meldest dich in der App auf der Website des jeweiligen Dienstes an, und die Verbindung läuft nicht über einen Server von minulo. minulo sendet nur anonyme Nutzungsdaten und Fehlerberichte an PostHog, verknüpft mit einer zufälligen ID statt mit dir. Deine Aufzeichnungen bleiben auf deinem iPhone und werden gelöscht, wenn du die App löschst. Nur der Einladungscode von „Freunde einladen“ mit seinem Kennwort und eine Markierung für Personen, die minulo schon länger kostenlos nutzen, bleiben im Schlüsselbund des iPhones.
+minulo bekommt deine Kennung und dein Passwort für soziale Netzwerke nie. Du meldest dich in der App auf der Website des jeweiligen Dienstes an, und die Verbindung läuft nicht über einen Server von minulo. minulo sendet nur anonyme Nutzungsdaten und Fehlerberichte an PostHog, verknüpft mit einer zufälligen ID statt mit dir. Deine Aufzeichnungen bleiben auf deinem iPhone und werden gelöscht, wenn du die App löschst. Nur der Einladungscode von „Freunde einladen“ mit seinem Kennwort und eine Markierung für Personen, die minulo schon länger kostenlos nutzen, bleiben im Schlüsselbund des iPhones.
 
 ### Ist minulo seriös?
 

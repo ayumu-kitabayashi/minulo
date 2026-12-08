@@ -12,9 +12,9 @@ Nope 還是 minulo？Nope 完全免費，在 Safari 裡處理 Instagram 和 YouT
 
 是的。App Store 的說明寫著「No subscriptions, no in-app purchases, no ads」，台灣的 App Store 也沒有 App 內購買。官網提到之後可能會推出選用的 Pro（2026-10-27 確認）。minulo 隱藏 Reels、Shorts 和推薦貼文同樣免費；睡眠模式、嚴格模式和每日上限屬於 Pro（美國 App Store 為每月 9.99 美元或每年 39.99 美元）。
 
-### 需要帳號嗎？
+### 帳號和登入怎麼處理？
 
-兩個都不需要。Nope 表示沒有 Nope 帳號，也沒有 Nope 伺服器。minulo 同樣沒有帳號、不用註冊；你是在各社群自己的頁面登入，所以 minulo 不會看到你的密碼。
+Nope 表示沒有 Nope 帳號，也沒有 Nope 伺服器。在 minulo 裡，你是在各社群自己的官方登入頁面登入，所以密碼不會經過 minulo 的伺服器。
 
 ### Nope 能在官方 Instagram App 裡用嗎？
 

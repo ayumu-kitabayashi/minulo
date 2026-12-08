@@ -1,6 +1,6 @@
 # minulo vs LoomWeb: Two Apps That Hide Reels and Shorts (2026)
 
-LoomWeb vs minulo: LoomWeb hides Reels on 4 networks, has Android and a cheaper Pro. minulo covers 10 networks, lets you hide Reels and Shorts for free, and needs no account.
+LoomWeb vs minulo: LoomWeb hides Reels on 4 networks, has Android and a cheaper Pro. minulo covers 10 networks and lets you hide Reels and Shorts for free.
 
 ## Short answers
 
@@ -12,9 +12,9 @@ Both open social media in their own app and hide Reels, Shorts and recommended f
 
 LoomWeb is free to download, and the free plan includes your first Weave on all supported sites. On the US App Store (checked 2026-10-27), Pro is $2.99 a month, $19.99 a year or $49.99 for life; in Japan it is ¥500, ¥3,000 or ¥8,000. For comparison, minulo’s Pro is $9.99 a month or $39.99 a year in the US, and in minulo you can hide Reels, Shorts and suggested posts for free.
 
-### Do I need an account?
+### Where do I sign in?
 
-LoomWeb’s website says “No sign up required”. minulo has no account or sign-up either; you sign in on each network’s own page, so minulo never sees your password.
+LoomWeb’s website says “No sign up required”. In minulo, you sign in on each network’s own page, so your password doesn't go through minulo.
 
 ### Which one covers TikTok?
 

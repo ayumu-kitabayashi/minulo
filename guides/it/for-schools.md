@@ -14,7 +14,7 @@ minulo funziona su iPhone e Android ([Google Play](https://play.google.com/store
 
 ### Quali dati degli studenti vengono raccolti?
 
-Non c'è un account e non vengono raccolti nomi né indirizzi e-mail. Le pagine visitate e ciò che si scrive non vengono inviati. Vengono inviati solo dati di utilizzo anonimi, per migliorare l'app.
+Non vengono raccolti nomi né indirizzi e-mail. Le pagine visitate e ciò che si scrive non vengono inviati. Vengono inviati solo dati di utilizzo anonimi, per migliorare l'app.
 
 ### Una classe o un'associazione può provarlo insieme?
 

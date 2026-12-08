@@ -1,12 +1,12 @@
 # minulo est-il sûr ? Ce qu’il peut voir, ce qu’il ne voit pas et ses limites (2026)
 
-minulo est-il sûr ? Pas de compte, et votre mot de passe va à Instagram ou YouTube, jamais à minulo. Ce qu’il envoie, ce que Temps d’écran lui laisse voir, et ses limites.
+minulo est-il sûr ? Votre mot de passe va à Instagram ou YouTube, jamais à minulo. Ce qu’il envoie, ce que Temps d’écran lui laisse voir, et ses limites.
 
 ## Réponses courtes
 
 ### minulo est-il sûr ?
 
-minulo n’a pas de compte et ne reçoit jamais l’identifiant ni le mot de passe de vos réseaux sociaux : vous vous connectez sur le site de chaque réseau, affiché dans l’app, et la connexion ne passe pas par un serveur de minulo. Il n’envoie que des données d’utilisation anonymes et des rapports d’erreur à PostHog, rattachés à un identifiant aléatoire et non à vous. Votre historique reste sur votre iPhone, et supprimer l’app l’efface. Seuls le code de parrainage et sa phrase secrète, ainsi qu’une marque pour les personnes qui utilisaient déjà minulo gratuitement, restent dans le trousseau de l’iPhone.
+minulo ne reçoit jamais l’identifiant ni le mot de passe de vos réseaux sociaux : vous vous connectez sur le site de chaque réseau, affiché dans l’app, et la connexion ne passe pas par un serveur de minulo. Il n’envoie que des données d’utilisation anonymes et des rapports d’erreur à PostHog, rattachés à un identifiant aléatoire et non à vous. Votre historique reste sur votre iPhone, et supprimer l’app l’efface. Seuls le code de parrainage et sa phrase secrète, ainsi qu’une marque pour les personnes qui utilisaient déjà minulo gratuitement, restent dans le trousseau de l’iPhone.
 
 ### minulo est-il fiable ?
 

@@ -30,7 +30,7 @@ SocialLite có nhiều lượt đánh giá nhất, bỏ xa các ứng dụng kh�
 
 ### Đăng nhập qua minulo có an toàn không?
 
-Bạn đăng nhập trên trang web chính thức của từng mạng xã hội bên trong minulo. minulo không nhận hay lưu ID hoặc mật khẩu của bạn, và không có tài khoản riêng. Dữ liệu phân tích việc sử dụng là ẩn danh và không gắn với bạn.
+Bạn đăng nhập trên trang web chính thức của từng mạng xã hội bên trong minulo. minulo không nhận hay lưu ID hoặc mật khẩu của bạn. Dữ liệu phân tích việc sử dụng là ẩn danh và không gắn với bạn.
 
 ---
 

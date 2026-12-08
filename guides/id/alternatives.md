@@ -30,7 +30,7 @@ SocialLite punya rating paling banyak sejauh ini (15.412 di AS). Kalau ingin apl
 
 ### Apakah aman login lewat minulo?
 
-Anda login di halaman web resmi masing-masing jejaring sosial di dalam minulo. minulo tidak menerima atau menyimpan ID dan kata sandi Anda, dan tidak punya akun sendiri. Analitik penggunaannya anonim dan tidak ditautkan ke Anda.
+Anda login di halaman web resmi masing-masing jejaring sosial di dalam minulo. minulo tidak menerima atau menyimpan ID dan kata sandi Anda. Analitik penggunaannya anonim dan tidak ditautkan ke Anda.
 
 ---
 

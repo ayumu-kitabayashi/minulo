@@ -1,12 +1,12 @@
 # minulo có an toàn không? Ứng dụng thấy được gì, không thấy gì, và các hạn chế (2026)
 
-minulo có an toàn không? Không có tài khoản, và mật khẩu mạng xã hội của bạn đi thẳng đến Instagram hay YouTube, không bao giờ đến minulo. minulo gửi gì, Thời gian sử dụng cho nó thấy gì, và các hạn chế.
+minulo có an toàn không? Mật khẩu mạng xã hội của bạn đi thẳng đến Instagram hay YouTube, không bao giờ đến minulo. minulo gửi gì, Thời gian sử dụng cho nó thấy gì, và các hạn chế.
 
 ## Trả lời ngắn
 
 ### minulo có an toàn không?
 
-minulo không có tài khoản và không bao giờ nhận ID hay mật khẩu mạng xã hội của bạn: bạn đăng nhập trên trang web của chính từng mạng xã hội bên trong ứng dụng, và kết nối không đi qua máy chủ nào của minulo. minulo chỉ gửi dữ liệu sử dụng ẩn danh và báo cáo lỗi đến PostHog, gắn với một ID ngẫu nhiên chứ không gắn với bạn. Nhật ký của bạn nằm trên iPhone, và xóa ứng dụng là xóa luôn chúng. Ngoại lệ duy nhất là mã mời "Mời bạn bè" cùng cụm mật khẩu đi kèm và dấu đánh dấu cho những người đã dùng minulo miễn phí từ trước, hai thứ này vẫn nằm trong Chuỗi khóa của iPhone.
+minulo không bao giờ nhận ID hay mật khẩu mạng xã hội của bạn: bạn đăng nhập trên trang web của chính từng mạng xã hội bên trong ứng dụng, và kết nối không đi qua máy chủ nào của minulo. minulo chỉ gửi dữ liệu sử dụng ẩn danh và báo cáo lỗi đến PostHog, gắn với một ID ngẫu nhiên chứ không gắn với bạn. Nhật ký của bạn nằm trên iPhone, và xóa ứng dụng là xóa luôn chúng. Ngoại lệ duy nhất là mã mời "Mời bạn bè" cùng cụm mật khẩu đi kèm và dấu đánh dấu cho những người đã dùng minulo miễn phí từ trước, hai thứ này vẫn nằm trong Chuỗi khóa của iPhone.
 
 ### minulo có đáng tin không?
 

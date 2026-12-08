@@ -1,6 +1,6 @@
 # minulo và Nope: hai ứng dụng miễn phí ẩn Reels và Shorts (2026)
 
-Nope hay minulo? Nope miễn phí hoàn toàn và chạy trong Safari cho Instagram và YouTube. minulo ẩn Reels miễn phí trên 10 mạng xã hội, không cần tài khoản.
+Nope hay minulo? Nope miễn phí hoàn toàn và chạy trong Safari cho Instagram và YouTube. minulo ẩn Reels miễn phí trên 10 mạng xã hội.
 
 ## Trả lời ngắn
 
@@ -12,9 +12,9 @@ Cả hai đều ẩn Reels và Shorts, và phần đó đều miễn phí. Nope 
 
 Có. Phần mô tả trên App Store ghi “No subscriptions, no in-app purchases, no ads”, và App Store Việt Nam cũng không có mục mua trong ứng dụng. Trang web nói sau này có thể có gói Pro tùy chọn (kiểm tra ngày 27/10/2026). Với minulo, ẩn Reels, Shorts và bài viết đề xuất cũng miễn phí. Chế độ ngủ, Chế độ nghiêm ngặt và Giới hạn hằng ngày thuộc gói Pro (ở Mỹ 9,99 USD/tháng hoặc 39,99 USD/năm).
 
-### Có cần tài khoản không?
+### Tài khoản và đăng nhập
 
-Cả hai đều không. Nope cho biết không có tài khoản Nope và không có máy chủ Nope. minulo cũng không có tài khoản hay đăng ký. Bạn đăng nhập trên trang của chính mạng xã hội đó, nên minulo không bao giờ thấy mật khẩu của bạn.
+Nope cho biết không có tài khoản Nope và không có máy chủ Nope. Với minulo, bạn đăng nhập trên trang của chính mạng xã hội đó, nên mật khẩu của bạn không đi qua minulo.
 
 ### Nope có hoạt động trong ứng dụng Instagram chính thức không?
 

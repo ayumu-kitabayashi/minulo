@@ -1,6 +1,6 @@
 # minulo vs LoomWeb: dua aplikasi untuk menyembunyikan Reels dan Shorts (2026)
 
-LoomWeb atau minulo? LoomWeb menyembunyikan Reels di 4 media sosial, ada versi Android, dan Pro-nya lebih murah. minulo mencakup 10 media sosial, gratis dan tanpa akun.
+LoomWeb atau minulo? LoomWeb menyembunyikan Reels di 4 media sosial, ada versi Android, dan Pro-nya lebih murah. minulo mencakup 10 media sosial, dan Reels bisa Anda sembunyikan gratis.
 
 ## Jawaban singkat
 
@@ -12,9 +12,9 @@ Keduanya membuka media sosial di dalam aplikasinya sendiri, menyembunyikan Reels
 
 LoomWeb gratis diunduh, dan paket gratisnya sudah mencakup Weave pertama di semua situs yang didukung. Di App Store Indonesia (dicek 27 Oktober 2026), Pro seharga Rp49.000 per bulan, Rp349.000 per tahun, atau Rp999.000 sekali bayar seumur hidup. Di AS harganya US$2,99, US$19,99, atau US$49,99. Sebagai perbandingan, minulo Pro di AS US$9,99 per bulan atau US$39,99 per tahun, dan menyembunyikan Reels, Shorts, dan postingan yang disarankan di minulo gratis.
 
-### Apakah perlu membuat akun?
+### Akun dan login
 
-Situs LoomWeb menyebut “No sign up required”. minulo juga tidak punya akun atau pendaftaran. Anda masuk di halaman resmi tiap media sosial, jadi minulo tidak pernah melihat kata sandi Anda.
+Situs LoomWeb menyebut “No sign up required”. Di minulo, Anda masuk di halaman resmi tiap media sosial, jadi kata sandi Anda tidak melewati minulo.
 
 ### Mana yang bisa dipakai untuk TikTok?
 

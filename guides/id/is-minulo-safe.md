@@ -1,12 +1,12 @@
 # Apakah minulo aman? Yang bisa dilihatnya, yang tidak, dan batasannya (2026)
 
-Apakah minulo aman? Tidak ada akun, dan kata sandi media sosial Anda dikirim ke Instagram atau YouTube, bukan ke minulo. Apa yang dikirim, apa yang bisa dilihat lewat Durasi Layar, dan batasannya.
+Apakah minulo aman? Kata sandi media sosial Anda dikirim ke Instagram atau YouTube, bukan ke minulo. Apa yang dikirim, apa yang bisa dilihat lewat Durasi Layar, dan batasannya.
 
 ## Jawaban singkat
 
 ### Apakah minulo aman?
 
-minulo tidak punya akun dan tidak pernah menerima ID atau kata sandi media sosial Anda: Anda login di situs web masing-masing jejaring sosial di dalam aplikasi, dan koneksinya tidak melewati server minulo. minulo hanya mengirim data penggunaan anonim dan laporan error ke PostHog, yang terhubung ke ID acak, bukan ke diri Anda. Catatan Anda tetap di iPhone, dan menghapus aplikasi akan menghapusnya. Pengecualiannya hanya kode undangan "Undang teman" beserta frasa sandinya dan penanda untuk orang yang sudah memakai minulo secara gratis sejak sebelumnya, yang tetap tersimpan di Keychain iPhone.
+minulo tidak pernah menerima ID atau kata sandi media sosial Anda: Anda login di situs web masing-masing jejaring sosial di dalam aplikasi, dan koneksinya tidak melewati server minulo. minulo hanya mengirim data penggunaan anonim dan laporan error ke PostHog, yang terhubung ke ID acak, bukan ke diri Anda. Catatan Anda tetap di iPhone, dan menghapus aplikasi akan menghapusnya. Pengecualiannya hanya kode undangan "Undang teman" beserta frasa sandinya dan penanda untuk orang yang sudah memakai minulo secara gratis sejak sebelumnya, yang tetap tersimpan di Keychain iPhone.
 
 ### Apakah minulo bisa dipercaya?
 

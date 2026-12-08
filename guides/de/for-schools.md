@@ -14,7 +14,7 @@ minulo gibt es für iPhone und Android ([Google Play](https://play.google.com/st
 
 ### Welche Daten über Schülerinnen und Schüler werden erhoben?
 
-Es gibt kein Konto, und es werden weder Namen noch E-Mail-Adressen erhoben. Angesehene Seiten und Eingaben werden nicht gesendet. Gesendet werden nur anonyme Nutzungsdaten, um die App zu verbessern.
+Es werden weder Namen noch E-Mail-Adressen erhoben. Angesehene Seiten und Eingaben werden nicht gesendet. Gesendet werden nur anonyme Nutzungsdaten, um die App zu verbessern.
 
 ### Kann eine ganze Klasse oder Gruppe es gemeinsam ausprobieren?
 

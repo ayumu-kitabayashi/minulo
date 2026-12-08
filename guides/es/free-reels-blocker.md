@@ -8,9 +8,9 @@ Formas gratis de bloquear Reels y Shorts en el iPhone sin perder los DMs: minulo
 
 minulo. Puedes ocultar los Reels y los Shorts gratis, y los DMs de Instagram, grupos incluidos, siguen funcionando, porque minulo abre Instagram y YouTube en su propia vista sin Reels ni Shorts. Cubre 10 redes, entre ellas TikTok, y puede bloquear las apps oficiales con Tiempo de uso para que, al tocar el icono de Instagram, te ofrezca minulo en su lugar, gratis hasta 2 horas cada vez. Stillfeed, Reelmute y Awhile también ocultan los Reels gratis dentro de su propia app, y Nope es totalmente gratis, pero solo funciona en Safari.
 
-### ¿Hace falta crear una cuenta para usar minulo?
+### ¿Dónde inicio sesión en las redes al usar minulo?
 
-No. No hay cuenta de minulo ni registro. Tus inicios de sesión en las redes sociales se guardan solo en ese iPhone y no se envían a ningún servidor de minulo. El servidor del desarrollador solo se usa cuando utilizas la función «Invitar a amigos».
+En la página de inicio de sesión de cada red, dentro de minulo. Tus inicios de sesión en las redes sociales se guardan solo en ese iPhone y no se envían a ningún servidor de minulo. El servidor del desarrollador solo se usa cuando utilizas la función «Invitar a amigos».
 
 ### ¿Qué app oculta los Reels y los Shorts pero me deja seguir escribiendo a mis amigos por Instagram?
 
